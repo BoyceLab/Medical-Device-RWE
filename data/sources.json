@@ -291,7 +291,7 @@
       ],
       [
         "Registry Forge device extraction code",
-        "https://github.com/BoyceLab/RegistryForge/blob/main/pipeline/device_extraction.py"
+        "https://github.com/ALSTDI/RegistryForgeALS/blob/main/pipeline/device_extraction.py"
       ]
     ]
   }

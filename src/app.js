@@ -207,7 +207,7 @@ function notes(){
  <div class="box"><h2>Carry the review into Registry Forge</h2><p>The separate Python tool reads Registry Forge’s <code>device_extractions.csv</code> and adds event, subject, setting, temporality, assertion, cue evidence and review reasons. It preserves the upstream rows. It does not change Registry Forge or its separate coded-record report.</p>
  <p>Use the supplied 57 synthetic matches from 45 note sections first. Run from the repository root. Choose a fresh output file for each run. The Python rules are more conservative than this browser demonstration.</p>
  <pre>python3 tools/enrich_forge.py examples/forge-candidates.csv forge-review.csv</pre>
- <div class="flex">${dl('tools/enrich_forge.py','Python tool')}${dl('examples/forge-candidates.csv','Synthetic matches')}${dl('tools/README.md','Instructions')}${link('Original device module','https://github.com/BoyceLab/RegistryForge/blob/main/pipeline/device_extraction.py')}</div></div>`;
+ <div class="flex">${dl('tools/enrich_forge.py','Python tool')}${dl('examples/forge-candidates.csv','Synthetic matches')}${dl('tools/README.md','Instructions')}${link('Original device module','https://github.com/ALSTDI/RegistryForgeALS/blob/main/pipeline/device_extraction.py')}</div></div>`;
  loadNote()
 }
 function loadNote(){el('note').value=D.notes[Number(el('sample').value)][1];inspectNote()}

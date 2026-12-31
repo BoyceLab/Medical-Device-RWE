@@ -27,6 +27,16 @@ class TestStudy(unittest.TestCase):
             self.assertIn(right,range(len(choices)))
             self.assertTrue(why)
 
+    def test_registry_forge_links(self):
+        public = 'https://github.com/ALSTDI/RegistryForgeALS'
+        for name in ('index.html', 'README.md', 'tools/README.md'):
+            text = (ROOT/name).read_text(encoding='utf-8')
+            targets = re.findall(r'https://github[.]com/[^/\s]+/RegistryForge[a-zA-Z]*', text, re.I)
+            self.assertEqual(set(targets), {public}, name)
+            if name != 'README.md':
+                for module in ('device_extraction', 'note_extraction'):
+                    self.assertIn(f'{public}/blob/main/pipeline/{module}.py', text)
+
     def test_events(self):
         with (ROOT/'examples/events.csv').open() as f:
             rows=list(csv.DictReader(f))
