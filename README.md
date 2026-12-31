@@ -1,10 +1,12 @@
 # Medical Device RWE
 
+**[Open the Medical Device RWE website](https://boycelab.github.io/Medical-Device-RWE/)** · [Compare device events](https://boycelab.github.io/Medical-Device-RWE/#crosswalk) · [Try the training lab](https://boycelab.github.io/Medical-Device-RWE/#training)
+
 **Medical device informatics and real-world evidence** is a field guide for clinicians, informaticians, registry teams, analysts and educators.
 
 A physical therapy visit, a wheelchair evaluation, an order, a paid claim, a signed delivery and a report of home use can describe the same person. Each answers a different research question. The guide follows those distinctions across clinical, supplier, payer, school, participant and device records.
 
-**[Download the offline guide](https://github.com/BoyceLab/Medical-Device-RWE/raw/refs/heads/main/index.html)** while signed into GitHub and open the saved HTML file in a browser. If GitHub displays the source, open [index.html](index.html) and choose **Download raw file**. All exercises, illustrations, references and 19 downloadable files are embedded. External references need internet access.
+**[Download the offline guide](https://github.com/BoyceLab/Medical-Device-RWE/raw/refs/heads/main/index.html)** and open the saved HTML file in a browser. If GitHub displays the source, open [index.html](index.html) and choose **Download raw file**. All exercises, illustrations, references and 19 downloadable files are embedded. External references need internet access.
 
 ## Start with a research question
 
