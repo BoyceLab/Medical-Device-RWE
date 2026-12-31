@@ -1,0 +1,588 @@
+[
+  {
+    "group": "Data sets",
+    "title": "Medicare fee-for-service DME claims",
+    "summary": "Supplier claims with service dates and line-level billing information for US beneficiaries.",
+    "fields": {
+      "How to use it": "Use enrollment spans and modifiers to construct paid rental episodes. Reconcile adjustments. Investigate continued billing after returns.",
+      "Access and limits": "Request the applicable research file through the CMS process described by ResDAC. Verify the extract year and population. A fee-for-service file omits other financing pathways."
+    },
+    "links": [
+      [
+        "ResDAC DME claims",
+        "https://www.resdac.org/cms-data/files/dme-ffs"
+      ],
+      [
+        "CMS documentation and delivery",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=55426"
+      ]
+    ]
+  },
+  {
+    "group": "Data sets",
+    "title": "CMS DME by geography and service",
+    "summary": "Public aggregate tables for geographic and service-level questions about Original Medicare.",
+    "fields": {
+      "How to use it": "Inspect utilization by code, place and year using a compatible denominator. Read the methodology on suppression and variable definitions.",
+      "Access and limits": "Public summaries cannot follow a person, identify repeated use or resolve delivery. A suppressed cell is not evidence of zero use."
+    },
+    "links": [
+      [
+        "CMS public DME data",
+        "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-geography-and-service"
+      ]
+    ]
+  },
+  {
+    "group": "Data sets",
+    "title": "Medicaid and CHIP analytic files",
+    "summary": "A route to pediatric equipment claims and encounters across US states.",
+    "fields": {
+      "How to use it": "Review state-year quality for enrollment, claims, encounters and relevant fields before pooling. Check managed care reporting and benefit changes.",
+      "Access and limits": "The DQ resource is public. Person-level TAF research identifiable files require an approved data request. School funding and out-of-pocket purchases may be absent."
+    },
+    "links": [
+      [
+        "Medicaid data quality",
+        "https://www.medicaid.gov/dq-atlas/"
+      ]
+    ]
+  },
+  {
+    "group": "Data sets",
+    "title": "HCUP Kids’ Inpatient Database",
+    "summary": "Sampled US pediatric hospital discharges with diagnoses and procedures.",
+    "fields": {
+      "How to use it": "Estimate inpatient procedure burden using year-appropriate weights, design variables and coding versions. Identify repeat procedures only within what the file supports.",
+      "Access and limits": "Follow HCUP training, agreement and purchase terms. Discharge counts do not yield unique longitudinal users or outpatient handoff dates."
+    },
+    "links": [
+      [
+        "HCUP KID overview",
+        "https://hcup-us.ahrq.gov/kidoverview.jsp"
+      ]
+    ]
+  },
+  {
+    "group": "Data sets",
+    "title": "MIMIC-IV • hospital and ICU",
+    "summary": "US hospital and intensive care data. Useful for exploring how device charting and procedures differ.",
+    "fields": {
+      "How to use it": "Start with d_items, chartevents and procedureevents. Contrast ventilator measurements with documentation of procedures. Inspect stay boundaries and de-identification conventions.",
+      "Access and limits": "Credentialed PhysioNet access, training and agreement apply. The site and observation period constrain generalization. No records from MIMIC are built into these exercises."
+    },
+    "links": [
+      [
+        "MIMIC-IV v3.1",
+        "https://physionet.org/content/mimiciv/3.1/"
+      ]
+    ]
+  },
+  {
+    "group": "Data sets",
+    "title": "Paediatric Intensive Care database (PIC)",
+    "summary": "A single children’s hospital in China, with records from several ICU settings during 2010–2018.",
+    "fields": {
+      "How to use it": "Explore pediatric ICU charting and local dictionaries. Inspect the actual release for available respiratory observations before defining a device cohort.",
+      "Access and limits": "Follow PhysioNet access terms and verify language, date treatment and available units. Pediatric charting practices may differ from adult ICU data."
+    },
+    "links": [
+      [
+        "PIC database",
+        "https://www.physionet.org/content/picdb/1.0.0/"
+      ]
+    ]
+  },
+  {
+    "group": "Registries & networks",
+    "title": "American Joint Replacement Registry",
+    "summary": "US hip and knee arthroplasty registry from AAOS.",
+    "fields": {
+      "How to use it": "Explore primary surgery, revision, component and outcome definitions. Ask whether laterality and follow-up at another facility are linked.",
+      "Access and limits": "Review public reports first. Seek a registry research route for row-level questions. Check participation and linkage by year."
+    },
+    "links": [
+      [
+        "AAOS registry",
+        "https://www.aaos.org/registries/american-joint-replacement-registry/"
+      ]
+    ]
+  },
+  {
+    "group": "Registries & networks",
+    "title": "EP Device Implant Registry",
+    "summary": "American College of Cardiology registry covering electrophysiology devices.",
+    "fields": {
+      "How to use it": "Check inclusion by device type and version. Distinguish initial insertion, generator change and lead procedures.",
+      "Access and limits": "Review the registry specifications and project process. Registry enrollment alone does not ensure longitudinal remote transmissions."
+    },
+    "links": [
+      [
+        "ACC EP Device Implant Registry",
+        "https://cvquality.acc.org/NCDR-Home/registries/hospital-registries/ep-device-implant-registry"
+      ],
+      [
+        "Lead surveillance study",
+        "https://pubmed.ncbi.nlm.nih.gov/32283971/"
+      ]
+    ]
+  },
+  {
+    "group": "Registries & networks",
+    "title": "STS/ACC TVT Registry",
+    "summary": "US transcatheter valve therapy registry.",
+    "fields": {
+      "How to use it": "Review the procedure-specific collection forms, follow-up windows and outcomes. Check which device generation is captured.",
+      "Access and limits": "Institutional and registry approval may be needed. Check procedure eligibility and missing follow-up before comparing centers."
+    },
+    "links": [
+      [
+        "STS/ACC TVT Registry",
+        "https://cvquality.acc.org/NCDR-Home/registries/hospital-registries/sts_acc-tvt-registry"
+      ]
+    ]
+  },
+  {
+    "group": "Registries & networks",
+    "title": "National Joint Registry",
+    "summary": "A UK-based route to joint replacement research and published analyses.",
+    "fields": {
+      "How to use it": "Consult outputs and eligibility for a research application. Verify covered jurisdictions, joints, linkable endpoints and calendar periods.",
+      "Access and limits": "The Research Committee reviews release. Account for differences in consent, national coding and coverage when comparing systems."
+    },
+    "links": [
+      [
+        "NJR Research Committee",
+        "https://www.njrcentre.org.uk/njr-sub-committees/research-committee/"
+      ],
+      [
+        "NJR research publications and outputs - The National Joint Registry",
+        "https://www.njrcentre.org.uk/research/njr-research-publications-and-outputs/"
+      ]
+    ]
+  },
+  {
+    "group": "Registries & networks",
+    "title": "NEST device research network",
+    "summary": "A pathway to assess feasibility across real-world data partners for medical technology studies.",
+    "fields": {
+      "How to use it": "Specify the exact product resolution, procedure, setting and endpoints required. Ask for counts of resolvable identifiers and linkage windows by partner.",
+      "Access and limits": "Explore feasibility and partnership terms. Public descriptions do not grant data access or guarantee the requested variables."
+    },
+    "links": [
+      [
+        "NEST data partners",
+        "https://nestcc.org/nest-medical-device-rwe-marketplace/"
+      ]
+    ]
+  },
+  {
+    "group": "Registries & networks",
+    "title": "PCORnet",
+    "summary": "Distributed US clinical research network with electronic health record data.",
+    "fields": {
+      "How to use it": "Start with a site-level feasibility request. Verify which devices can be distinguished using the common data model and which require source-system queries.",
+      "Access and limits": "Use the network’s research process. Check each site for claims linkage, enrollment and supplemental data availability."
+    },
+    "links": [
+      [
+        "PCORnet data",
+        "https://pcornet.org/data/"
+      ]
+    ]
+  },
+  {
+    "group": "Product & safety",
+    "title": "AccessGUDID",
+    "summary": "Product identification and model attributes from the US device identification database.",
+    "fields": {
+      "How to use it": "Look up a device identifier, manufacturer or model. Store the queried identifier, packaging level, version, result date and any ambiguity.",
+      "Access and limits": "Public product data. Person assignments, implant dates and individual production identifiers need separate evidence."
+    },
+    "links": [
+      [
+        "FDA AccessGUDID guide",
+        "https://www.fda.gov/medical-devices/global-unique-device-identification-database-gudid/accessgudid-public"
+      ],
+      [
+        "UDI Basics | FDA",
+        "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics"
+      ]
+    ]
+  },
+  {
+    "group": "Product & safety",
+    "title": "FDA decisions and product classification",
+    "summary": "Research product codes, 510(k) clearances, De Novo grants and premarket approvals.",
+    "fields": {
+      "How to use it": "Locate the relevant decision summary, labeled use, target population and model at the study date. Track supplements and updates.",
+      "Access and limits": "Public records describe products and regulatory actions. They cannot establish a particular person’s exposure. Assistive products can fall outside regulated medical devices."
+    },
+    "links": [
+      [
+        "FDA regulatory decisions",
+        "https://www.fda.gov/medical-devices/products-and-medical-procedures/device-approvals-and-clearances"
+      ],
+      [
+        "Product Classification",
+        "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm"
+      ],
+      [
+        "FDA device definitions",
+        "https://www.fda.gov/medical-devices/classify-your-medical-device/how-determine-if-your-product-medical-device"
+      ]
+    ]
+  },
+  {
+    "group": "Product & safety",
+    "title": "MAUDE and openFDA device events",
+    "summary": "US reports of suspected device problems. Useful for generating safety hypotheses.",
+    "fields": {
+      "How to use it": "Screen event narratives using a versioned product definition and distinguish follow-up reports. Plan independent assessment of any suspected pattern.",
+      "Access and limits": "Public data may have missing fields, duplicate records, reporting changes and no exposure denominator. Report counts cannot establish incidence or comparative safety."
+    },
+    "links": [
+      [
+        "FDA MAUDE limitations",
+        "https://www.fda.gov/medical-devices/mandatory-reporting-requirements-manufacturers-importers-and-device-user-facilities/about-manufacturer-and-user-facility-device-experience-maude-database"
+      ],
+      [
+        "openFDA",
+        "https://open.fda.gov/data/maude/"
+      ]
+    ]
+  },
+  {
+    "group": "Product & safety",
+    "title": "FDA Medical Device Recalls",
+    "summary": "Search classified recalls by product and review the scope of affected units.",
+    "fields": {
+      "How to use it": "Capture recall number, firm, event date, affected lots or serial ranges and current notice. Match only inside a permitted environment.",
+      "Access and limits": "A product-name match is a lead. Refer unit-specific determinations and actions to the responsible safety personnel."
+    },
+    "links": [
+      [
+        "Medical Device Recalls",
+        "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm"
+      ]
+    ]
+  },
+  {
+    "group": "Product & safety",
+    "title": "EUDAMED UDI and device registration",
+    "summary": "European Commission information on the EU device identification framework.",
+    "fields": {
+      "How to use it": "Distinguish Basic UDI-DI, device identifiers and production data. Verify the level of a cross-market match and coverage for the study dates.",
+      "Access and limits": "Check public availability by module. Avoid assuming one US identifier corresponds to an entire European product family."
+    },
+    "links": [
+      [
+        "European Commission UDI overview",
+        "https://health.ec.europa.eu/medical-devices-eudamed/udidevices-registration_en"
+      ]
+    ]
+  },
+  {
+    "group": "Product & safety",
+    "title": "Software as a Medical Device",
+    "summary": "FDA and IMDRF framing of medical software.",
+    "fields": {
+      "How to use it": "Document the function, intended purpose, platform, update date and deployed version. Separate software integral to hardware, stand-alone software and a consumer app.",
+      "Access and limits": "Consult current jurisdiction-specific guidance. A store listing or an install record cannot establish clinical function or engagement."
+    },
+    "links": [
+      [
+        "FDA software definitions",
+        "https://www.fda.gov/medical-devices/digital-health-center-excellence/software-medical-device-samd"
+      ],
+      [
+        "FDA device definitions",
+        "https://www.fda.gov/medical-devices/classify-your-medical-device/how-determine-if-your-product-medical-device"
+      ]
+    ]
+  },
+  {
+    "group": "Studies & methods",
+    "title": "Prescription to delivery in pediatric rehabilitation",
+    "summary": "A retrospective study defining documented delivery during hospitalization as a separate endpoint.",
+    "fields": {
+      "How to use it": "Read how multiple devices per person were handled. Compare a hospital-only window with follow-up across discharge.",
+      "Access and limits": "Small cohort. Use its definitions as examples. Avoid transferring wait-time estimates directly to another setting."
+    },
+    "links": [
+      [
+        "Pediatric delivery study",
+        "https://pubmed.ncbi.nlm.nih.gov/41631769/"
+      ]
+    ]
+  },
+  {
+    "group": "Studies & methods",
+    "title": "AAC use in ALS",
+    "summary": "A US survey of communication methods and experiences obtaining services.",
+    "fields": {
+      "How to use it": "Compare respondent-reported communication approaches with what a speech-device code would recover. Include low-tech methods and help from partners.",
+      "Access and limits": "Online participation and cross-sectional questions affect interpretation. The sample does not provide population-level receipt rates."
+    },
+    "links": [
+      [
+        "ALS communication survey",
+        "https://pubmed.ncbi.nlm.nih.gov/36448513/"
+      ]
+    ]
+  },
+  {
+    "group": "Studies & methods",
+    "title": "UDI capture and transmission",
+    "summary": "Implementation studies on capturing identifiers and carrying them from clinical systems to insurers.",
+    "fields": {
+      "How to use it": "Trace each handoff between supply chain, clinical documentation and billing. Verify field survival in your own export.",
+      "Access and limits": "These are examples of implementation. Local systems and agreements determine actual availability."
+    },
+    "links": [
+      [
+        "UDI implementation research",
+        "https://pubmed.ncbi.nlm.nih.gov/24322986/"
+      ],
+      [
+        "Transmitting Device Identifiers of Implants From the Point of Care to Insurers: A Demonstration Project.",
+        "https://pubmed.ncbi.nlm.nih.gov/33734207/"
+      ]
+    ]
+  },
+  {
+    "group": "Studies & methods",
+    "title": "Defibrillator lead surveillance",
+    "summary": "An example of comparative safety monitoring of individual components in an implant registry.",
+    "fields": {
+      "How to use it": "Study the index procedure, lead definition and time at risk. Compare the design with counting spontaneous reports.",
+      "Access and limits": "Consider selection, eligibility, ascertainment and residual confounding before reusing the strategy."
+    },
+    "links": [
+      [
+        "Lead surveillance study",
+        "https://pubmed.ncbi.nlm.nih.gov/32283971/"
+      ]
+    ]
+  },
+  {
+    "group": "Studies & methods",
+    "title": "Extraction from operative notes",
+    "summary": "Multicenter clinical NLP validation and a comparison of language models with rules for hip arthroplasty.",
+    "fields": {
+      "How to use it": "Compare target fields, reference labels and handling of ambiguous descriptions. Test the same extractor against a new template and date range.",
+      "Access and limits": "Findings on operative notes cannot establish accuracy on outpatient AAC, wheelchair or caregiver text."
+    },
+    "links": [
+      [
+        "Multicenter validation",
+        "https://pubmed.ncbi.nlm.nih.gov/36044253/"
+      ],
+      [
+        "LLM and rule comparison",
+        "https://pubmed.ncbi.nlm.nih.gov/41875224/"
+      ]
+    ]
+  },
+  {
+    "group": "Studies & methods",
+    "title": "FDA regulatory evidence examples",
+    "summary": "Worked regulatory precedents and the December 2025 US medical device RWE guidance.",
+    "fields": {
+      "How to use it": "Compare data relevance, reliability and endpoint ascertainment in the examples with the intended study question.",
+      "Access and limits": "Older examples illustrate past decisions. They do not guarantee regulatory acceptance for another product or study."
+    },
+    "links": [
+      [
+        "FDA device RWE guidance (2025)",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-real-world-evidence-support-regulatory-decision-making-medical-devices"
+      ],
+      [
+        "FDA RWE examples",
+        "https://www.fda.gov/media/146258/download#page=18"
+      ]
+    ]
+  },
+  {
+    "group": "Studies & methods",
+    "title": "ClinicalTrials.gov",
+    "summary": "Published protocol descriptions and study results where submitted.",
+    "fields": {
+      "How to use it": "Search device names and synonyms, filter on intervention type, and inspect outcomes, eligibility, follow-up and comparator descriptions. Keep the NCT identifier and retrieval date.",
+      "Access and limits": "Public study records support design research. Individual participant data require a separate access pathway."
+    },
+    "links": [
+      [
+        "ClinicalTrials.gov downloads",
+        "https://clinicaltrials.gov/data-api/how-download-study-records"
+      ]
+    ]
+  },
+  {
+    "group": "Studies & methods",
+    "title": "Routinely collected data reporting",
+    "summary": "RECORD reporting guidance, registry methods and guidance on aligning time zero.",
+    "fields": {
+      "How to use it": "Include selection flow, data sources, linkage quality, code lists, validation, missingness and protocol deviations in the study report.",
+      "Access and limits": "Review applicable reporting extensions and the venue’s instructions. A completed checklist cannot fix a biased design."
+    },
+    "links": [
+      [
+        "RECORD reporting checklist paper",
+        "https://pubmed.ncbi.nlm.nih.gov/26440803/"
+      ],
+      [
+        "AHRQ registries guide, fourth edition",
+        "https://www.ncbi.nlm.nih.gov/books/NBK562575/"
+      ],
+      [
+        "Hernán et al. on time zero",
+        "https://pubmed.ncbi.nlm.nih.gov/27237061/"
+      ]
+    ]
+  },
+  {
+    "group": "Tools & training",
+    "title": "Registry Forge",
+    "summary": "BoyceLab pipeline for patient-directed registry exports, including device codes and note matches.",
+    "fields": {
+      "How to use it": "Inspect device patterns and context flags. Use the downloadable enrichment script in this guide with the supplied synthetic candidate rows.",
+      "Access and limits": "Separate project. Process clinical data only in an approved environment. Review local fields and assumptions before adaptation."
+    },
+    "links": [
+      [
+        "Registry Forge device extraction code",
+        "https://github.com/BoyceLab/RegistryForge/blob/main/pipeline/device_extraction.py"
+      ],
+      [
+        "Registry Forge • JAMIA Open",
+        "https://doi.org/10.1093/jamiaopen/ooag200"
+      ]
+    ]
+  },
+  {
+    "group": "Tools & training",
+    "title": "medspaCy and ConText",
+    "summary": "Tools for section detection, scoped context attributes and clinical text processing.",
+    "fields": {
+      "How to use it": "Build a small labeled test covering different subjects and time periods. Compare custom patterns with context-aware rules on identical text.",
+      "Access and limits": "The browser lab implements separate teaching rules. Check licenses and language support for production dependencies."
+    },
+    "links": [
+      [
+        "medspaCy",
+        "https://github.com/medspacy/medspacy/blob/master/README.md"
+      ],
+      [
+        "ConText paper",
+        "https://pubmed.ncbi.nlm.nih.gov/19435614/"
+      ]
+    ]
+  },
+  {
+    "group": "Tools & training",
+    "title": "OHDSI Data Quality Dashboard",
+    "summary": "Reusable quality checks for OMOP databases.",
+    "fields": {
+      "How to use it": "Run applicable conformance, completeness and plausibility checks. Add local checks for status collapse, missing identifiers and duplicate rental lines.",
+      "Access and limits": "Requires a suitable OMOP environment. A passing database check cannot establish whether a device was received."
+    },
+    "links": [
+      [
+        "OHDSI Data Quality Dashboard",
+        "https://ohdsi.github.io/DataQualityDashboard/"
+      ]
+    ]
+  },
+  {
+    "group": "Tools & training",
+    "title": "Related BoyceLab projects",
+    "summary": "Neonatal real-world evidence and the ALS/MND research directory.",
+    "fields": {
+      "How to use it": "Explore linked records, imaging and EEG in the neonatal toolkit. Use the ALS/MND directory to locate additional organizations, studies and research resources.",
+      "Access and limits": "These are independent educational projects. Verify data availability and eligibility with each source."
+    },
+    "links": [
+      [
+        "Neonatal RWE toolkit",
+        "https://boycelab.github.io/neonatal-rwe/"
+      ],
+      [
+        "ALS/MND Research Ecosystem",
+        "https://boycelab.github.io/MND-ecosystem/"
+      ]
+    ]
+  },
+  {
+    "group": "Data sets",
+    "title": "CMS Blue Button API",
+    "summary": "A participant-authorized route to Medicare claims represented in FHIR.",
+    "fields": {
+      "How to use it": "Inspect an ExplanationOfBenefit with the CMS DME classification. Compare billed services with the provider record and patient-reported timeline. Keep claims source distinct even if all records arrive in FHIR.",
+      "Access and limits": "Use the CMS developer process and authorized workflow for the intended population. Verify coverage periods and refresh timing. Claims cannot resolve current use without corroboration."
+    },
+    "links": [
+      [
+        "CMS data guide",
+        "https://bluebutton.cms.gov/data/understanding-the-data/"
+      ],
+      [
+        "DME explanation of benefit type",
+        "https://bluebutton.cms.gov/resources/codesystem/eob-type/"
+      ]
+    ]
+  },
+  {
+    "group": "Registries & networks",
+    "title": "Pediatric Device Consortia",
+    "summary": "FDA-supported consortia focus on challenges in developing devices for children.",
+    "fields": {
+      "How to use it": "Identify relevant expertise for design, development and evaluation. Prepare a concise description of the child population, setting, size range, intended use and proposed outcomes.",
+      "Access and limits": "Verify program periods, contacts and application requirements with the current consortia. These are potential partners. A listing does not imply funding, data availability or an open round."
+    },
+    "links": [
+      [
+        "FDA consortium program",
+        "https://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/pediatric-device-consortia-grants-program"
+      ],
+      [
+        "Consortium leaders",
+        "https://www.fda.gov/industry/pediatric-device-consortia-grants-program/funded-pediatric-device-consortia-leaders"
+      ]
+    ]
+  },
+  {
+    "group": "Studies & methods",
+    "title": "Patient-reported outcomes in device studies",
+    "summary": "FDA resources for selecting or adapting outcomes that capture what device users experience.",
+    "fields": {
+      "How to use it": "Specify the concept of interest, population, context and intended interpretation. Test understanding, response mode, recall period and accessibility before collecting a new measure. Link outcomes to relevant device versions and exposure periods.",
+      "Access and limits": "Check instrument permissions and available validation evidence for your population. A caregiver answering for a child differs from a child using communication support to give a self-report. Preserve that distinction."
+    },
+    "links": [
+      [
+        "FDA device PRO guidance",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/principles-selecting-developing-modifying-and-adapting-patient-reported-outcome-instruments-use"
+      ],
+      [
+        "FDA clinical outcome assessments",
+        "https://www.fda.gov/about-fda/division-patient-centered-development/clinical-outcome-assessments-coas-medical-device-decision-making"
+      ]
+    ]
+  },
+  {
+    "group": "Studies & methods",
+    "title": "Medical device surveillance with electronic health records",
+    "summary": "Callahan and colleagues studied ways to recover implant information from clinical text alongside structured data.",
+    "fields": {
+      "How to use it": "Read the study alongside the operative note extraction examples. Consider how candidate labels, extraction errors and linked outcomes would change with local terminology and record availability.",
+      "Access and limits": "Use the publication to design an independent validation plan. Availability of an article does not provide permission to access its source notes."
+    },
+    "links": [
+      [
+        "Callahan et al., npj Digital Medicine",
+        "https://pubmed.ncbi.nlm.nih.gov/31583282/"
+      ]
+    ]
+  }
+]

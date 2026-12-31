@@ -1,0 +1,42 @@
+person,age_band,day,source,event,detail
+SIM-01,Child,0,EHR,Order,First signed order for a new power chair
+SIM-01,Child,3,Claims,Paid,Base equipment line paid
+SIM-01,Child,12,Supplier,Receipt,Signed handoff
+SIM-01,Child,14,Report,Use,Family reports morning use at home
+SIM-02,Adult,0,EHR,Order,First signed order for a new power chair
+SIM-02,Adult,4,Claims,Paid,Rental month
+SIM-02,Adult,5,Supplier,Receipt,Signed receipt
+SIM-02,Adult,40,EHR,Use,Observed using the new chair in clinic
+SIM-03,Child,0,EHR,Order,First signed order for a new power chair
+SIM-03,Child,7,Supplier,Delay,Waiting for seating
+SIM-03,Child,18,EHR,Trial,Trial of a showroom chair
+SIM-04,Adult,0,EHR,Order,First signed order for a new power chair
+SIM-04,Adult,15,Claims,Paid,Base line paid
+SIM-04,Adult,28,Report,Nonuse,Reports not using new chair
+SIM-05,Child,0,EHR,Order,First signed order for a new power chair
+SIM-05,Child,8,EHR,Receipt,Signed delivery record scanned into chart
+SIM-05,Child,20,EHR,Use,Used new chair at therapy
+SIM-05,Child,55,Supplier,Repair,Controller sent for repair
+SIM-06,Adult,0,EHR,Order,First signed order for a new power chair
+SIM-06,Adult,35,Supplier,Receipt,Confirmed handoff
+SIM-06,Adult,41,Report,Use,Reports community use
+SIM-07,Adult,0,EHR,Order,First signed order for a new power chair
+SIM-07,Adult,12,Claims,Denied,Coverage denied
+SIM-07,Adult,50,Report,Use,Uses ordered model obtained from charity
+SIM-08,Child,0,EHR,Order,First signed order for a new power chair
+SIM-08,Child,15,EHR,Trial,Loaner used during school evaluation
+SIM-08,Child,16,Claims,Accessory,Paid cushion only
+SIM-08,Child,70,Supplier,Receipt,Base delivered
+SIM-09,Adult,0,EHR,Order,First signed order for a new power chair
+SIM-09,Adult,28,Supplier,Receipt,Signed receipt
+SIM-09,Adult,50,Supplier,Return,Chair returned
+SIM-10,Child,0,EHR,Order,First signed order for a new power chair
+SIM-10,Child,71,Claims,Paid,Rental paid
+SIM-10,Child,80,Supplier,Receipt,Family confirms receipt
+SIM-10,Child,81,Report,Use,New chair used at school
+SIM-11,Adult,0,EHR,Order,First signed order for a new power chair
+SIM-11,Adult,8,EHR,Cancelled,Order cancelled
+SIM-12,Adult,0,EHR,Order,First signed order for a new power chair
+SIM-12,Adult,2,Claims,Paid,Rental month
+SIM-12,Adult,32,Claims,Paid,Second rental month
+SIM-12,Adult,49,EHR,Use,Using the new chair at a visit

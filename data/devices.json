@@ -1,0 +1,544 @@
+[
+  {
+    "group": "Mobility & positioning",
+    "title": "Manual and power wheelchairs",
+    "summary": "Was a chair assessed, tried, obtained or used for mobility in a specific setting?",
+    "fields": {
+      "Where to look": "Review physical and occupational therapy notes, seating clinic reports, equipment lists and discharge plans. Request supplier handoff and repair records, loan program dates or a dated participant report.",
+      "Evidence over time": "A physical therapy visit may concern gait alone. Require chair-specific wording for an evaluation. Distinguish a clinic trial, order, authorization, signed handoff, observed use and return. Record a loan separately from a permanent chair.",
+      "Age and setting": "A child may drive a school loaner and use a stroller at home. An adult with ALS may walk indoors and use power mobility for longer distances. Keep concurrent modes.",
+      "What to extract": "Store propulsion, control method, assistance, setting, distance, access dates and source. Count first documented use in each setting. Lack of a paid claim can reflect a loan or private purchase.",
+      "Synthetic example": "“Tried power chair in PT. Still waiting on insurance. Uses borrowed manual chair for outings.” Record a power trial and reported community use of a separate manual chair."
+    },
+    "links": [
+      [
+        "WHO wheelchair provision guidelines",
+        "https://www.who.int/publications/i/item/9789240074521"
+      ],
+      [
+        "Pediatric powered mobility lending study",
+        "https://pubmed.ncbi.nlm.nih.gov/37897432/"
+      ]
+    ]
+  },
+  {
+    "group": "Mobility & positioning",
+    "title": "Custom seating, cushions and positioning supports",
+    "summary": "Which components were fitted to which wheelchair, and were they still in place?",
+    "fields": {
+      "Where to look": "Check seating evaluations, pressure mapping reports and occupational therapy notes. Match supplier build sheets, fabrication records and installation tickets to the chair base.",
+      "Evidence over time": "Modeling or measurement indicates assessment. A fabrication ticket indicates work in progress. Confirm installation, then seek a description of sitting with that configuration. Date modifications, removals and replacements by component.",
+      "Age and setting": "For children, compare seat dimensions over growth and across school and home systems. For adults, record changes after a new postural or skin assessment. A new support can leave the original chair in service.",
+      "What to extract": "Capture base identifier, seat versus back, material, custom fabrication, lateral supports, tilt and purpose. Avoid counting accessory lines as complete chairs or inferring a pressure injury from cushion selection.",
+      "Synthetic example": "“New molded back fitted to existing chair. Headrest still pending.” Update the back only. Sitting time remains unknown."
+    },
+    "links": [
+      [
+        "WHO wheelchair provision guidelines",
+        "https://www.who.int/publications/i/item/9789240074521"
+      ],
+      [
+        "CMS wheelchair seating policy example",
+        "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33312"
+      ]
+    ]
+  },
+  {
+    "group": "Mobility & positioning",
+    "title": "Orthoses and braces",
+    "summary": "Separate measurement, fitting, dispensing and wear of an ankle-foot orthosis (AFO) or other brace.",
+    "fields": {
+      "Where to look": "Search rehabilitation, orthopedics, gait lab and therapy notes. Request orthotist delivery records, adjustment history and a person or caregiver report of wear.",
+      "Evidence over time": "Casting or scanning can precede fabrication. Look for documented receipt, then distinguish observed wear from prescribed hours. Preserve periods of poor fit, refitting and explicit discontinuation.",
+      "Age and setting": "A growing child may need several sizes in one year. Adults may use separate daytime, nighttime or task-specific supports. Capture what changed at each fitting.",
+      "What to extract": "Extract side, joint, purpose, custom fabrication versus adjustment of a prefabricated device, fit date, observed task and reported wear. A pair of braces can generate two lines on the same date.",
+      "Synthetic example": "“Outgrew both AFOs. Measured today for replacements.” Record prior devices and a new assessment. Confirm the last wear date separately."
+    },
+    "links": [
+      [
+        "CMS lower limb orthoses",
+        "https://www.cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/lower-limb-orthoses"
+      ],
+      [
+        "Parent report and measured pediatric brace wear",
+        "https://pubmed.ncbi.nlm.nih.gov/27927029/"
+      ]
+    ]
+  },
+  {
+    "group": "Mobility & positioning",
+    "title": "Limb prostheses and replacement components",
+    "summary": "Identify prosthetic use independently from limb absence, candidacy and component replacement.",
+    "fields": {
+      "Where to look": "Link rehabilitation and gait training records with prosthetist files, socket fabrication notes, handoff dates and participant reports. Check for care outside the original surgical facility.",
+      "Evidence over time": "An assessment of potential mobility supports planning. Separate test socket trials, definitive fitting and home or community use. Track repair, replacement and periods without a usable socket.",
+      "Age and setting": "For a child, record growth-related revisions and changing tasks. In adults, record onset and cause of limb absence, concurrent wheelchair use and whether functional assessments describe actual or anticipated performance.",
+      "What to extract": "Build intervals by side and limb level. Store socket, suspension and terminal component separately. Use observed walking or task performance only for the activity that was documented.",
+      "Synthetic example": "“New socket supplied. Retaining current knee and foot.” Count one socket change in an existing system. Check follow-up for resumed wear."
+    },
+    "links": [
+      [
+        "CMS lower limb prostheses policy example",
+        "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33787"
+      ],
+      [
+        "VA orthotic and prosthetic services",
+        "https://www.prosthetics.va.gov/oppcs/index.asp"
+      ]
+    ]
+  },
+  {
+    "group": "Mobility & positioning",
+    "title": "Patient lifts and transfer aids",
+    "summary": "Distinguish a transfer assistance requirement from an available lift and a lift-assisted transfer.",
+    "fields": {
+      "Where to look": "Check nursing flowsheets, transfer assessments, home evaluations and discharge coordination. Obtain installation or rental records, sling orders, home health documentation or a dated caregiver account.",
+      "Evidence over time": "An order establishes intent. A signed delivery or fixed-track installation supports availability. Seek transfer documentation naming the lift and setting. Record breakdown, pickup or a change of transfer method separately.",
+      "Age and setting": "Children may use different slings or equipment at school and home. For adults moving between hospital, home and residential care, check who provides the lift at each location.",
+      "What to extract": "Extract lift type, sling compatibility if documented, location, helper count and transfer task. Keep manual assistance distinct from mechanical assistance. A shared facility lift does not establish personal ownership.",
+      "Synthetic example": "“Two-person transfer with ceiling lift on ward. Home assessment booked.” Count inpatient lift use only."
+    },
+    "links": [
+      [
+        "CMS patient lifts",
+        "https://www.cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/patient-lifts"
+      ]
+    ]
+  },
+  {
+    "group": "Communication & senses",
+    "title": "AAC and speech-generating devices",
+    "summary": "Did the person communicate with a speech-generating device, use another form of augmentative and alternative communication (AAC), or attend an evaluation?",
+    "fields": {
+      "Where to look": "Look in speech-language pathology notes, school assistive technology records when authorized, vendor trials, loan records and participant or communication partner accounts. Ask about nonfunded apps and low-tech systems.",
+      "Evidence over time": "Separate feature matching and trial from delivery. Seek a dated task or communication example by setting. Log loss of access, return or a switch to another method. A powered-on tablet alone cannot establish communication.",
+      "Age and setting": "For children, distinguish school-only access, home access and partner modeling. For adults with ALS, track changes from touch to switch or eye gaze separately from changes in language ability or device ownership.",
+      "What to extract": "Record system, app, mount, access method, language, partner assistance and who generated the message. Prefer task counts to message content. Never infer lack of communication from absence of speech.",
+      "Synthetic example": "“Speech therapist modeled selections. Parent reports child requests music with the school loaner. Family device pending.” Record modeling, proxy-reported use of a loaner and an unfilled request."
+    },
+    "links": [
+      [
+        "ASHA AAC practice portal",
+        "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+      ],
+      [
+        "CMS speech-generating devices policy example",
+        "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33739"
+      ]
+    ]
+  },
+  {
+    "group": "Communication & senses",
+    "title": "Hearing aids and cochlear implants",
+    "summary": "A hearing aid fitting, an internal implant, an activated processor and daily listening describe different events.",
+    "fields": {
+      "Where to look": "Search audiology fittings, operative records, mapping sessions and follow-up. Ask the hearing center or vendor for processor issue dates, replacements and wear summaries if authorized. Include direct purchases.",
+      "Evidence over time": "Record audiologic assessment, device handoff or implantation, activation and reported or logged wear. Distinguish a lost external processor, a period of nonuse and documented removal of implanted hardware.",
+      "Age and setting": "For children, document home and classroom listening environments and communication modes. Adults may obtain over-the-counter aids outside the clinical record. Preserve the person’s own goals when evaluating outcomes.",
+      "What to extract": "Extract ear, device class, internal and external component identifiers, activation, processor upgrade and use interval. Track each side independently. Keep language outcomes separate from wear time.",
+      "Synthetic example": "“Left processor lost in April and replaced in May. Right hearing aid worn daily.” Retain the left implant history and a gap in processor access. No second surgery is documented."
+    },
+    "links": [
+      [
+        "NIDCD cochlear implants",
+        "https://www.nidcd.nih.gov/health/cochlear-implants"
+      ],
+      [
+        "NIDCD over-the-counter hearing aids",
+        "https://www.nidcd.nih.gov/health/over-counter-hearing-aids"
+      ]
+    ]
+  },
+  {
+    "group": "Communication & senses",
+    "title": "Low vision aids and accessibility software",
+    "summary": "How did the person access print or digital material in daily life?",
+    "fields": {
+      "Where to look": "Check low vision rehabilitation, occupational therapy and ophthalmology notes. Ask about school or workplace accommodations, personal purchases, loan libraries and accessibility features on an existing phone.",
+      "Evidence over time": "A demonstration documents a trial. Confirm loan, purchase or configuration, then look for a task-specific account of use. Date returns and changes in access after a software update or school transition.",
+      "Age and setting": "Compare classroom materials with homework for children. For adults, compare workplace and household tasks. A device shared with someone else may be available only part of the day.",
+      "What to extract": "Capture optical versus electronic magnification, screen reader, task, setting and independence. Analyze accessibility features separately from regulated medical products. A diagnosis cannot establish adoption.",
+      "Synthetic example": "“Tried a video magnifier. Uses phone screen reader for email.” Code a trial and a distinct software use episode. Ownership of a dedicated magnifier is unknown."
+    },
+    "links": [
+      [
+        "National Eye Institute vision rehabilitation",
+        "https://www.nei.nih.gov/eye-health-information/vision-rehabilitation"
+      ]
+    ]
+  },
+  {
+    "group": "Respiratory support",
+    "title": "Positive airway pressure for sleep",
+    "summary": "How many nights have usable evidence of positive airway pressure (PAP) use?",
+    "fields": {
+      "Where to look": "Review sleep reports, equipment orders and follow-up notes. Request supplier setup dates and a machine download, memory card export or vendor report with its coverage interval.",
+      "Evidence over time": "Separate sleep lab titration, continuous or bilevel PAP prescription, home setup and nightly usage. Inspect reported zero-use days independently from absent uploads. Seek return or explicit stop documentation.",
+      "Age and setting": "For children, account for naps, changing mask fit and caregiver setup. For adults, align shift work with the device’s day boundary. Confirm the indication before combining sleep therapy with ventilatory support.",
+      "What to extract": "Extract device and mask, time zone, nights expected, nights with data, hours, leak definition and reporting algorithm. Verify manufacturer definitions before pooling residual event rates. Payment thresholds can obscure actual patterns.",
+      "Synthetic example": "“Device supplied 30 days ago. Download covers 20 nights, 12 with use, eight marked zero.” Report 12 positive nights, eight recorded zeros and ten outside the export."
+    },
+    "links": [
+      [
+        "ATS statement on tracking PAP use",
+        "https://pubmed.ncbi.nlm.nih.gov/23992588/"
+      ]
+    ]
+  },
+  {
+    "group": "Respiratory support",
+    "title": "Home ventilation and tracheostomy",
+    "summary": "Distinguish the airway, ventilator, interface and time receiving support.",
+    "fields": {
+      "Where to look": "Combine respiratory therapy flowsheets, tracheostomy clinic, discharge records and home nursing notes with supplier setup, ventilator downloads and caregiver reports. Reconcile primary and backup machines.",
+      "Evidence over time": "Confirm home handoff separately from inpatient ventilation. Link dated home sessions to the correct device and interface. Track breaks, weaning, explicit discontinuation and decannulation independently. Tracheostomy presence alone leaves ventilation unknown.",
+      "Age and setting": "For children, capture school nursing, overnight routines and backup devices. For adults with neuromuscular disease, record daytime and nighttime support and transitions between noninvasive and invasive interfaces.",
+      "What to extract": "Extract mode, interface, actual versus prescribed settings, recorded hours, alarms, leak and coverage. Deduplicate overlapping uploads. Check whether runtime includes standby or a disconnected circuit.",
+      "Synthetic example": "“Two ventilators delivered. One kept as backup. Night nurse documents support by tracheostomy.” Count one supported patient-night. Leave daytime use unknown."
+    },
+    "links": [
+      [
+        "ATS pediatric home ventilation guideline",
+        "https://www.thoracic.org/statements/resources/pldd/pediatric-chronic-home-invasive-ventilation.pdf"
+      ],
+      [
+        "Home ventilator software study",
+        "https://pubmed.ncbi.nlm.nih.gov/21952176/"
+      ]
+    ]
+  },
+  {
+    "group": "Respiratory support",
+    "title": "Home oxygen and concentrators",
+    "summary": "When and where was supplemental oxygen actually used?",
+    "fields": {
+      "Where to look": "Check oxygen orders, respiratory assessments, discharge tests and home care notes. Seek supplier setup, concentrator exchange and cylinder delivery dates. Ask about travel equipment and actual use.",
+      "Evidence over time": "Testing documents evaluation. Separate prescribed oxygen, delivered equipment and dated administration or reports of use. A concentrator hour meter indicates machine runtime. Confirm cessation and rental pickup separately.",
+      "Age and setting": "For infants leaving intensive care, distinguish hospital support from the first verified home day. For adults, separate oxygen used with exertion, at rest, in sleep or during travel.",
+      "What to extract": "Record stationary and portable systems, flow versus pulse setting, route, activity context, source and date. Avoid treating pulse settings as continuous liters per minute. A saturation measurement alone leaves oxygen use unresolved.",
+      "Synthetic example": "“Portable unit requested. Family reports stationary oxygen during sleep.” Record reported nighttime use with the stationary system. Portable access remains pending."
+    },
+    "links": [
+      [
+        "CMS oxygen and equipment",
+        "https://www.cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/oxygen"
+      ],
+      [
+        "Study of continuous and pulse oxygen delivery",
+        "https://pubmed.ncbi.nlm.nih.gov/24803496/"
+      ]
+    ]
+  },
+  {
+    "group": "Respiratory support",
+    "title": "Pulse oximeters and bedside monitoring",
+    "summary": "Was saturation measured continuously, as a spot check, or copied from another record?",
+    "fields": {
+      "Where to look": "Trace a charted value to the observation source, monitor gateway, waveform archive or home device export. Confirm the patient-to-bed assignment and the sensor model if available.",
+      "Evidence over time": "An order or issued sensor does not establish recording. Seek signal-bearing intervals linked to the correct person. Separate sensor changes, no signal, transfer and monitoring stopped. A charted spot value supports one observation.",
+      "Age and setting": "Record neonatal probe site and changes during transfer. For adults, distinguish home spot checks from continuous bedside collection. Examine performance across skin pigmentation and perfusion where appropriately measured, with no substitution of race for skin tone.",
+      "What to extract": "Retain measurement time, sampling and averaging intervals, signal quality, motion, oxygen context and source. Collapse duplicate values across streams. Quantify valid signal time before comparing event rates.",
+      "Synthetic example": "“Monitor disconnected for transport. Saturation field carried forward hourly.” Flag the gap and exclude copied values from monitored minutes."
+    },
+    "links": [
+      [
+        "FDA pulse oximeters",
+        "https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters"
+      ],
+      [
+        "FDA pulse oximeter basics",
+        "https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics"
+      ]
+    ]
+  },
+  {
+    "group": "Hospital & home care",
+    "title": "Feeding tubes and enteral pumps",
+    "summary": "Separate feeding access, actual route of intake and use of a pump.",
+    "fields": {
+      "Where to look": "Search procedure and radiology records, nursing intake flowsheets, dietitian assessments and discharge teaching. Ask the enteral supplier about pump rental, formula, deliveries and returns. Check school or home administration records if available.",
+      "Evidence over time": "A planned gastrostomy, completed placement, tube exchange and pump delivery may occur on different dates. Seek actual feeds with route and method. A tube may remain available for medications after oral feeding resumes.",
+      "Age and setting": "For children, capture school, overnight and caregiver-administered feeds. For adults with ALS or cancer, track mixed oral and tube intake. Preserve whether evidence came from the patient or a proxy.",
+      "What to extract": "Record nasogastric, gastric or jejunal route, port, continuous or bolus schedule, administration method, formula, volume and removals. A formula claim alone cannot identify a pump.",
+      "Synthetic example": "“G-tube in place. All meals by mouth. Medication through tube. Pump returned.” Code retained access and medication use separately from feeding pump cessation."
+    },
+    "links": [
+      [
+        "CMS enteral nutrition",
+        "https://www.cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/enteral-nutrition"
+      ],
+      [
+        "Pediatric gastrostomy feeding study",
+        "https://pubmed.ncbi.nlm.nih.gov/33023750/"
+      ]
+    ]
+  },
+  {
+    "group": "Hospital & home care",
+    "title": "Infusion pumps and medication delivery",
+    "summary": "Can a pump channel be linked to this patient, this order and a running infusion?",
+    "fields": {
+      "Where to look": "Join electronic medication administration records, pharmacy orders and line documentation to pump middleware, vendor event logs and the local device association table. For home infusions, request dispensing and nursing records.",
+      "Evidence over time": "An order, pharmacy preparation, pump assignment and programmed rate precede possible delivery. Compare start, pause, restart and stop records with bedside charting. An alarm can occur without patient exposure.",
+      "Age and setting": "For children and neonates, preserve the recorded dosing weight and date, concentration and units. For adults with parallel infusions, use channel and line identifiers to resolve overlapping records.",
+      "What to extract": "Record drug library version, channel, clock offset, programmed versus reported volume, changes and override status. Inspect priming and test events. Device output alone cannot verify how much reached the patient.",
+      "Synthetic example": "“Pump programmed at 09:02, canceled before start. Replacement channel started at 09:14.” Retain the canceled event for workflow research and one documented start for utilization."
+    },
+    "links": [
+      [
+        "Study comparing vendor and EHR infusion sources",
+        "https://pubmed.ncbi.nlm.nih.gov/32462189/"
+      ],
+      [
+        "FDA infusion pump risk reduction",
+        "https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians"
+      ]
+    ]
+  },
+  {
+    "group": "Hospital & home care",
+    "title": "Negative pressure wound therapy",
+    "summary": "Which wound was connected to a pump, in which setting and for how long?",
+    "fields": {
+      "Where to look": "Check operative and wound team notes, nursing dressing documentation and discharge plans. Seek home health visits, supplier rental dates, disposable system records and pickup logs.",
+      "Evidence over time": "Distinguish a consult or proposed dressing from documented application and running suction. Link subsequent changes to the same wound. Keep interruptions, switch to another dressing and device return as separate events.",
+      "Age and setting": "In children, examine hospital and outpatient records together and identify caregiver reports. For adults receiving postacute care, reconstruct transitions through rehabilitation, skilled nursing and home.",
+      "What to extract": "Capture anatomical site, laterality, wound identifier, system type, initiation and discontinuation. Count treated wounds separately from pump rentals. The last supply claim cannot determine healing.",
+      "Synthetic example": "“Discharged with wound pump. Home nurse removed it Wednesday. Supplier collected Friday.” Use Wednesday as the documented removal and Friday for return."
+    },
+    "links": [
+      [
+        "CMS pump coverage example",
+        "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33821"
+      ],
+      [
+        "Pediatric inpatient and outpatient study",
+        "https://pubmed.ncbi.nlm.nih.gov/32450421/"
+      ]
+    ]
+  },
+  {
+    "group": "Hospital & home care",
+    "title": "Neonatal cooling and temperature control",
+    "summary": "Did an infant receive active device-mediated cooling, passive cooling, or an evaluation for therapeutic hypothermia?",
+    "fields": {
+      "Where to look": "Review birth hospital, transport and receiving intensive care records. Retrieve temperature flowsheets, protocol and rewarming notes, equipment names and controller logs. Check local charge descriptions with neonatal staff.",
+      "Evidence over time": "Separate eligibility screening for hypoxic-ischemic encephalopathy (HIE), order, passive cooling, actual device start, interruptions, rewarming and stop. A low temperature, a blanket order or a product name containing “cool” is insufficient.",
+      "Age and setting": "For newborns, anchor events to birth time and the transferring facility. Keep adult temperature management and pediatric post-arrest protocols in separate cohorts. Preserve gestational age and indication.",
+      "What to extract": "Retain route of temperature measurement, device mode, measured values, documented target and facility clocks. Review surgical instrument matches as false positives. Count transfer legs within a single connected episode.",
+      "Synthetic example": "“Passive cooling during transport. Servo-controlled blanket started at receiving NICU.” Record two methods and one documented start of active device use."
+    },
+    "links": [
+      [
+        "AAP clinical report on neonatal hypothermia",
+        "https://pubmed.ncbi.nlm.nih.gov/41581784/"
+      ],
+      [
+        "Transport study of active and passive cooling",
+        "https://pubmed.ncbi.nlm.nih.gov/30530909/"
+      ]
+    ]
+  },
+  {
+    "group": "Hospital & home care",
+    "title": "EEG, video EEG and bedside brain monitoring",
+    "summary": "Was an electroencephalogram (EEG) acquired, interpreted and retained in a form suitable for reanalysis?",
+    "fields": {
+      "Where to look": "Link neurology orders and signed reports to technologist logs, acquisition software and the neurophysiology archive. Ask which site retains waveform files, synchronized video, annotations and equipment metadata.",
+      "Evidence over time": "Separate requested monitoring, lead placement, acquisition, readable intervals, disconnection and report signature. A report may support recording when the source waveform is unavailable. Track file retrieval separately.",
+      "Age and setting": "In neonates, distinguish an amplitude-integrated EEG trend from the original channel data. For children or adults, separate routine, ambulatory and prolonged recordings and document sedation or sleep context.",
+      "What to extract": "Capture montage, sample rate, channel count, timestamps, gaps, usable minutes and file availability. Group daily reports from one continuous recording. Confirm permission to retrieve video independently.",
+      "Synthetic example": "“EEG report covers two days. Only a trend screenshot remains.” Record reported monitoring and unavailable raw signal. Exclude the case from waveform model development."
+    },
+    "links": [
+      [
+        "ACNS guidance for neonatal EEG",
+        "https://pubmed.ncbi.nlm.nih.gov/39752571/"
+      ],
+      [
+        "ACNS consensus on recording and infrastructure",
+        "https://www.acns.org/UserFiles/file/Consensus_Statement_on_Continuous_EEG_in.2.pdf"
+      ]
+    ]
+  },
+  {
+    "group": "Implants",
+    "title": "Vagus nerve and other implanted neurostimulators",
+    "summary": "Was a stimulator implanted, enabled, delivering therapy, replaced or removed?",
+    "fields": {
+      "Where to look": "Compare the operative narrative and implant log with neurology programming notes, interrogation reports and manufacturer programmer exports. In epilepsy studies, keep seizure diaries and caregiver observations as separate outcome sources.",
+      "Evidence over time": "A surgical consult and consent precede possible implantation. Seek the final components placed, the first documented activation and subsequent device status. A disabled generator may remain implanted. Record lead removal separately.",
+      "Age and setting": "For children, examine transition to adult epilepsy care and prior revisions. In adults with a long history of therapy, an early encounter at a new site can be a generator exchange. Search both systems where authorized.",
+      "What to extract": "Store target, model, generator and lead identifiers, enable state, programmed parameters, battery status and dates. Verify product-specific conventions. A programming visit alone cannot quantify stimulation delivered or seizure response.",
+      "Synthetic example": "“VNS generator exchanged. Original lead retained. Activation scheduled.” Record replacement of the vagus nerve stimulator generator and pending activation, with the existing lead carried forward."
+    },
+    "links": [
+      [
+        "FDA-hosted VNS component labeling example",
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf/P970003S207C.pdf"
+      ],
+      [
+        "Pediatric VNS revision case series",
+        "https://pubmed.ncbi.nlm.nih.gov/36434283/"
+      ]
+    ]
+  },
+  {
+    "group": "Implants",
+    "title": "Pacemakers and implantable defibrillators",
+    "summary": "Separate cardiac hardware presence, delivered therapy and remote follow-up.",
+    "fields": {
+      "Where to look": "Consult electrophysiology procedure records, implant and extraction logs, device clinic interrogations and vendor remote portals. Check whether transmissions reached an outside clinic before a transfer.",
+      "Evidence over time": "Confirm implantation from the final procedure record. Record remote enrollment, successful transmissions and therapy events separately. A connectivity gap is compatible with an operating implant. Look for explicit removal or deactivation by function.",
+      "Age and setting": "For children with congenital heart disease, preserve lead history through growth and transfer of care. In adults, record generator changes and selective deactivation of defibrillation independently from pacing.",
+      "What to extract": "Extract device class, lead or leadless configuration, component dates, monitoring coverage, pacing percentage with its interval, shocks and adjudication. Distinguish report generation time from the actual event timestamp.",
+      "Synthetic example": "“No transmissions after move. In-office interrogation confirms pacing.” Mark an interruption in remote data and evidence of ongoing pacing at review."
+    },
+    "links": [
+      [
+        "HRS remote device clinic consensus",
+        "https://www.hrsonline.org/wp-content/uploads/2025/02/2023-HRS-EHRA-APHRS-LAHRS-Remote-Device-Clinic.pdf"
+      ],
+      [
+        "Pediatric remote monitoring study",
+        "https://pubmed.ncbi.nlm.nih.gov/38493457/"
+      ]
+    ]
+  },
+  {
+    "group": "Implants",
+    "title": "Joint replacements and orthopedic hardware",
+    "summary": "Which components remained implanted after each operation, on which side?",
+    "fields": {
+      "Where to look": "Link operative reports and final implant logs to materials management, scanned labels, arthroplasty registries and external revision records. Compare billing lines with the final disposition of each part.",
+      "Evidence over time": "Preoperative templating and items opened in the operating room can include parts never implanted. Resolve implanted, wasted, exchanged and retained components. Seek later imaging or revision evidence where current presence is the endpoint.",
+      "Age and setting": "For growing children, distinguish lengthening or planned hardware removal from failure. In adults, keep staged bilateral operations and partial revisions separate. Classify reason for revision only when documented.",
+      "What to extract": "Capture joint, side, fixation, manufacturer, catalog, lot and device identifier where permitted. Count components, operations and patients independently. Record follow-up gaps and death as a competing event when estimating revision risk.",
+      "Synthetic example": "“Left hip liner exchanged. Shell and stem retained.” Record a left revision with a new liner and two retained components. The original hip date remains unchanged."
+    },
+    "links": [
+      [
+        "American Joint Replacement Registry data elements",
+        "https://www.aaos.org/globalassets/registries/data-submission-support-resources/ajrr-data-elements-collected.pdf"
+      ],
+      [
+        "EHR implant registry accuracy study",
+        "https://pubmed.ncbi.nlm.nih.gov/33720372/"
+      ],
+      [
+        "Expandable prosthesis outcomes in children",
+        "https://pubmed.ncbi.nlm.nih.gov/23482259/"
+      ]
+    ]
+  },
+  {
+    "group": "Digital & diagnostic",
+    "title": "Continuous glucose monitoring and insulin pumps",
+    "summary": "Distinguish sensor wear, displayed glucose, pump delivery and automated insulin delivery.",
+    "fields": {
+      "Where to look": "Review diabetes educator notes and clinic uploads. Request the authorized sensor, pump and controller exports, including device changes and report windows. Use pharmacy or supplier records to identify possible gaps in access.",
+      "Evidence over time": "Prescription, shipment, training, sensor start and first usable reading are distinct. Identify pump delivery and automated mode from their own logs. A sensor outage may coexist with manual pump use. Verify stops and restarts.",
+      "Age and setting": "For children, distinguish caregiver follower accounts and school views from the actual wearer. For adults, identify personal use versus a short professional monitoring session.",
+      "What to extract": "Capture sensor generation, algorithm version, units, clock changes, valid sensor time, automated mode duration and pump suspensions. Deduplicate mirrored feeds. Calculate percentages with explicit observed and eligible time.",
+      "Synthetic example": "“Sensor active all week. Pump in manual mode for two days.” Count those two days as sensor observation and manual mode. Check the remaining days individually before labeling them automated."
+    },
+    "links": [
+      [
+        "FDA automated system components",
+        "https://www.fda.gov/medical-devices/artificial-pancreas-device-system/what-pancreas-what-artificial-pancreas-device-system"
+      ],
+      [
+        "Study of CGM sharing in youth",
+        "https://pubmed.ncbi.nlm.nih.gov/30701468/"
+      ]
+    ]
+  },
+  {
+    "group": "Digital & diagnostic",
+    "title": "Wearables, accelerometers and remote sensors",
+    "summary": "Can a derived activity measure be attributed to the right wearer and a valid observation window?",
+    "fields": {
+      "Where to look": "Check enrollment, assignment, shipment and replacement logs. Retrieve raw or processed research platform exports, companion app synchronization records, participant diaries and vendor definitions for each metric.",
+      "Evidence over time": "Activation supports account setup. Seek sensor evidence of wear and classify valid time using a prespecified rule. Separate nonwear, dead battery, failed synchronization, replacement and withdrawal. Preserve the last observed day and return date.",
+      "Age and setting": "For children, record who charged and wore the device and whether school allowed it. For adults with ALS, evaluate how mobility aids, reduced arm movement or a wheelchair affect the chosen endpoint.",
+      "What to extract": "Store body location, laterality, sample rate, time zone, firmware, processing version and wear algorithm. Test alternative valid-day thresholds. A zero step count with no signal carries different information from an observed sedentary period.",
+      "Synthetic example": "“Week shows zero steps. Raw file ends Monday. Replacement mailed Friday.” Flag unobserved dates. Leave activity during the gap unknown."
+    },
+    "links": [
+      [
+        "FDA guidance on remote acquisition in studies",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/digital-health-technologies-remote-data-acquisition-clinical-investigations"
+      ],
+      [
+        "NHANES wrist accelerometer wear study",
+        "https://pubmed.ncbi.nlm.nih.gov/37703285/"
+      ]
+    ]
+  },
+  {
+    "group": "Digital & diagnostic",
+    "title": "Laboratory analyzers and in vitro diagnostics",
+    "summary": "Which instrument, assay and specimen produced the result used in an analysis?",
+    "fields": {
+      "Where to look": "Start with the laboratory information system, point-of-care middleware, accession records and corrected reports. Ask the laboratory for instrument assignments, reagent lot history and platform change dates. Reference laboratories may hold the details.",
+      "Evidence over time": "An order and specimen collection precede an analytic run. Check assay completion, invalid runs, repeat tests and final release. A platform retirement closes a local availability period. Individual exposure belongs to the specimen run.",
+      "Age and setting": "For newborns and children, capture age at collection in appropriate units, specimen matrix and age-specific reference intervals. For adults, check for method changes across sites and longitudinal follow-up.",
+      "What to extract": "Extract analyte, method, device, specimen, lot, units, detection limits, flags and result status. Retain the correction history. Matching test codes alone cannot establish cross-platform comparability.",
+      "Synthetic example": "“Same glucose test name, heel-stick whole blood at bedside and plasma in central lab.” Keep both results with separate method and specimen context."
+    },
+    "links": [
+      [
+        "FDA in vitro diagnostics overview",
+        "https://www.fda.gov/medical-devices/ivd-regulatory-assistance/overview-ivd-regulation"
+      ],
+      [
+        "CALIPER pediatric point-of-care intervals",
+        "https://pubmed.ncbi.nlm.nih.gov/34050355/"
+      ]
+    ]
+  },
+  {
+    "group": "Digital & diagnostic",
+    "title": "MRI, CT and imaging equipment",
+    "summary": "Can each image series be linked to the scanner and software that produced it?",
+    "fields": {
+      "Where to look": "Match radiology orders and reports to the image archive, modality worklist, scanner logs and DICOM metadata. Ask whether external images, reconstructed series and acquisition metadata survive the export.",
+      "Evidence over time": "Separate scheduling, attempted acquisition, usable series, report and later reprocessing. Record interrupted scans and missing sequences. Confirm machine upgrades and retirement dates against the equipment inventory.",
+      "Age and setting": "For neonates, capture age at scan, transfer timing, motion and abbreviated protocols. For adults, distinguish scheduled follow-up from repeat acquisition after a failed sequence. Record sedation when relevant to the endpoint.",
+      "What to extract": "Retain study and series keys under appropriate controls. Inspect manufacturer (0008,0070), model (0008,1090), software (0018,1020), modality and acquisition parameters. Fields may be absent or describe a derived object’s producer. Audit protocol differences by site.",
+      "Synthetic example": "“MRI report available. Archive contains secondary captures only.” Count evidence of a study. Leave source sequence availability and scanner attribution unresolved."
+    },
+    "links": [
+      [
+        "DICOM equipment attributes",
+        "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.5.html"
+      ],
+      [
+        "Multiscanner diffusion MRI variability study",
+        "https://pubmed.ncbi.nlm.nih.gov/34270123/"
+      ]
+    ]
+  },
+  {
+    "group": "Digital & diagnostic",
+    "title": "Medical software and AI-assisted interpretation",
+    "summary": "Did a specific software version process this case, display a result and influence a decision?",
+    "fields": {
+      "Where to look": "Review intended-use documentation and the local deployment register. Ask for versioned inference logs, input eligibility rules, interface delivery receipts, user audit events and signed interpretations. Check vendor-hosted services separately.",
+      "Evidence over time": "A purchased license or enabled feature establishes availability. Distinguish eligible, invoked, successfully processed, displayed, reviewed and acted upon. Track silent evaluation periods, downtime, rollback and retirement. Check regulatory status by function and jurisdiction.",
+      "Age and setting": "Compare intended and observed age ranges. Look for pediatric exclusions and site-specific routing rules. Report adult and pediatric denominators separately and examine performance where a suitable reference standard exists.",
+      "What to extract": "Extract model and configuration versions, threshold, input quality, timestamps, output, failed runs and human review. Align analyses to rollout dates and workflow changes. A signed report alone cannot establish influence.",
+      "Synthetic example": "“Algorithm scored every scan during silent testing. Readers could not see results.” Record processing for technical evaluation and exclude these scans from clinician exposure."
+    },
+    "links": [
+      [
+        "FDA software as a medical device",
+        "https://www.fda.gov/medical-devices/digital-health-center-excellence/software-medical-device-samd"
+      ],
+      [
+        "FDA guidance on AI device software changes",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
+      ]
+    ]
+  }
+]

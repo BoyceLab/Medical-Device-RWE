@@ -1,0 +1,128 @@
+{
+  "resourceType": "Bundle",
+  "id": "fhir-r5-aac",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "https://example.org/r5/fhir/Patient/child-demo",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "child-demo",
+        "birthDate": "2016"
+      }
+    },
+    {
+      "fullUrl": "https://example.org/r5/fhir/RelatedPerson/caregiver-demo",
+      "resource": {
+        "resourceType": "RelatedPerson",
+        "id": "caregiver-demo",
+        "patient": {
+          "reference": "Patient/child-demo"
+        },
+        "relationship": [
+          {
+            "text": "Parent"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/r5/fhir/Device/aac-loaner",
+      "resource": {
+        "resourceType": "Device",
+        "id": "aac-loaner",
+        "identifier": [
+          {
+            "system": "https://example.org/loan-program",
+            "value": "TRAIN-AAC-02"
+          }
+        ],
+        "type": [
+          {
+            "text": "Speech-generating device with eye-gaze access"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/r5/fhir/DeviceRequest/aac-order",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "aac-order",
+        "status": "completed",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/child-demo"
+        },
+        "code": {
+          "concept": {
+            "text": "Speech-generating device with eye-gaze access"
+          }
+        },
+        "authoredOn": "2025-09-02",
+        "note": [
+          {
+            "text": "Request a temporary unit while funding for a permanent device is reviewed."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/r5/fhir/DeviceDispense/aac-handoff",
+      "resource": {
+        "resourceType": "DeviceDispense",
+        "id": "aac-handoff",
+        "status": "completed",
+        "basedOn": [
+          {
+            "reference": "DeviceRequest/aac-order"
+          }
+        ],
+        "device": {
+          "reference": {
+            "reference": "Device/aac-loaner"
+          }
+        },
+        "subject": {
+          "reference": "Patient/child-demo"
+        },
+        "receiver": {
+          "reference": "RelatedPerson/caregiver-demo"
+        },
+        "preparedDate": "2025-09-08",
+        "whenHandedOver": "2025-09-10",
+        "note": [
+          {
+            "text": "Parent collected the school loan unit."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/r5/fhir/DeviceUsage/aac-report",
+      "resource": {
+        "resourceType": "DeviceUsage",
+        "id": "aac-report",
+        "status": "active",
+        "patient": {
+          "reference": "Patient/child-demo"
+        },
+        "informationSource": {
+          "reference": "RelatedPerson/caregiver-demo"
+        },
+        "device": {
+          "reference": {
+            "reference": "Device/aac-loaner"
+          }
+        },
+        "timingDateTime": "2025-09-16",
+        "dateAsserted": "2025-09-17",
+        "note": [
+          {
+            "text": "My child used this loaner in class on September 16. We have not used it at home. We are still waiting for a permanent device."
+          }
+        ]
+      }
+    }
+  ]
+}

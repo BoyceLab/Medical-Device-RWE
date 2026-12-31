@@ -1,0 +1,77 @@
+[
+  [
+    "Assessment or use?",
+    "PT evaluated the child for a power wheelchair. The child uses a manual chair at school.",
+    "Two devices and two events. Only one is described in use."
+  ],
+  [
+    "An AAC loaner",
+    "Trialed an eye-gaze SGD in clinic. A speech-generating device was ordered for home.",
+    "The clinician saw a trial. Delivery of the requested unit remains unknown."
+  ],
+  [
+    "Negation and experiencer",
+    "Mother uses a walker. The patient denies using a wheelchair.",
+    "One family member, one patient and no affirmative patient use."
+  ],
+  [
+    "A caregiver reports use",
+    "Father reports the child uses an AAC device at school. No SGD at home.",
+    "A reporter can describe someone else’s use. The two settings can differ."
+  ],
+  [
+    "Implant chronology",
+    "A VNS generator was implanted. The stimulator was activated at follow-up. The lead was retained.",
+    "Link the generic reference to a component only after checking the procedure. No removal of the lead is stated."
+  ],
+  [
+    "Delivery is postponed",
+    "Delivery of the power chair was delayed. The wheelchair has not arrived.",
+    "An anticipated delivery can still be pending."
+  ],
+  [
+    "Discontinuation",
+    "Previously used CPAP. No longer uses CPAP at home.",
+    "Do not carry prior use forward. Check whether discontinuation is temporary."
+  ],
+  [
+    "Code collision",
+    "ICD code reviewed. A PEG solution was prescribed.",
+    "These phrases alone do not support an implantable defibrillator or a feeding tube."
+  ],
+  [
+    "Two clauses",
+    "The patient uses a walker but declined a power chair.",
+    "Split contrasting clauses. A declined item does not cancel use of the first one."
+  ],
+  [
+    "Copied history",
+    "Family history: mother had a pacemaker. Prior note: patient used a wheelchair.",
+    "A copied status needs a new observation date."
+  ],
+  [
+    "Possible future use",
+    "May consider a feeding tube. The ventilator was not ordered.",
+    "Consideration and a negated order do not establish exposure."
+  ],
+  [
+    "Access versus activity",
+    "The family received a CGM. The sensor stopped syncing.",
+    "A synchronization failure leaves wear unknown."
+  ],
+  [
+    "Deliberate blind spot",
+    "Navigates the kitchen using her new wheels.",
+    "An implicit reference can evade a dictionary. Sample unflagged records to estimate missed cases."
+  ],
+  [
+    "Service versus equipment",
+    "The therapist repaired the wheelchair. A cushion was delivered.",
+    "The accessory and the chair require separate event records."
+  ],
+  [
+    "Device versus test",
+    "EEG was ordered. A cooling blanket was removed.",
+    "A request for a test does not identify which acquisition system was used."
+  ]
+]

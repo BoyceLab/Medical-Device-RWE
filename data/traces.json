@@ -1,0 +1,107 @@
+[
+  [
+    "Wheelchair",
+    "A new power chair",
+    "A child uses a borrowed manual chair while the family seeks a power chair.",
+    [
+      [
+        "04 Feb",
+        "Physical therapy",
+        "Evaluated for powered mobility.",
+        "Assessment",
+        "The visit confirms an evaluation. An order, a delivery and use of the new chair each need separate evidence."
+      ],
+      [
+        "21 Feb",
+        "Equipment order",
+        "Power chair ordered with custom seating.",
+        "Request",
+        "The clinic requested equipment. Approval and arrival are still unknown."
+      ],
+      [
+        "06 Apr",
+        "Supplier record",
+        "Family signed for the power chair.",
+        "Receipt",
+        "The family received the chair. A signature cannot tell us whether the child can use it."
+      ],
+      [
+        "24 Apr",
+        "Home follow-up",
+        "Parent reports use at home every morning.",
+        "Reported use",
+        "The parent describes a setting and frequency. Keep the date of first use unknown unless someone reports it."
+      ]
+    ]
+  ],
+  [
+    "AAC",
+    "A speech-generating device",
+    "A student uses different ways to communicate at school and at home.",
+    [
+      [
+        "10 Sep",
+        "Speech clinic",
+        "Evaluated for eye-gaze access.",
+        "Assessment",
+        "The evaluation concerns an access method. The record does not establish a personal device."
+      ],
+      [
+        "18 Sep",
+        "School team",
+        "Tried a loaner during one lesson.",
+        "Trial",
+        "This is observed trial use in a classroom. Routine availability and home access remain unknown."
+      ],
+      [
+        "01 Oct",
+        "Teacher report",
+        "Uses the school SGD at lunch each day.",
+        "School use",
+        "The report supports routine school use of a loaner. Ownership is a separate question."
+      ],
+      [
+        "16 Oct",
+        "Family report",
+        "School device stays in the classroom.",
+        "Access gap",
+        "School use and lack of home access can both be true. Ask separately about other communication methods at home."
+      ]
+    ]
+  ],
+  [
+    "Implant",
+    "An implanted stimulator",
+    "A team follows an implanted generator and its leads across two procedures.",
+    [
+      [
+        "08 Mar",
+        "Surgical consult",
+        "Discussed a nerve stimulator.",
+        "Consideration",
+        "The consultation identifies an option. No procedure has been documented yet."
+      ],
+      [
+        "20 Apr",
+        "Operating room",
+        "Generator and lead implanted.",
+        "Implantation",
+        "The final operative record supports placement. Record individual components and verify later activation."
+      ],
+      [
+        "04 May",
+        "Device clinic",
+        "Stimulation enabled at follow-up.",
+        "Activation",
+        "Programming documents activation on this date. Ongoing delivery requires additional evidence."
+      ],
+      [
+        "11 Nov",
+        "Revision log",
+        "Generator replaced. Lead retained.",
+        "Revision",
+        "Close the original generator interval, open a new one and continue the original lead interval."
+      ]
+    ]
+  ]
+]

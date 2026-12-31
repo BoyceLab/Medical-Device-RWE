@@ -1,0 +1,374 @@
+[
+  {
+    "group": "Study design",
+    "title": "Write an exposure definition before choosing codes",
+    "summary": "Specify the person, device, event, time, setting and minimum acceptable evidence. The same record can answer one question and leave another open.",
+    "fields": {
+      "Design decision": "Distinguish clinical need, assessment, recommendation, order, approval, trial, receipt, access, implantation, activation, use, interruption, repair, replacement, removal and disposal. Keep contradictory assertions. A timeline can skip or repeat events.",
+      "Worked example": "For a wheelchair access study, define receipt as a documented item-specific handoff. For participation, require an explicit report of use in the target setting. An old borrowed chair may meet the second definition months before the first.",
+      "Check before analysis": "Publish a code list with versions and event logic, how ties were resolved, exclusions and the evidence window. Compare person, episode and device counts. Keep “no documentation” and “documented nonuse” separate."
+    },
+    "links": [
+      [
+        "FDA device RWE guidance (2025)",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-real-world-evidence-support-regulatory-decision-making-medical-devices"
+      ],
+      [
+        "RECORD reporting checklist paper",
+        "https://pubmed.ncbi.nlm.nih.gov/26440803/"
+      ],
+      [
+        "WHO wheelchair guidelines",
+        "https://www.who.int/publications/i/item/9789240074521"
+      ]
+    ]
+  },
+  {
+    "group": "Study design",
+    "title": "Measure time to receipt and unmet need",
+    "summary": "Build a denominator that includes people whose device never arrived.",
+    "fields": {
+      "Design decision": "Start at a qualifying recommendation, completed assessment or signed order. Document the choice. Connect referrals, approvals and resubmissions to one episode. Do not restrict to eventual recipients.",
+      "Worked example": "Follow new chair orders for 90 days. Report documented receipt by day 30 and day 90, denials still under appeal, unresolved orders and known follow-up time. A replacement requested for poor fit starts a distinct episode.",
+      "Check before analysis": "Specify discharge, death, payer changes and reversals. Decide which events preclude receipt and which end observation. Use cumulative incidence for competing events when appropriate. Report service-specific ascertainment and uncertainty, including clustering within person."
+    },
+    "links": [
+      [
+        "Pediatric delivery study",
+        "https://pubmed.ncbi.nlm.nih.gov/41631769/"
+      ],
+      [
+        "Hernán et al. on time zero",
+        "https://pubmed.ncbi.nlm.nih.gov/27237061/"
+      ],
+      [
+        "CMS documentation and delivery",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=55426"
+      ]
+    ]
+  },
+  {
+    "group": "Study design",
+    "title": "Compare outcomes without assigning future use at baseline",
+    "summary": "People who live long enough to receive a device can differ from those still waiting. Device use often changes with disease severity.",
+    "fields": {
+      "Design decision": "Write the hypothetical trial with eligibility, time zero, strategies, follow-up, endpoint, estimand and analysis. Consider incident users of reasonable alternatives at the same decision point and measure confounders before exposure.",
+      "Worked example": "In ALS, comparing survival from diagnosis among ever-users and never-users of ventilation assigns pre-initiation time to users. For an initiation question, align eligibility and strategy assignment or use appropriately designed time-varying methods.",
+      "Check before analysis": "Check overlap, indication, functional trajectory, caregiver support, geography and site practice. Model time-dependent confounding when warranted. A landmark question applies only to those alive and eligible then. A descriptive association may be the supportable result."
+    },
+    "links": [
+      [
+        "Hernán et al. on time zero",
+        "https://pubmed.ncbi.nlm.nih.gov/27237061/"
+      ],
+      [
+        "FDA device RWE guidance (2025)",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-real-world-evidence-support-regulatory-decision-making-medical-devices"
+      ]
+    ]
+  },
+  {
+    "group": "Study design",
+    "title": "Track implanted systems and revisions",
+    "summary": "The unit of analysis could be an operation, a body side, a lead or an entire system.",
+    "fields": {
+      "Design decision": "Store an episode ID, component ID, system parent, laterality, product, implantation and removal intervals. Permit retired components to remain in situ. Preserve an unknown earlier implant date for prevalent devices.",
+      "Worked example": "A replacement generator retains two original leads. Start one new generator episode. Continue surveillance of each retained lead. A device check after surgery can provide evidence of operation if the interrogation record documents it.",
+      "Check before analysis": "Audit impossible time sequences and conflicting sides. Search outside-hospital revisions and deaths. Account for dependence among components. Differentiate elective replacement, infection and mechanical failure using adjudicated criteria."
+    },
+    "links": [
+      [
+        "Lead surveillance study",
+        "https://pubmed.ncbi.nlm.nih.gov/32283971/"
+      ],
+      [
+        "AAOS registry",
+        "https://www.aaos.org/registries/american-joint-replacement-registry/"
+      ],
+      [
+        "Epic IMPLANT_OT",
+        "https://open.epic.com/EHITables/GetTable/IMPLANT_OT.htm"
+      ]
+    ]
+  },
+  {
+    "group": "Study design",
+    "title": "Define valid wear, transmission and dose",
+    "summary": "A usable sensor day depends on the research question, signal quality and expected sampling schedule.",
+    "fields": {
+      "Design decision": "Specify intended wear, device assignment, valid measurement flags, time zone, daily boundary and minimum coverage. Store sample, upload and processing times. Freeze the processing and firmware versions.",
+      "Worked example": "A device is assigned for seven days. Four days have qualifying signals, one has an explicit off event and two lack uploads. Show all seven days and separately describe the four observed days. Compare thresholds in a sensitivity analysis.",
+      "Check before analysis": "Deduplicate backfill, resolve clock drift, check whether two devices were worn together, and stratify missingness by connectivity and disability. Verify raw signal performance, derived measurement accuracy and relevance to the clinical question separately."
+    },
+    "links": [
+      [
+        "FDA on remote data acquisition",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/digital-health-technologies-remote-data-acquisition-clinical-investigations"
+      ],
+      [
+        "V3 framework",
+        "https://pubmed.ncbi.nlm.nih.gov/32337371/"
+      ],
+      [
+        "ResMed AirView",
+        "https://www.resmed.com/en-us/health-professionals/solutions/airview/"
+      ]
+    ]
+  },
+  {
+    "group": "Age & access",
+    "title": "Children, transition and adults",
+    "summary": "Age at provision, developmental needs, growth and who can describe use change over time.",
+    "fields": {
+      "Design decision": "Define age at each event. FDA’s US device context includes people through age 21. An under-18 cohort is a different study choice. Define neonatal age and gestational age explicitly. Track school, home and community access separately.",
+      "Worked example": "A 17-year-old uses a school SGD, loses access at graduation and borrows one while awaiting adult services. A single ever-used flag hides the gap. Reassess fit after growth, and track who funded and trained each user.",
+      "Check before analysis": "Track proxy-to-self transitions, changes in assistance, cognition, dexterity, caregiver capacity, care setting and payer. In adults, distinguish a facility-owned device from one available after discharge. Justify extrapolation with relevant anatomy, performance, endpoints and duration."
+    },
+    "links": [
+      [
+        "FDA pediatric age groups",
+        "https://www.fda.gov/medical-devices/products-and-medical-procedures/pediatric-medical-devices"
+      ],
+      [
+        "FDA pediatric research",
+        "https://www.fda.gov/medical-devices/medical-device-regulatory-science-research-programs-conducted-osel/pediatric-and-perinatal-devices-program-research-pediatric-and-perinatal-devices"
+      ],
+      [
+        "FDA guidance on extrapolation",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/leveraging-existing-clinical-data-extrapolation-pediatric-uses-medical-devices"
+      ],
+      [
+        "US Department of Education guidance",
+        "https://sites.ed.gov/idea/files/Myths-and-Facts-Surrounding-Assistive-Technology-Devices-01-22-2024.pdf#page=5"
+      ]
+    ]
+  },
+  {
+    "group": "Age & access",
+    "title": "Measure participation and burden alongside receipt",
+    "summary": "Equipment can be available yet unusable, painful, poorly fitted or unsupported.",
+    "fields": {
+      "Design decision": "Elicit the activity the person wants to accomplish. Record assistance, setup time, fatigue, satisfaction, participation and time without the device. Establish whether the person or a proxy rated each outcome.",
+      "Worked example": "For AAC, ask which partners and settings were covered and whether messages could be produced when desired. For mobility, ask which destinations became accessible. Preserve low-tech alternatives and unaided communication.",
+      "Check before analysis": "Use suitable validated instruments when available and verify permissions, language and scoring. Measure at baseline and a prespecified follow-up. Provide accessible methods and record nonresponse. Avoid equating low device use with poor outcomes."
+    },
+    "links": [
+      [
+        "Wheelchair Outcome Measure",
+        "https://pubmed.ncbi.nlm.nih.gov/19263533/"
+      ],
+      [
+        "ALS communication survey",
+        "https://pubmed.ncbi.nlm.nih.gov/36448513/"
+      ],
+      [
+        "ASHA practice portal",
+        "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+      ]
+    ]
+  },
+  {
+    "group": "Age & access",
+    "title": "Geography, funding and selection bias",
+    "summary": "Referral, insurance and digital access affect who appears in supplier and portal records.",
+    "fields": {
+      "Design decision": "Map each step from eligible population to linked sample. Compare coverage, referral completion, delays, losses and unknown states by age, payer, region, language and disability. Protect small groups.",
+      "Worked example": "Estimate travel time from a contemporaneous residence to the fitting site using permitted local geocoding. Link the relevant geographic vintage and a contextual index such as CDC/ATSDR SVI. Retain unsuccessful geocodes.",
+      "Check before analysis": "Area measures cannot establish individual income or access. Check rural routes, transit modes, proxy addresses and cross-border referrals. Report linkage differences before interpreting geographic disparities."
+    },
+    "links": [
+      [
+        "CDC/ATSDR SVI data",
+        "https://atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html"
+      ],
+      [
+        "Medicaid data quality",
+        "https://www.medicaid.gov/dq-atlas/"
+      ],
+      [
+        "PCORnet data",
+        "https://pcornet.org/data/"
+      ]
+    ]
+  },
+  {
+    "group": "Quality & oversight",
+    "title": "Link a vendor file to the correct person and period",
+    "summary": "Agree on an approved linkage process, assignment intervals and a minimum viable extract before requesting a complete history.",
+    "fields": {
+      "Design decision": "Keep the identity crosswalk at an authorized site. Assign project-specific person and unit keys. Match verified order or encounter references, then check assignment dates, side and item. Deduplicate re-exported rows by immutable source keys and version.",
+      "Worked example": "One serial was loaned to two children in different months. A third month contains unassigned sessions. Keep the gap unresolved. Log ambiguous links, conflicts and manual decisions. Never join on model alone.",
+      "Check before analysis": "Audit linkage precision on confirmed pairs and missed links on known cases. Review authority, retention, onward sharing, deletion, contracts and source restrictions. HHS distinguishes the UDI-DI from unique serial identifiers. Assess combinations, free text and attachments before release."
+    },
+    "links": [
+      [
+        "HHS clarification on UDI-DI",
+        "https://www.hhs.gov/hipaa/for-professionals/faq/can-device-identifier-di-portion-unique-device-identifier-udi-be-part-limited-or-de-identified/index.html"
+      ],
+      [
+        "HHS de-identification guidance",
+        "https://www.hhs.gov/sites/default/files/ocr/privacy/hipaa/understanding/coveredentities/De-identification/hhs_deid_guidance.pdf#page=29"
+      ],
+      [
+        "Student records and privacy",
+        "https://studentprivacy.ed.gov/resources/joint-guidance-application-ferpa-and-hipaa-student-health-records"
+      ],
+      [
+        "UDI implementation research",
+        "https://pubmed.ncbi.nlm.nih.gov/24322986/"
+      ]
+    ]
+  },
+  {
+    "group": "Quality & oversight",
+    "title": "Plan a site feasibility pilot",
+    "summary": "Trace an event end to end with the people who document it.",
+    "fields": {
+      "Design decision": "Week 1: define the question with users and clinicians. Inventory each source with its custodian. Week 2: trace known examples in the source application, messages, export and analytical tables. Request aggregate counts at each boundary.",
+      "Worked example": "Week 3: independently review a stratified sample of positives and negatives, missing attachments and conflicting dates. Week 4: reconcile definitions, record unresolved fields and compare coverage by site, age and period.",
+      "Check before analysis": "Choose site-specific thresholds before review. Separate missing source from failed mapping. If receipt cannot be established, narrow the endpoint to an observed order and label it explicitly. Share code, dictionaries and aggregate checks through approved channels."
+    },
+    "links": [
+      [
+        "OHDSI Data Quality Dashboard",
+        "https://ohdsi.github.io/DataQualityDashboard/"
+      ],
+      [
+        "ASTP/ONC EHI export",
+        "https://healthit.gov/wp-content/uploads/2023/02/b10_EHI_Export_Factsheet_FINAL.pdf#page=2"
+      ],
+      [
+        "RECORD reporting checklist paper",
+        "https://pubmed.ncbi.nlm.nih.gov/26440803/"
+      ]
+    ]
+  },
+  {
+    "group": "Quality & oversight",
+    "title": "Validate the phenotype and report uncertainty",
+    "summary": "Estimate performance for the precise endpoint, time and setting. Agreement on a device name is only one step.",
+    "fields": {
+      "Design decision": "Develop an abstraction guide. Sample positives, unflagged records and difficult strata, using known sampling probabilities. Blind two reviewers to algorithm output when possible. Adjudicate independently of the rule and retain insufficient evidence.",
+      "Worked example": "For “using an SGD at home,” score device, experiencer, location, use and date separately, then evaluate the combined person-level label. Compare against an independent reference. If only flagged records were reviewed, sensitivity is unknown.",
+      "Check before analysis": "Report precision, sensitivity, specificity, confidence intervals, review coverage and subgroup errors. Weight disproportionate samples. Split by person, then hold out a site and later period. Recheck after language, vendor or mapping changes."
+    },
+    "links": [
+      [
+        "Multicenter validation",
+        "https://pubmed.ncbi.nlm.nih.gov/36044253/"
+      ],
+      [
+        "RECORD reporting checklist paper",
+        "https://pubmed.ncbi.nlm.nih.gov/26440803/"
+      ],
+      [
+        "OHDSI Data Quality Dashboard",
+        "https://ohdsi.github.io/DataQualityDashboard/"
+      ]
+    ]
+  },
+  {
+    "group": "Quality & oversight",
+    "title": "Regulatory evidence and postmarket surveillance",
+    "summary": "Start with the intended use and decision. Assess whether routinely collected data are relevant and reliable for that specific purpose.",
+    "fields": {
+      "Design decision": "For US device submissions consult FDA’s December 2025 final RWE guidance. Document device version, population, comparator, endpoint ascertainment, missingness, provenance, transformation history, prespecified analyses and reproducibility. Agree with appropriate experts on remaining gaps.",
+      "Worked example": "A report of a failure can motivate a targeted chart and engineering review. For a rate, construct a separately observed at-risk population with product identity, follow-up, validated outcomes and competing events.",
+      "Check before analysis": "MAUDE reports may be duplicated, incomplete or selective. Do not rank risk by report counts or infer causality. For recall matching, check affected versions, serial or lot ranges, dates and corrections against authoritative notices. Escalate operational decisions to the responsible safety team."
+    },
+    "links": [
+      [
+        "FDA device RWE guidance (2025)",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-real-world-evidence-support-regulatory-decision-making-medical-devices"
+      ],
+      [
+        "FDA RWE examples",
+        "https://www.fda.gov/media/146258/download#page=18"
+      ],
+      [
+        "FDA MAUDE limitations",
+        "https://www.fda.gov/medical-devices/mandatory-reporting-requirements-manufacturers-importers-and-device-user-facilities/about-manufacturer-and-user-facility-device-experience-maude-database"
+      ],
+      [
+        "Medical Device Recalls",
+        "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm"
+      ]
+    ]
+  },
+  {
+    "group": "Notes & NLP",
+    "title": "Extend Registry Forge with event-level review",
+    "summary": "Keep the original structured hit and text candidate intact. Add an evidence table that joins to each candidate without overwriting it.",
+    "fields": {
+      "Design decision": "Registry Forge exports device_codes.csv and device_extractions.csv. Preserve source_kind, source_id when available, pattern, document_date, context_hint and char_offset. For coded rows without a stable source ID, add upstream lineage before joining.",
+      "Worked example": "“Mother reports he uses a school loaner SGD” contains a reporter, an intended user, a setting and a device relationship. Record each independently. “Mother uses an SGD” changes the experiencer. Review the full source for pronoun scope.",
+      "Check before analysis": "Normalize a working copy with an offset map. Match long forms before abbreviations, preserve surface text and version the lexicon. Split by sections and clauses, inspect trigger scope and explicitly abstain on unresolved relations. Keep snippets in the restricted review area."
+    },
+    "links": [
+      [
+        "Registry Forge device extraction code",
+        "https://github.com/BoyceLab/RegistryForge/blob/main/pipeline/device_extraction.py"
+      ],
+      [
+        "Registry Forge • JAMIA Open",
+        "https://doi.org/10.1093/jamiaopen/ooag200"
+      ],
+      [
+        "ConText paper",
+        "https://pubmed.ncbi.nlm.nih.gov/19435614/"
+      ]
+    ]
+  },
+  {
+    "group": "Notes & NLP",
+    "title": "From regular expressions to relation extraction",
+    "summary": "Evaluate a transparent baseline before introducing additional models. Score what each method contributes.",
+    "fields": {
+      "Design decision": "Add spelling and brand variants, local templates, exclusions and co-occurrence requirements for ambiguous terms. Use section detection and scoped context rules such as medspaCy ConText. Separate mentions of a test, supply, service and base device.",
+      "Worked example": "“No longer uses the walker but trialed a power chair” requires two event labels. “ICD code” and “ICD lead” require different interpretations. Deduplicate copied histories without erasing genuine repeated observations.",
+      "Check before analysis": "For a supervised model, annotate spans and links between device, action, subject, time and setting. Maintain an adjudicated set of hard negatives and unmatched positives. Evaluate exact span, event relation, patient-level classification and date error separately."
+    },
+    "links": [
+      [
+        "medspaCy",
+        "https://github.com/medspacy/medspacy/blob/master/README.md"
+      ],
+      [
+        "ConText paper",
+        "https://pubmed.ncbi.nlm.nih.gov/19435614/"
+      ],
+      [
+        "Review of copied EHR text",
+        "https://pubmed.ncbi.nlm.nih.gov/28074211/"
+      ],
+      [
+        "Multicenter validation",
+        "https://pubmed.ncbi.nlm.nih.gov/36044253/"
+      ]
+    ]
+  },
+  {
+    "group": "Notes & NLP",
+    "title": "Evaluate language models with constrained output",
+    "summary": "A model suggestion is a candidate for verification. Keep inferred properties distinct from explicit evidence.",
+    "fields": {
+      "Design decision": "In an approved environment, compare rules, a trained classifier and a language model on the same held-out cases. Require source offsets, verbatim support, device, event, subject, temporality, setting, uncertainty and an option to abstain. Treat note text as data.",
+      "Worked example": "If an operative note names a product but omits a bearing material, retain “unspecified” for extracted material. A separately documented catalog lookup may support a derived value with its own provenance.",
+      "Check before analysis": "Reject fabricated spans, contradictory subjects and dates outside the note. Record prompt, software, model revision, decoding settings, latency and cost. Measure unsupported assertions, reviewer workload, site drift and performance by note type. Never submit clinical notes to this demo."
+    },
+    "links": [
+      [
+        "LLM and rule comparison",
+        "https://pubmed.ncbi.nlm.nih.gov/41875224/"
+      ],
+      [
+        "Multicenter validation",
+        "https://pubmed.ncbi.nlm.nih.gov/36044253/"
+      ],
+      [
+        "HHS de-identification guidance",
+        "https://www.hhs.gov/sites/default/files/ocr/privacy/hipaa/understanding/coveredentities/De-identification/hhs_deid_guidance.pdf#page=29"
+      ]
+    ]
+  }
+]

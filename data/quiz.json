@@ -1,0 +1,134 @@
+[
+  [
+    "Mobility",
+    "A billing record shows an initial PT evaluation. Which endpoint is supported?",
+    [
+      "Personal wheelchair acquired",
+      "A billed therapy assessment",
+      "Daily chair use"
+    ],
+    1,
+    "A generic evaluation does not specify the device. Retrieve the assessment, order and item-level handoff for later milestones."
+  ],
+  [
+    "AAC",
+    "A child uses a borrowed school SGD each day. There is no equipment claim. Which label fits?",
+    [
+      "Routine school use with home access unknown",
+      "No device use",
+      "Family-owned device"
+    ],
+    0,
+    "Provision, ownership, setting and use are independent. Education and lending records may be separate from health care."
+  ],
+  [
+    "Implants",
+    "A device appears on an OR pick list and is later marked wasted. What should enter the implant cohort?",
+    [
+      "Every line on the pick list",
+      "The most expensive item",
+      "Only components with evidence of placement"
+    ],
+    2,
+    "Check the final log, operative report and component dispositions. A supply chain event does not establish placement."
+  ],
+  [
+    "Standards",
+    "A FHIR R4 DeviceRequest has status completed. What should you do to assess current use?",
+    [
+      "Use the request date as first use",
+      "Find a dated use statement or linked observation and check its meaning",
+      "Treat every completed request as active use"
+    ],
+    1,
+    "Workflow completion is insufficient. Check subject, effective period, source and setting."
+  ],
+  [
+    "OMOP",
+    "A DEVICE_EXPOSURE row starts on the order date. How should you classify the date?",
+    [
+      "Verified first day of use",
+      "Confirmed delivery",
+      "A recorded start whose meaning depends on the source and ETL"
+    ],
+    2,
+    "Review provenance. The source can be a prescription or a record of actual exposure."
+  ],
+  [
+    "Monitoring",
+    "A vendor portal has no upload for six days. Which result is defensible?",
+    [
+      "Transmission missing, use unresolved",
+      "Six zero-use days",
+      "Device definitely returned"
+    ],
+    0,
+    "Check assignment, connectivity, storage and delayed uploads. A reliable off signal is different from a missing signal."
+  ],
+  [
+    "Safety",
+    "Product A has more MAUDE reports than B. Which analysis follows?",
+    [
+      "Rank product safety directly",
+      "Investigate the signal using an exposed denominator and defined follow-up",
+      "Report the ratio as relative risk"
+    ],
+    1,
+    "Reporting is selective. Confirm product identity, duplicates, validated outcomes and time at risk."
+  ],
+  [
+    "NLP",
+    "Two reviewers examined only flagged records. Which quantity is still missing for sensitivity?",
+    [
+      "Device cost",
+      "Count of notes in the archive",
+      "True cases among unflagged records"
+    ],
+    2,
+    "Sampling unflagged records is essential for estimating missed cases. Account for the sampling design."
+  ],
+  [
+    "Timing",
+    "A person starts respiratory support a year after diagnosis. How should a comparison handle the prior year?",
+    [
+      "Assign the entire year to treated time",
+      "Align eligibility with the comparison and preserve pre-initiation time",
+      "Discard everyone who did not survive a year"
+    ],
+    1,
+    "Using future initiation to classify earlier time creates immortal time bias. The comparison needs an explicit time origin."
+  ],
+  [
+    "Revisions",
+    "A generator is replaced while the leads stay in place. Which exposure restarts?",
+    [
+      "The new generator only",
+      "Every component",
+      "None"
+    ],
+    0,
+    "Track component-specific intervals and link them to one system."
+  ],
+  [
+    "Identification",
+    "Two records share a UDI-DI. What do you know?",
+    [
+      "The same person was treated",
+      "The same unit was reused",
+      "They identify the same device model or version at the relevant packaging level"
+    ],
+    2,
+    "Unit-level linkage requires additional evidence. The product identifier alone cannot distinguish serials or recipients."
+  ],
+  [
+    "Participation",
+    "The chair was delivered, but the access ramp is unfinished. What extra outcome is useful?",
+    [
+      "Count the bill a second time",
+      "Ask about actual travel and participation in the target setting",
+      "Assume delivery met the mobility goal"
+    ],
+    1,
+    "A product can be available while the intended activity remains inaccessible."
+  ]
+]

@@ -1,0 +1,794 @@
+[
+  {
+    "group": "Code selection",
+    "title": "Choose a code system by the event",
+    "summary": "Start with a question such as “Was a powered wheelchair delivered?” A therapy service, equipment bill, clinical finding and product identifier answer different parts of it.",
+    "fields": {
+      "Professional services": "Search the claim line for HCPCS Level I (CPT) when looking for an evaluation, fitting or device management service. Read the corresponding therapy or procedure note to determine what happened.",
+      "Equipment and supplies": "Search HCPCS Level II for durable medical equipment, prosthetics, orthotics and supplies (DMEPOS). Record whether the line represents a base unit, part, consumable or another service. The same code can cover multiple commercial products.",
+      "Hospital and chart": "US inpatient facility procedure records use ICD-10-PCS. ICD-10-CM captures diagnoses and status across settings. Look for clinical findings in SNOMED CT, observations in LOINC and actual product identifiers in device and supply systems.",
+      "Scope and rights": "These are illustrative US search leads for research. Coverage varies by payer, jurisdiction and service date. Consult the applicable policies and licensed code sets. CPT is maintained and copyrighted by the American Medical Association. Check licensing before using, displaying or distributing CPT content."
+    },
+    "links": [
+      [
+        "CMS · HCPCS overview",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system"
+      ],
+      [
+        "CMS · ICD-10-CM and ICD-10-PCS files",
+        "https://www.cms.gov/medicare/coding-billing/icd-10-codes"
+      ],
+      [
+        "AMA · CPT licensing",
+        "https://www.ama-assn.org/practice-management/cpt/cpt-licensing-frequently-asked-questions-faqs"
+      ],
+      [
+        "CMS · Quarterly HCPCS files",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system/quarterly-update"
+      ]
+    ]
+  },
+  {
+    "group": "Code selection",
+    "title": "Build a dated code list",
+    "summary": "A change in reimbursement terminology can create an artificial trend in adoption.",
+    "fields": {
+      "Select the release": "Match HCPCS Level II to the applicable quarterly file and CPT to the effective version for the service. Choose ICD files by encounter date or inpatient discharge date as applicable. Check midyear updates. A published file may have a future effective date.",
+      "Capture the decision": "Save system, release, source code as text, local label, event type, inclusion status, valid dates, payer, jurisdiction, rationale and reviewer. Retain the raw value alongside any normalized version. Leading zeros in PCS and punctuation in CM need explicit handling.",
+      "Test the boundary": "Run counts monthly on both sides of a transition. For example, use K0554 and E2103 in their respective Medicare periods for non-adjunctive glucose monitors. Review sudden zeros, overlap, unmapped strings and late submissions before comparing cohorts.",
+      "Share reproducibly": "Publish permitted identifiers, selection logic, release references and checks. Keep licensed text and person-level examples within the authorized workspace."
+    },
+    "links": [
+      [
+        "CMS · Quarterly HCPCS files",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system/quarterly-update"
+      ],
+      [
+        "CMS · ICD-10-CM and ICD-10-PCS files",
+        "https://www.cms.gov/medicare/coding-billing/icd-10-codes"
+      ],
+      [
+        "CDC · ICD-10-CM files by date",
+        "https://www.cdc.gov/nchs/icd/icd-10-cm/files.html"
+      ],
+      [
+        "CMS · Glucose monitor policy A52464",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52464"
+      ],
+      [
+        "AMA · CPT licensing",
+        "https://www.ama-assn.org/practice-management/cpt/cpt-licensing-frequently-asked-questions-faqs"
+      ]
+    ]
+  },
+  {
+    "group": "Code selection",
+    "title": "Find the supplier claim line",
+    "summary": "For Original Medicare, the fee-for-service DME file contains supplier claims. A hospital-only extract can miss the entire home equipment episode.",
+    "fields": {
+      "Request": "Ask for permitted claim and line identifiers, service span, supplier, ordering practitioner where available, HCPCS, every modifier position, units, allowed amount, payment and adjudication information. Inspect the release dictionary for variable names and suppressed fields.",
+      "Reconcile": "Identify the final action or adjustment chain when available. Distinguish denied, reversed, pending, approved and unobservable states. A zero payment alone cannot classify the line. Retain denials separately when studying access.",
+      "Example": "A power chair line with a cushion and a later repair may yield three codes for one base. Group by person, equipment family and dates, then verify the supplier and item identity before merging.",
+      "Coverage gap": "Check enrollment, benefit type and whether pharmacy, Medicaid, managed care, school or private purchases are captured. Quantify people with no observable supplier data separately."
+    },
+    "links": [
+      [
+        "ResDAC · Original Medicare DME claims",
+        "https://resdac.org/cms-data/files/dme-ffs"
+      ],
+      [
+        "CMS · HCPCS overview",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system"
+      ],
+      [
+        "CMS · Supplier documentation A55426",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=55426"
+      ]
+    ]
+  },
+  {
+    "group": "Mobility",
+    "title": "PT and OT evaluations · 97161 to 97168",
+    "summary": "An evaluation line identifies a service. A device-specific assessment requires additional detail.",
+    "fields": {
+      "Search": "In professional claims from 2017 onward, look for 97161, 97162 or 97163 for a physical therapy evaluation and 97164 for reassessment. The corresponding occupational therapy leads are 97165, 97166, 97167 and 97168. Confirm the release in use.",
+      "Look inside the visit": "Read the referral question, mobility goals, seating measurements, trial equipment and recommendation. Classify the device family only when the note supports it. Complexity codes do not measure wheelchair need.",
+      "Historical data": "The 2017 change replaced 97001 through 97004. Assess discontinuities in service counts separately from changes in device provision."
+    },
+    "links": [
+      [
+        "CMS · PT and OT evaluation changes",
+        "https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnmattersarticles/downloads/mm9782.pdf"
+      ],
+      [
+        "CMS · Therapy article A56566",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=56566"
+      ],
+      [
+        "AMA · CPT licensing",
+        "https://www.ama-assn.org/practice-management/cpt/cpt-licensing-frequently-asked-questions-faqs"
+      ]
+    ]
+  },
+  {
+    "group": "Mobility",
+    "title": "Wheelchair assessment, fitting or training · 97542",
+    "summary": "A clinician can assess seating, fit equipment or teach wheelchair skills under the same service code.",
+    "fields": {
+      "Where to look": "Find 97542 in professional claims or rehabilitation charges. Review the PT or OT note for a trial, adjustments, propulsion training, caregiver participation and the actual chair involved.",
+      "Classify precisely": "A clinic demonstration supports supervised trial. Training in a patient’s own chair can support possession at that encounter when documented explicitly. Record the equipment source and setting.",
+      "Counterexample": "A single assessment with repeated time units remains one encounter. Seek a supplier record and dated follow-up before assigning delivery and routine use."
+    },
+    "links": [
+      [
+        "CMS · Therapy article A56566",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=56566"
+      ],
+      [
+        "CMS · Supplier documentation A55426",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=55426"
+      ],
+      [
+        "AMA · CPT licensing",
+        "https://www.ama-assn.org/practice-management/cpt/cpt-licensing-frequently-asked-questions-faqs"
+      ]
+    ]
+  },
+  {
+    "group": "Mobility",
+    "title": "Manual and powered bases · K0001, K0005, K0823",
+    "summary": "Separate manual and powered chair families before estimating the number of users or time to delivery.",
+    "fields": {
+      "Search": "Use K0001 as a standard manual chair lead, K0005 for an ultralight manual chair and K0823 for one group 2 power chair configuration. Expand to other eligible base codes from the applicable file. These three examples omit many models.",
+      "Follow the record": "Match a seating recommendation to authorization, supplier line, signed delivery record and follow-up. Store recommended and delivered configurations independently. A denial followed by approval may represent one request.",
+      "Interpretation": "A person may use a manual transport option while awaiting a power chair, or keep both. Preserve overlapping devices until the note or inventory documents a replacement."
+    },
+    "links": [
+      [
+        "CMS · Manual wheelchair bases L33788",
+        "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33788"
+      ],
+      [
+        "CMS · Power wheelchair K0823",
+        "https://www.cms.gov/data-research/monitoring-programs/medicare-fee-service-compliance-programs/medical-review-and-education/master-list-dmepos-items-potentially-subject-conditions-payment/k0823"
+      ],
+      [
+        "CMS · Quarterly HCPCS files",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system/quarterly-update"
+      ],
+      [
+        "CMS · Supplier documentation A55426",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=55426"
+      ]
+    ]
+  },
+  {
+    "group": "Mobility",
+    "title": "Pediatric seating · E1231 through E1238 and E1229",
+    "summary": "A size-coded wheelchair can identify a product configuration. Determine the person’s age separately.",
+    "fields": {
+      "Search": "Review E1229 and E1231 through E1238 in the applicable equipment file. Kentucky Medicaid’s 2026 fee schedule lists E1231 for a pediatric tilt-in-space configuration with seating. Check local service rules and effective dates.",
+      "Age and size": "The Medicare manual wheelchair policy classifies pediatric size by seat dimensions. Record age at assessment and delivery separately from size. Adults can require a small seat and children can use a larger chair.",
+      "Follow-up": "Look for growth adjustments, replacement frames, seating changes and separate home or school equipment. Ask for school inventory and therapy documentation only through an authorized pathway. A second chair may serve another setting."
+    },
+    "links": [
+      [
+        "CMS · Manual wheelchair policy A52497",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=52497"
+      ],
+      [
+        "Kentucky Medicaid · 2026 equipment schedule (PDF)",
+        "https://www.chfs.ky.gov/agencies/dms/DMSFeeRateSchedules/2026MedicaidMSEAfeeSchedule.pdf#page=60"
+      ],
+      [
+        "CMS · Quarterly HCPCS files",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system/quarterly-update"
+      ]
+    ]
+  },
+  {
+    "group": "Mobility",
+    "title": "Cushions and seating · E2601, E2602, E2611, E2612",
+    "summary": "Seat and back cushions can be supplied for an existing wheelchair.",
+    "fields": {
+      "Find": "Look for E2601 or E2602 as general seat cushion leads and E2611 or E2612 as back cushion leads. Search both equipment claims and seating clinic documentation.",
+      "Link": "Connect the part to a known base using equipment records, supplier, seating note and dates. When several chairs are plausible, retain an unassigned accessory and document the uncertainty.",
+      "Count": "Track seating changes, repairs and pressure-management needs separately from first wheelchair acquisition. Keep accessory-only records for sensitivity analyses."
+    },
+    "links": [
+      [
+        "CMS · Seating and cushions",
+        "https://www.cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/wheelchair-seating"
+      ],
+      [
+        "CMS · Manual wheelchair bases L33788",
+        "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33788"
+      ]
+    ]
+  },
+  {
+    "group": "Mobility",
+    "title": "Wheelchair dependence · Z99.3",
+    "summary": "A status code can reveal established mobility support before the first observable equipment claim.",
+    "fields": {
+      "Search": "Check ICD-10-CM Z99.3 and the compact export Z993 in diagnoses and longitudinal problem lists. Preserve the date the clinician documented dependence and the date the data system first imported it.",
+      "Interpret": "This status supplies evidence about dependence. It leaves the model, ownership, acquisition date, setting and daily duration open. Carried-forward lists may be stale.",
+      "Use in a study": "Flag preexisting dependence before a proposed incident chair date. Review prior notes and equipment history, including a possible transition from manual to power. An absent code does not establish independent ambulation."
+    },
+    "links": [
+      [
+        "CMS · Wheelchair dependence example",
+        "https://www.cms.gov/icd10m/FY2026-fr-v43.1-fullcode-cms/fullcode_cms/P1017.html"
+      ],
+      [
+        "CDC · ICD-10-CM files by date",
+        "https://www.cdc.gov/nchs/icd/icd-10-cm/files.html"
+      ],
+      [
+        "HL7 · Wheelchair dependence example",
+        "https://www.hl7.org/fhir/us/qicore/STU5/Observation-example-frailty.html"
+      ]
+    ]
+  },
+  {
+    "group": "Communication",
+    "title": "AAC assessment · 92607 and 92608",
+    "summary": "A speech-language pathologist can evaluate several speech-generating devices in one episode.",
+    "fields": {
+      "Search": "For augmentative and alternative communication (AAC), use 92607 to flag an evaluation for a speech-generating device (SGD). Treat 92608 as additional evaluation time. Check the parent service and note before counting distinct visits.",
+      "Extract": "Record the current communication method, access trials, named devices, demonstrated success, reasons for rejection, proposed configuration and recommendation. Retain a trial row for each device when possible.",
+      "Boundary": "Someone may be evaluating a replacement, or trialing a system they never receive. Separate low-tech supports such as a picture board from electronic speech output. ASHA also describes 92605 and 92618 for non-speech-generating assessment, with payer-specific reporting restrictions."
+    },
+    "links": [
+      [
+        "ASHA · Medicare speech-language services",
+        "https://www.asha.org/practice/reimbursement/medicare/slp_coding_rules/"
+      ],
+      [
+        "CMS · Speech device coverage L33739",
+        "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33739"
+      ],
+      [
+        "AMA · CPT licensing",
+        "https://www.ama-assn.org/practice-management/cpt/cpt-licensing-frequently-asked-questions-faqs"
+      ]
+    ]
+  },
+  {
+    "group": "Communication",
+    "title": "AAC therapy and programming · 92609",
+    "summary": "A treatment visit can document device interaction even when no equipment claim exists.",
+    "fields": {
+      "Search": "Find 92609 in speech-language therapy claims. Review therapy goals, programming, access method, device owner and setting. Distinguish language practice from changes to the equipment itself.",
+      "Classify": "“Used the clinic loaner to select three words” supports supervised use of a loaner. “Caregiver reports daily home use on their tablet” supports reported use in another setting. Both can belong to the same person.",
+      "Pediatric follow-up": "Ask whether school-owned equipment travels home, who maintains vocabulary files, and what happens over holidays or after a school transfer. Code unavailable observations as unknown."
+    },
+    "links": [
+      [
+        "ASHA · Medicare speech-language services",
+        "https://www.asha.org/practice/reimbursement/medicare/slp_coding_rules/"
+      ],
+      [
+        "CMS · Speech device coverage L33739",
+        "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33739"
+      ],
+      [
+        "AMA · CPT licensing",
+        "https://www.ama-assn.org/practice-management/cpt/cpt-licensing-frequently-asked-questions-faqs"
+      ]
+    ]
+  },
+  {
+    "group": "Communication",
+    "title": "Speech output hardware and software · E2510, E2511",
+    "summary": "An AAC application on a family tablet follows a different acquisition path from a dedicated speech device.",
+    "fields": {
+      "Search": "E2510 identifies one category of speech-generating equipment. Also examine E2500, E2502, E2504, E2506 and E2508 for other types. E2511 can indicate speech software on a general computing device or an eligible upgrade.",
+      "Confirm": "Look for a supplier invoice, license activation, installation record, device handoff and current communication report. Record hardware, application, version and method of access in separate fields.",
+      "Coverage gap": "Under the cited Medicare policy a general-purpose tablet can remain outside the equipment benefit. A software claim alone leaves the tablet’s source and subsequent use unresolved. Check Medicaid, education and self-pay pathways separately."
+    },
+    "links": [
+      [
+        "CMS · Speech device policy A52469",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=52469"
+      ],
+      [
+        "CMS · Speech device coverage L33739",
+        "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33739"
+      ],
+      [
+        "CMS · Quarterly HCPCS files",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system/quarterly-update"
+      ]
+    ]
+  },
+  {
+    "group": "Communication",
+    "title": "AAC access method · E2512, E2513, E2599",
+    "summary": "An accessory line can point to the need for a particular access method. Product detail determines which one.",
+    "fields": {
+      "Search": "In the cited Medicare policy, E2512 covers mounting equipment and E2513 identifies an electromyographic sensor accessory used with E2510. E2599 spans multiple accessories, including eye tracking, head control and other input devices.",
+      "Disambiguate": "To identify eye gaze, inspect the itemized supplier description, product model and speech-language assessment. Record trial, recommended, delivered and actually used methods independently. A mount provides no direct evidence of eye control.",
+      "Historical check": "Review the October 2024 policy revision for E2513 and check the code release for each date. A shift from a miscellaneous to a specific code can look like new technology adoption."
+    },
+    "links": [
+      [
+        "CMS · Speech device policy A52469",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=52469"
+      ],
+      [
+        "CMS · Quarterly HCPCS files",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system/quarterly-update"
+      ]
+    ]
+  },
+  {
+    "group": "Billing history",
+    "title": "Rentals and purchases · RR, NU, UE, KH, KI, KJ",
+    "summary": "A sequence of monthly lines can represent continuing rental of one item.",
+    "fields": {
+      "Search all positions": "RR flags rental. NU and UE describe new and used equipment, respectively. Interpret them with the benefit and product rules. In applicable capped rental billing, KH can indicate an initial claim, KI months two or three and KJ a later rental phase.",
+      "Build an episode": "Group by person, base family, supplier and overlapping or adjacent service periods. Verify ambiguous changes against item identifiers. Keep original lines and their modifiers, including adjustments, alongside the episode.",
+      "Example": "A base with RR and KH followed by RR and KI in each of two months suggests one continuing rental. A gap could reflect a missing claim, hospitalization, payer change or return. Confirm end dates from records before assigning discontinuation.",
+      "Guardrail": "Apply the rules for the specific benefit year and equipment class. A rental month count cannot establish the number of days the equipment was used or when ownership transferred."
+    },
+    "links": [
+      [
+        "CMS · Claims Processing Manual, chapter 20 (PDF)",
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c20.pdf#page=87"
+      ],
+      [
+        "CGS · DME supplier manual, chapter 5 (PDF)",
+        "https://www.cgsmedicare.com/jb/pubs/pdf/dme_jb_supman_full_fall_2025.pdf#page=72"
+      ],
+      [
+        "CMS · DMEPOS notices",
+        "https://www.cms.gov/medicare/payment/fee-schedules/durable-medical-equipment-prosthetic-devices-prosthetics-orthotics-supplies/dmepos-news-announcements"
+      ]
+    ]
+  },
+  {
+    "group": "Billing history",
+    "title": "Replacement or repair · RA and RB",
+    "summary": "Distinguish a replacement unit from a part installed while servicing an existing device.",
+    "fields": {
+      "Search": "Find RA on a replacement item and RB on a replacement part supplied during repair, where applicable. Check whether the billed item is itself a component and inspect the repair order.",
+      "Track identity": "Preserve prior and new unit identifiers, dates out of service, interim loaners, warranty activity, reason for change and whether the old device returned to service. Warranty work can occur entirely outside claims.",
+      "Count": "For first acquisition analyses, look back for equipment use before a replacement. For reliability analyses, adjudicate the failure reason. Growth, loss, damage and scheduled changes can all prompt replacement."
+    },
+    "links": [
+      [
+        "CMS · RA and RB modifiers (PDF)",
+        "https://www.cms.gov/regulations-and-guidance/guidance/transmittals/downloads/r582otn.pdf"
+      ],
+      [
+        "CMS · Supplier documentation A55426",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=55426"
+      ],
+      [
+        "CMS · Quarterly HCPCS files",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system/quarterly-update"
+      ]
+    ]
+  },
+  {
+    "group": "Billing history",
+    "title": "Delivery, return and pickup records",
+    "summary": "Supplier evidence can distinguish shipment, receipt and removal even when the EHR has only an order.",
+    "fields": {
+      "Verify receipt": "Request the proof of delivery matched to the billed item. For direct delivery, check the recipient or designee, item description, quantity and date. For shipped items, link the invoice to tracking and actual delivery confirmation.",
+      "Keep separate dates": "Save order, authorization, shipment, service, receipt, setup and first documented use separately. Medicare allows date conventions that can differ by delivery method. Match the documentation to the research endpoint.",
+      "Verify return": "Request a dated pickup slip or return transaction and check the identity of the removed item. Distinguish a repair pickup from permanent return. A missing slip or a stopped claim stream cannot establish continued use or its end."
+    },
+    "links": [
+      [
+        "CMS · Supplier documentation A55426",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=55426"
+      ],
+      [
+        "CMS · Program Integrity Manual §5.14 (PDF)",
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/pim83c05.pdf#page=22"
+      ]
+    ]
+  },
+  {
+    "group": "Respiratory",
+    "title": "CPAP and bilevel support · E0601, E0470, E0471",
+    "summary": "A device category describes capabilities. Therapy settings and usage require other sources.",
+    "fields": {
+      "Search": "E0601 is a CPAP lead. E0470 and E0471 flag bilevel respiratory assist devices without and with backup rate capability, respectively. Confirm the category in the dated payer policy. Search notes for PAP, CPAP, BiPAP and bilevel.",
+      "Resolve": "Compare the prescription, respiratory therapist setup record, interface and vendor download. Store prescribed mode, configured mode, actual use time and download interval separately. A sleep laboratory titration can occur before any home equipment arrives.",
+      "Analyze": "Distinguish no transmitted data from confirmed zero hours. State whether the denominator includes all eligible nights or only observed nights. A payer adherence threshold may be unsuitable for the research question."
+    },
+    "links": [
+      [
+        "CMS · PAP policy A52467",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52467"
+      ],
+      [
+        "CMS · Respiratory assist devices",
+        "https://www.cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/respiratory-assist-devices"
+      ],
+      [
+        "CMS · Quarterly HCPCS files",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system/quarterly-update"
+      ]
+    ]
+  },
+  {
+    "group": "Respiratory",
+    "title": "Home ventilation · E0465 and E0466",
+    "summary": "The billed interface distinguishes two home ventilator categories, with additional configurations outside this pair.",
+    "fields": {
+      "Search": "E0465 identifies home ventilation through an invasive interface and E0466 through a noninvasive interface. Check for other ventilator types and local billing practices. Include respiratory equipment suppliers in the source inventory.",
+      "Resolve": "Link the line to the home setup note, respiratory care plan and machine download. Record interface, mode, day and night use, backup unit and changes after admission or discharge. A note saying NIV may refer to several types of equipment.",
+      "Setting": "Hospital ventilator flowsheets identify inpatient support. Home delivery requires independent evidence. For a child moving from the NICU to home, distinguish inpatient training, discharge planning and activation of the home unit."
+    },
+    "links": [
+      [
+        "CMS · Home ventilator families",
+        "https://www.cms.gov/data-research/monitoring-programs/medicare-fee-service-compliance-programs/medicare-fee-service-recovery-audit-program/approved-rac-topics/0079-ventilators-medical-necessity-and-documentation-requirements"
+      ],
+      [
+        "CMS · PAP policy A52467",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52467"
+      ],
+      [
+        "CMS · Supplier documentation A55426",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=55426"
+      ]
+    ]
+  },
+  {
+    "group": "Respiratory",
+    "title": "Mechanical cough assistance · E0482",
+    "summary": "Mechanical insufflation and exsufflation supports airway clearance. Count it separately from ventilation.",
+    "fields": {
+      "Search": "Use E0482 as an equipment lead. Search respiratory therapy notes for cough assist, mechanical insufflation-exsufflation and MI-E. Check whether the text describes manual techniques, an inpatient trial or home equipment.",
+      "Verify": "Look for a supplier setup record, caregiver teaching, documented treatment sessions and current availability. Distinguish prescribed frequency from observed frequency and use during illness from routine use.",
+      "Study design": "For a respiratory support endpoint, predefine separate flags for ventilatory support and airway clearance. A person can receive both at different times. A standalone cough assistance claim cannot date ventilation onset."
+    },
+    "links": [
+      [
+        "CMS · Mechanical in-exsufflation L33795",
+        "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33795"
+      ],
+      [
+        "CMS · Home ventilator families",
+        "https://www.cms.gov/data-research/monitoring-programs/medicare-fee-service-compliance-programs/medicare-fee-service-recovery-audit-program/approved-rac-topics/0079-ventilators-medical-necessity-and-documentation-requirements"
+      ]
+    ]
+  },
+  {
+    "group": "Home technology",
+    "title": "Infant apnea monitoring · E0619",
+    "summary": "A home monitor authorization can precede discharge. The first available recording can occur later.",
+    "fields": {
+      "Search": "Alabama Medicaid’s April 2026 equipment manual describes E0619 for apnea monitoring in its pediatric program. Check the state and payer serving the child. Capture authorization, supplier delivery and home monitoring intervals separately.",
+      "Verify": "Match the child, encounter and discharge against the supplier setup file. Inspect dated monitor downloads, strips or clinician review for evidence after discharge. A NICU alarm or an order to arrange monitoring does not establish home monitoring.",
+      "Measure": "Record age at service, gestational age where relevant, days with interpretable monitoring and adjudicated events. A billed monitor cannot supply an apnea count. Document changes in device assignment and missing downloads."
+    },
+    "links": [
+      [
+        "Alabama Medicaid · April 2026 DME manual §14.2.26 (PDF)",
+        "https://medicaid.alabama.gov/content/Gated/7.6.1G_Provider_Manuals/7.6.1.2G_Apr_2026/Apr26_14.pdf#page=56"
+      ],
+      [
+        "CMS · Quarterly HCPCS files",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system/quarterly-update"
+      ]
+    ]
+  },
+  {
+    "group": "Home technology",
+    "title": "Glucose monitoring · E2103, A4239, K0554, K0553",
+    "summary": "The receiver and supply allowance have different meanings, and the Medicare code pair changed in January 2023.",
+    "fields": {
+      "Search by date": "Under the cited Medicare policy, use K0554 for the non-adjunctive continuous glucose monitor (CGM) and K0553 for supplies from July 2017 through December 2022. From January 2023 the corresponding pair is E2103 and A4239.",
+      "Follow the channel": "Check the pharmacy benefit and supplier files, then request authorized receiver, pump or cloud exports. A person may use a phone as a display. An allowance can include multiple supplies and does not identify the number of sensors actually worn.",
+      "Measure": "For a wear-time endpoint, calculate valid readings over expected readings with explicit handling of sampling rate, warm-up, upload gaps and device changes. Assess missingness separately from glucose values. Inspect both sides of the code transition."
+    },
+    "links": [
+      [
+        "CMS · Glucose monitor policy A52464",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52464"
+      ],
+      [
+        "CMS · DMEPOS notices",
+        "https://www.cms.gov/medicare/payment/fee-schedules/durable-medical-equipment-prosthetic-devices-prosthetics-orthotics-supplies/dmepos-news-announcements"
+      ],
+      [
+        "CMS · Quarterly HCPCS files",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system/quarterly-update"
+      ]
+    ]
+  },
+  {
+    "group": "Home technology",
+    "title": "Insulin infusion pump · E0784",
+    "summary": "Pump equipment, insulin dispensed, programmed settings and recorded delivery are separate events.",
+    "fields": {
+      "Search": "Use E0784 to identify a potential external insulin pump in DME records. Look for pump supplies and pharmacy claims, including alternative channels for disposable systems. Use dispensing data to examine availability of insulin.",
+      "Validate": "Request the pump start note and authorized download. Identify the person, device and time interval, then separate programmed basal rates, delivered doses, boluses, suspensions and interruptions. A prescription alone is insufficient for a delivered-dose endpoint.",
+      "Link carefully": "A CGM and pump in the same record do not demonstrate automated dosing. Verify pairing, software version and operating mode. Preserve time zone and clock changes before joining the two event streams."
+    },
+    "links": [
+      [
+        "CMS · External infusion pump policy A52507",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52507"
+      ],
+      [
+        "CMS · Glucose monitor policy A52464",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52464"
+      ]
+    ]
+  },
+  {
+    "group": "Home technology",
+    "title": "Enteral feeding · B9002 and B4035",
+    "summary": "A feeding pump, daily supplies, feeding tube and formula can appear in separate records.",
+    "fields": {
+      "Search": "Use B9002 as a pump lead and B4035 for the pump supply allowance under the cited Medicare policy. Review alternative administration methods and separate tube, nutrient and supply coding.",
+      "Verify": "Link the order to supplier fulfillment, caregiver instruction and feeding documentation. Record oral, bolus, gravity and pump feeding separately when multiple routes or methods coexist.",
+      "Pediatric context": "Request separate home and school plans when authorized. A school pump may remain on site. Supply units can reflect days covered, leaving actual feeds, delivered volume and the number of pumps unknown."
+    },
+    "links": [
+      [
+        "CMS · Enteral nutrition L38955",
+        "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=38955"
+      ],
+      [
+        "CMS · Enteral nutrition policy A58833",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=58833"
+      ]
+    ]
+  },
+  {
+    "group": "Implants",
+    "title": "Inpatient pacemaker insertion · 0JH606Z",
+    "summary": "ICD-10-PCS can identify an inpatient procedure and a device type without identifying the actual model.",
+    "fields": {
+      "Search": "In the FY 2026 example, 0JH606Z flags open insertion of a dual-chamber pacemaker in chest subcutaneous tissue and fascia. Preserve the leading zero. Review other approaches, device types and settings before assembling a complete cohort.",
+      "Link": "Use the operative report, case identifier and final implant log to distinguish implanted, opened, unused and wasted components. Track generator and leads separately, including any concurrent removal or replacement.",
+      "Timing": "Use the procedure date and confirm the implant remained in place at the endpoint of interest. Check prior history for an existing system. Outpatient procedures require a separate search strategy."
+    },
+    "links": [
+      [
+        "CMS · Pacemaker procedures, FY 2026",
+        "https://www.cms.gov/icd10m/FY2026-fr-v43.1-fullcode-cms/fullcode_cms/P0530.html"
+      ],
+      [
+        "CMS · ICD-10-CM and ICD-10-PCS files",
+        "https://www.cms.gov/medicare/coding-billing/icd-10-codes"
+      ],
+      [
+        "FDA · UDI basics",
+        "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics"
+      ]
+    ]
+  },
+  {
+    "group": "Implants",
+    "title": "Pacemaker presence and adjustment · Z95.0, Z45.018",
+    "summary": "A patient may enter a data set years after implantation with a status code or device management visit.",
+    "fields": {
+      "Search": "Find ICD-10-CM Z95.0 for pacemaker presence. Z45.018 can identify an encounter to manage or adjust a pacemaker component. Check both dotted and undotted values and the encounter context.",
+      "Validate": "Review the device clinic report for the generator, lead inventory, battery information and interrogation date. Reconcile active devices with replacements and removals. Device interrogations may be in an external cardiology system.",
+      "Analysis": "Use documented presence to distinguish prevalent devices from incident implants. If the implant date predates available records, label it unknown or left-censored. An adjustment encounter alone cannot establish a new implant."
+    },
+    "links": [
+      [
+        "CMS · Rhythm device evaluation A56602",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=56602"
+      ],
+      [
+        "CDC · ICD-10-CM files by date",
+        "https://www.cdc.gov/nchs/icd/icd-10-cm/files.html"
+      ]
+    ]
+  },
+  {
+    "group": "Implants",
+    "title": "Knee replacement · 0SRD0J9",
+    "summary": "A procedure code can carry laterality, fixation and approach while leaving implant components unspecified.",
+    "fields": {
+      "Search": "In the FY 2026 example, 0SRD0J9 indicates a left knee replacement with a cemented synthetic substitute using an open approach. This single code excludes other sides, fixation methods and procedures limited to part of the joint.",
+      "Link": "Review procedure combinations from the same operation, including removal of a spacer or prior hardware. Match side, operative site, implant log and product identifiers to each component.",
+      "Analyze": "Construct a person-by-joint history. Count the procedure once while retaining component-level rows for product surveillance. Review bilateral procedures, staged revisions and multiple item scans before assigning an index operation."
+    },
+    "links": [
+      [
+        "CMS · Knee procedures, FY 2026",
+        "https://www.cms.gov/icd10m/FY2026-fr-v43-fullcode-cms/fullcode_cms/P0629.html"
+      ],
+      [
+        "CMS · ICD-10-CM and ICD-10-PCS files",
+        "https://www.cms.gov/medicare/coding-billing/icd-10-codes"
+      ],
+      [
+        "FDA · UDI basics",
+        "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics"
+      ]
+    ]
+  },
+  {
+    "group": "Implants",
+    "title": "Electrode complication · T82.110A, T82.110D, T82.110S",
+    "summary": "A complication code can trigger record review. It cannot independently establish a model-specific failure rate.",
+    "fields": {
+      "Search": "Use these ICD-10-CM examples to flag mechanical breakdown of a cardiac electrode. Retain the seventh character. A concerns active treatment, D subsequent care and S sequela. The first A code visible to a study need not mark onset.",
+      "Confirm": "Review interrogation findings, clinician assessment, operative report and component identifiers. Distinguish suspected failure from confirmed breakdown, scheduled replacement and other causes such as displacement.",
+      "Count": "Group related visits into adjudicated episodes. Use implanted components with observable follow-up as the denominator and account for removal or replacement. Report unresolved attribution separately."
+    },
+    "links": [
+      [
+        "CMS · Electrode complication examples A57326",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=57326"
+      ],
+      [
+        "CMS · FY 2027 ICD-10-CM guidelines (PDF)",
+        "https://www.cms.gov/files/document/fy-2027-icd-10-cm-coding-guidelines.pdf"
+      ],
+      [
+        "CDC · ICD-10-CM files by date",
+        "https://www.cdc.gov/nchs/icd/icd-10-cm/files.html"
+      ]
+    ]
+  },
+  {
+    "group": "Product identity",
+    "title": "Read a UDI · device and production identifiers",
+    "summary": "A unique device identifier (UDI) can combine information about a product model with information specific to its production.",
+    "fields": {
+      "Parse": "The device identifier (DI) identifies the labeler and model or version. The production identifier (PI) may include a lot, serial number, manufacturing date, expiration date or other applicable production information. A lot can cover many items.",
+      "Where to look": "Check the scanned label, operating room implant log, device inventory, supply chain and manufacturer export. In an authorized restricted environment, preserve the original scan and issuer, parse by the issuer’s rules and keep identifiers as text.",
+      "Quality checks": "Verify the package level, model and encounter. A scan at stocking or opening cannot establish implantation. A DI match alone cannot distinguish two units of the same model.",
+      "Sharing": "HHS distinguishes a standard model-level DI from unit-specific identifiers under HIPAA. Its guidance excludes the PI and certain custom device identifiers from limited data sets and Safe Harbor de-identification. Review the complete release with the responsible privacy team. Keep real scans and serials out of public examples."
+    },
+    "links": [
+      [
+        "FDA · UDI basics",
+        "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics"
+      ],
+      [
+        "HHS · Device identifiers and HIPAA",
+        "https://www.hhs.gov/hipaa/for-professionals/faq/can-device-identifier-di-portion-unique-device-identifier-udi-be-part-limited-or-de-identified/index.html"
+      ],
+      [
+        "FDA · GUDID contents",
+        "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/global-unique-device-identification-database-gudid"
+      ]
+    ]
+  },
+  {
+    "group": "Product identity",
+    "title": "Look up a model in AccessGUDID",
+    "summary": "The FDA device database links a DI to product metadata. Its production flags describe which attributes can be present on the label.",
+    "fields": {
+      "Worked lookup": "Enter the public NLM example DI 08717648200274 in AccessGUDID, retaining the opening zero. For scripted research, the NLM example uses GET /api/v3/devices/lookup.json?di=08717648200274 on accessgudid.nlm.nih.gov. Use a public DI when testing.",
+      "Inspect": "Compare brand, labeler, model, catalog information and package identifiers. Save the lookup date, matching field, returned DI and any conflicting values. For a package match, review what the package contains before counting units.",
+      "Limits": "GUDID does not store the actual PI values, identify the recipient or record a procedure. For a lot-specific investigation, retrieve the authorized local production details separately. Never send patient-linked identifiers or a full clinical scan to a public lookup.",
+      "No match": "Check for a truncated field, lost zero, local inventory number, package identifier or device outside the captured universe. Record unresolved matches without assigning a model from a similar name."
+    },
+    "links": [
+      [
+        "NLM · Search AccessGUDID",
+        "https://accessgudid.nlm.nih.gov/"
+      ],
+      [
+        "NLM · AccessGUDID device lookup API",
+        "https://accessgudid.nlm.nih.gov/resources/developers/v3/device_lookup_api"
+      ],
+      [
+        "FDA · GUDID contents",
+        "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/global-unique-device-identification-database-gudid"
+      ],
+      [
+        "NLM · Packaging example",
+        "https://accessgudid.nlm.nih.gov/devices/07640167750115"
+      ]
+    ]
+  },
+  {
+    "group": "Product identity",
+    "title": "FDA product code and premarket submission · DQA",
+    "summary": "FDA classification, premarket records and the identifier scanned in a hospital serve different purposes.",
+    "fields": {
+      "Search": "In the FDA Product Classification database, look up DQA for an oximeter example. Review the device type, classification regulation, panel and submission type. Use the model record to narrow the search if available.",
+      "Distinguish identifiers": "An FDA product code groups related products. A 510(k) number references a premarket notification. A DI is more specific to the labeler and version or model. Keep each in its own field and preserve the source of every association.",
+      "Do not infer": "A classification page cannot establish which product generated a patient’s measurement. Confirm product identity in the local device inventory or interface data. Distinguish 510(k) clearance from premarket approval when describing regulatory pathways."
+    },
+    "links": [
+      [
+        "FDA · Product classification",
+        "https://www.fda.gov/medical-devices/classify-your-medical-device/product-code-classification-database"
+      ],
+      [
+        "FDA · Oximeter product code DQA",
+        "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?ID=DQA"
+      ],
+      [
+        "FDA · 510(k) submissions",
+        "https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/premarket-notification-510k"
+      ],
+      [
+        "FDA · GUDID contents",
+        "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/global-unique-device-identification-database-gudid"
+      ]
+    ]
+  },
+  {
+    "group": "Product identity",
+    "title": "Connect an equipment model to HCPCS with PDAC",
+    "summary": "The Product Classification List can narrow the link between a supplier’s product description and a reimbursement code.",
+    "fields": {
+      "Search": "Follow the Pricing, Data Analysis and Coding (PDAC) contractor link in the CMS documentation article and select DMECS. Search the Product Classification List by manufacturer, product model or HCPCS code. For example, start with a specific receiver model and compare its listing to E2103.",
+      "Preserve ambiguity": "Record the exact model string, product variant, classification dates where available, search date, candidate codes and match method. Review a near match against supplier documentation. A single HCPCS value often covers many commercial products.",
+      "Missing listings": "CMS notes that only some codes have product lists and many products have no review. Retain an unresolved result. For categories requiring verification, check the dated policy before interpreting a missing listing. A product listing cannot validate delivery."
+    },
+    "links": [
+      [
+        "CMS · Supplier documentation A55426",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=55426"
+      ],
+      [
+        "CMS · Glucose monitor policy A52464",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleid=52464"
+      ],
+      [
+        "CMS · Quarterly HCPCS files",
+        "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system/quarterly-update"
+      ]
+    ]
+  },
+  {
+    "group": "Clinical terminology",
+    "title": "SNOMED CT · equipment versus a clinical finding",
+    "summary": "Two terms containing “wheelchair” can carry entirely different meanings.",
+    "fields": {
+      "Look up the concepts": "HL7 examples use 23366006 for a motorized wheelchair object and 105503008 for a finding of wheelchair dependence. Inspect the semantic tag, hierarchy and active status in the applicable SNOMED CT edition.",
+      "Preserve context": "Identify the source field and assertion. A device in a proposed order, a device in a completed procedure and a finding in an assessment can refer to different events. A dependence finding leaves the propulsion method uncertain.",
+      "Build separately": "Create distinct sets for physical objects, findings and procedures. Review descendants and exclusions by clinical intent. Avoid translating every wheelchair object into ICD-10-CM Z99.3.",
+      "Version and reuse": "Record the edition, release date and any local extension. NLM distributes the US Edition to licensed users. Check SNOMED CT licensing and redistribution requirements before sharing terms or expansions."
+    },
+    "links": [
+      [
+        "HL7 · Supply item concepts",
+        "https://www.hl7.org/fhir/R5/valueset-supply-item.html"
+      ],
+      [
+        "HL7 · Wheelchair dependence example",
+        "https://www.hl7.org/fhir/us/qicore/STU5/Observation-example-frailty.html"
+      ],
+      [
+        "NLM · SNOMED CT US Edition and license",
+        "https://www.nlm.nih.gov/healthit/snomedct/us_edition.html"
+      ]
+    ]
+  },
+  {
+    "group": "Clinical terminology",
+    "title": "LOINC · pulse oximetry 59408-5",
+    "summary": "A measurement code can identify a method while leaving the brand, setting and duration of device use unknown.",
+    "fields": {
+      "Look up the observation": "Search LOINC 59408-5 for arterial oxygen saturation measured by pulse oximetry. Verify local mappings, measurement method, value, units and result status. Distinguish pulse oximetry from a laboratory blood gas measurement.",
+      "Trace the instrument": "Inspect the observation’s device reference, sending system, equipment identifier and bedside assignment for that time. Determine whether the result was entered by hand, imported or summarized from continuous monitoring.",
+      "Research boundary": "One result supports a recorded measurement. It cannot establish a home oximeter purchase, continuous wear, a specific FDA product or an oxygen prescription. Use timestamps and sampling metadata to evaluate completeness.",
+      "Reuse": "Record the LOINC release and local map version. Check Regenstrief’s current license and attribution requirements before redistributing terminology content."
+    },
+    "links": [
+      [
+        "Regenstrief · LOINC 59408-5",
+        "https://loinc.org/59408-5"
+      ],
+      [
+        "Regenstrief · LOINC terms of use",
+        "https://loinc.org/kb/license"
+      ],
+      [
+        "FDA · Oximeter product code DQA",
+        "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?ID=DQA"
+      ]
+    ]
+  }
+]

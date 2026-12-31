@@ -1,0 +1,139 @@
+{
+  "resourceType": "Bundle",
+  "id": "fhir-r4-wheelchair",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "https://example.org/r4/fhir/Patient/patient-demo",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-demo",
+        "birthDate": "1962"
+      }
+    },
+    {
+      "fullUrl": "https://example.org/r4/fhir/ServiceRequest/pt-referral",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "id": "pt-referral",
+        "status": "completed",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/patient-demo"
+        },
+        "authoredOn": "2025-03-20",
+        "code": {
+          "text": "Physical therapy seating evaluation"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/r4/fhir/Procedure/pt-evaluation",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "pt-evaluation",
+        "status": "completed",
+        "subject": {
+          "reference": "Patient/patient-demo"
+        },
+        "basedOn": [
+          {
+            "reference": "ServiceRequest/pt-referral"
+          }
+        ],
+        "performedDateTime": "2025-04-02",
+        "code": {
+          "text": "Physical therapy seating evaluation"
+        },
+        "note": [
+          {
+            "text": "Trialed a clinic chair for the assessment. Recommended a power wheelchair."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/r4/fhir/DeviceRequest/chair-order",
+      "resource": {
+        "resourceType": "DeviceRequest",
+        "id": "chair-order",
+        "status": "completed",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/patient-demo"
+        },
+        "authoredOn": "2025-04-04",
+        "codeCodeableConcept": {
+          "text": "Power wheelchair"
+        },
+        "supportingInfo": [
+          {
+            "reference": "Procedure/pt-evaluation"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/r4/fhir/Device/chair-demo",
+      "resource": {
+        "resourceType": "Device",
+        "id": "chair-demo",
+        "identifier": [
+          {
+            "system": "https://example.org/asset",
+            "value": "TRAIN-WC-01"
+          }
+        ],
+        "type": {
+          "text": "Power wheelchair"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/r4/fhir/SupplyDelivery/chair-delivery",
+      "resource": {
+        "resourceType": "SupplyDelivery",
+        "id": "chair-delivery",
+        "status": "completed",
+        "patient": {
+          "reference": "Patient/patient-demo"
+        },
+        "occurrenceDateTime": "2025-05-09",
+        "suppliedItem": {
+          "quantity": {
+            "value": 1
+          },
+          "itemReference": {
+            "reference": "Device/chair-demo"
+          }
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/r4/fhir/DeviceUseStatement/chair-report",
+      "resource": {
+        "resourceType": "DeviceUseStatement",
+        "id": "chair-report",
+        "status": "active",
+        "subject": {
+          "reference": "Patient/patient-demo"
+        },
+        "device": {
+          "reference": "Device/chair-demo"
+        },
+        "source": {
+          "reference": "Patient/patient-demo"
+        },
+        "timingPeriod": {
+          "start": "2025-05-11"
+        },
+        "recordedOn": "2025-05-16",
+        "note": [
+          {
+            "text": "I first used this chair at home on May 11. I had only tried the clinic chair during my evaluation."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+[
+  {
+    "group": "Clinical records",
+    "title": "PT, OT and seating evaluations",
+    "summary": "Start with the functional question. A physical therapy visit can address gait, transfers or pain without assessing a wheelchair.",
+    "fields": {
+      "Ask for": "Physical and occupational therapy assessments, seating clinic forms, vendor quotes, letters of medical necessity and trial logs. Extract the intended item, fit, goals, setting, old chair and author.",
+      "What it supports": "A generic visit supports contact. A completed, device-specific evaluation supports assessment. A therapist watching a child propel a demo chair supports trial use in that session. Preserve all three as separate events.",
+      "When the feed is silent": "Ask the seating team for scanned attachments and the supplier referral destination. Check whether a family already had a different chair. Keep the date of an old chair separate from the replacement request."
+    },
+    "links": [
+      [
+        "WHO wheelchair guidelines",
+        "https://www.who.int/publications/i/item/9789240074521"
+      ],
+      [
+        "Pediatric delivery study",
+        "https://pubmed.ncbi.nlm.nih.gov/41631769/"
+      ]
+    ]
+  },
+  {
+    "group": "Clinical records",
+    "title": "Speech, language and AAC services",
+    "summary": "Distinguish communication strategies from possession of a speech-generating device (SGD).",
+    "fields": {
+      "Ask for": "Speech-language pathology notes, assessment tools, loaner trials, access method, communication partners and training records. Capture the modality, hardware, app, mount and funding route individually.",
+      "What it supports": "A person may communicate with gestures, a picture board and a tablet. “Uses AAC” alone cannot identify hardware. Code a successful eye-gaze trial separately from personal device receipt.",
+      "When the feed is silent": "Ask about school equipment, personal tablets, low-tech backup and use by setting. If a parent reports daily use, record who observed it, in which setting and over what recall period."
+    },
+    "links": [
+      [
+        "ASHA practice portal",
+        "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+      ],
+      [
+        "ALS communication survey",
+        "https://pubmed.ncbi.nlm.nih.gov/36448513/"
+      ]
+    ]
+  },
+  {
+    "group": "Clinical records",
+    "title": "Orders, referrals and prior authorization",
+    "summary": "A request, a coverage decision and a completed delivery have different owners.",
+    "fields": {
+      "Ask for": "Order history including cancellations, replacement orders, referral queues, prior authorization transactions, denials, appeals, decision dates and product lines. Keep local status dictionaries.",
+      "What it supports": "The signed order dates a request. Verify whether “complete” means sent, scheduled, billed or fulfilled. An approval can expire before a supplier obtains the item.",
+      "When the feed is silent": "Trace a sample of orders forward with a coordinator. Ask how an outside supplier sends confirmations back. Count unsigned and abandoned requests separately from formal denials."
+    },
+    "links": [
+      [
+        "CMS documentation and delivery",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=55426"
+      ],
+      [
+        "WHO wheelchair guidelines",
+        "https://www.who.int/publications/i/item/9789240074521"
+      ]
+    ]
+  },
+  {
+    "group": "Outside the EHR",
+    "title": "Supplier and home equipment records",
+    "summary": "The durable medical equipment (DME) supplier may hold the only itemized delivery history.",
+    "fields": {
+      "Ask for": "Quote, order line, item and accessory identifiers, shipment tracking, proof of delivery, recipient role, final fit, rental periods, exchanges, pickups and repairs. Ask whether dates are dispatch, receipt or billing dates.",
+      "What it supports": "Match an item and recipient to a dated handoff. Check split deliveries, loaners, replacements and whether the primary item was accepted. Keep service and documented arrival as different timestamps.",
+      "When the feed is silent": "Sample unlinked orders by supplier. Check changes in vendor, self-pay and donated equipment. Request a coverage statement and counts by month before requesting row-level records."
+    },
+    "links": [
+      [
+        "CMS documentation and delivery",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=55426"
+      ],
+      [
+        "ResDAC DME claims",
+        "https://www.resdac.org/cms-data/files/dme-ffs"
+      ]
+    ]
+  },
+  {
+    "group": "Outside the EHR",
+    "title": "Manufacturer clouds and remote monitoring",
+    "summary": "Usage may reside in a manufacturer portal, a clinician dashboard, a mobile app or a local memory card.",
+    "fields": {
+      "Ask for": "Obtain a permitted sample export and dictionary. Request person-to-unit assignment intervals, model, firmware, daily use definition, sample interval, time zone, clock corrections, transmission time, valid wear and missingness flags.",
+      "What it supports": "A therapy session linked to the right person can support use for that interval. A portal login, paired phone, settings update or heartbeat only documents a system event. A PDF trend may hide gaps.",
+      "When the feed is silent": "Distinguish device off, no wear, no connectivity, backfill and loss of enrollment. Ask about changes to data retention and aggregation after subscription or vendor changes. Do not infer a zero from an empty day."
+    },
+    "links": [
+      [
+        "ResMed AirView",
+        "https://www.resmed.com/en-us/health-professionals/solutions/airview/"
+      ],
+      [
+        "Dexcom Clarity CSV",
+        "https://www.dexcom.com/en-us/faqs/can-i-export-raw-data"
+      ],
+      [
+        "FDA on remote data acquisition",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/digital-health-technologies-remote-data-acquisition-clinical-investigations"
+      ]
+    ]
+  },
+  {
+    "group": "Clinical records",
+    "title": "Operating room and implant log",
+    "summary": "Check what entered the body, what was opened and what left. A procedure code alone can miss component identity.",
+    "fields": {
+      "Ask for": "Ask perioperative informatics for log IDs, device line IDs, disposition, side, component, quantity, time, product code and UDI. Epic publishes example EHI tables. Confirm the site release and local export independently.",
+      "What it supports": "Reconcile an implanted line to an operative report and subsequent revision. Opened, wasted, returned and explanted components need distinct handling. Count a generator and two leads as three components in one system.",
+      "When the feed is silent": "Obtain barcode capture rates by service and year. Search scanned labels or implant cards. Retain partial model information without inventing a serial number or assuming all components changed together."
+    },
+    "links": [
+      [
+        "Epic OR_IMP_IMPLANT",
+        "https://open.epic.com/EHITables/GetTable/OR_IMP_IMPLANT.htm"
+      ],
+      [
+        "Epic IMPLANT_OT",
+        "https://open.epic.com/EHITables/GetTable/IMPLANT_OT.htm"
+      ],
+      [
+        "Epic surgical log",
+        "https://open.epic.com/EHITables/GetTable/OR_LNLG_IMPLANTS.htm"
+      ],
+      [
+        "UDI implementation research",
+        "https://pubmed.ncbi.nlm.nih.gov/24322986/"
+      ]
+    ]
+  },
+  {
+    "group": "Clinical records",
+    "title": "Flowsheets, bedside devices and waveform archives",
+    "summary": "A device may measure the patient, deliver therapy or do both.",
+    "fields": {
+      "Ask for": "Respiratory therapy charting, device assignments, observation IDs, interfacing engine messages, archived waveforms, device modes, alarms, start and stop events, nurse validation flags and unit transfers.",
+      "What it supports": "Distinguish ordered settings from delivered values. Reconcile the bed assignment window with a patient and encounter. A timestamped measurement gives evidence for that time only.",
+      "When the feed is silent": "Check charting frequency, units, copied defaults, bed reuse, transport and clock drift. If no raw file can be retrieved, document whether the surviving record is a summary, screenshot or typed interpretation."
+    },
+    "links": [
+      [
+        "MIMIC-IV v3.1",
+        "https://physionet.org/content/mimiciv/3.1/"
+      ],
+      [
+        "PIC database",
+        "https://www.physionet.org/content/picdb/1.0.0/"
+      ],
+      [
+        "FDA on remote data acquisition",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/digital-health-technologies-remote-data-acquisition-clinical-investigations"
+      ]
+    ]
+  },
+  {
+    "group": "Clinical records",
+    "title": "Scanned files, correspondence and patient portals",
+    "summary": "A faxed handoff, uploaded school report or message may resolve an apparent gap.",
+    "fields": {
+      "Ask for": "Ask health information management for document types, attachment counts, addenda, scan dates, source systems and retrieval permissions. Sample rendered pages against extracted text.",
+      "What it supports": "A dated signed handoff inside a later scan can establish an earlier event. Retain both dates, the source page and the person making the statement. Check product labels against the image.",
+      "When the feed is silent": "Track missing attachments, unreadable pages, optical character recognition errors and duplicate versions. Suppress embedded labels, barcodes and document metadata outside the approved environment."
+    },
+    "links": [
+      [
+        "ASTP/ONC EHI export",
+        "https://healthit.gov/wp-content/uploads/2023/02/b10_EHI_Export_Factsheet_FINAL.pdf#page=2"
+      ],
+      [
+        "ONC patient-generated data",
+        "https://healthit.gov/wp-content/uploads/2026/01/patient_generated_data_factsheet.pdf#page=1"
+      ],
+      [
+        "HHS de-identification guidance",
+        "https://www.hhs.gov/sites/default/files/ocr/privacy/hipaa/understanding/coveredentities/De-identification/hhs_deid_guidance.pdf#page=29"
+      ]
+    ]
+  },
+  {
+    "group": "Outside the EHR",
+    "title": "School, early intervention and loan programs",
+    "summary": "An education plan may document availability at school while home access remains unknown.",
+    "fields": {
+      "Ask for": "With appropriate authority, ask about assistive technology evaluations, an individualized education program (IEP), checkout and return forms, classroom observations, school breaks and take-home permissions.",
+      "What it supports": "Separate the plan, provision, location, actual use and ownership. A student can use a school-owned device every day with no medical equipment claim.",
+      "When the feed is silent": "Check transitions between schools and at graduation. Determine the record custodian and appropriate permissions for education data. A hospital agreement alone may leave this source out of scope."
+    },
+    "links": [
+      [
+        "US Department of Education guidance",
+        "https://sites.ed.gov/idea/files/Myths-and-Facts-Surrounding-Assistive-Technology-Devices-01-22-2024.pdf#page=5"
+      ],
+      [
+        "Student records and privacy",
+        "https://studentprivacy.ed.gov/resources/joint-guidance-application-ferpa-and-hipaa-student-health-records"
+      ],
+      [
+        "ASHA practice portal",
+        "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+      ]
+    ]
+  },
+  {
+    "group": "Outside the EHR",
+    "title": "Person, caregiver and registry reports",
+    "summary": "Participants can describe borrowing, shared access, nonuse, repairs and barriers that invoices omit.",
+    "fields": {
+      "Ask for": "Ask separately about access today, use in the last seven days, setting, typical duration, first use, days unavailable and reasons. Allow “unknown” and communication support. Record who answered and how.",
+      "What it supports": "A direct user report supports reported use. A proxy report gives a distinct perspective. Reconcile conflicts with time and location before deciding which claims disagree.",
+      "When the feed is silent": "Offer accessible response formats. Record reporter changes, support used, recall period and nonresponse. Ask about a backup when the primary unit is in repair. Silence can reflect survey burden."
+    },
+    "links": [
+      [
+        "ONC patient-generated data",
+        "https://healthit.gov/wp-content/uploads/2026/01/patient_generated_data_factsheet.pdf#page=1"
+      ],
+      [
+        "ALS communication survey",
+        "https://pubmed.ncbi.nlm.nih.gov/36448513/"
+      ],
+      [
+        "AHRQ registries guide, fourth edition",
+        "https://www.ncbi.nlm.nih.gov/books/NBK562575/"
+      ]
+    ]
+  },
+  {
+    "group": "Payment & systems",
+    "title": "Claims, adjudication and benefit records",
+    "summary": "A claim represents a payment process. Follow the final disposition and the item represented by each line.",
+    "fields": {
+      "Ask for": "Line identifier, code system, modifiers, units, service range, place of service, allowed and paid amounts, denial reason, final action, adjustment chain, payer and enrollment spans.",
+      "What it supports": "Resolve voids and replacements before counting. Separate rental months, base equipment, consumables, repairs and training. Report a paid claim as a paid claim even when delivery is likely.",
+      "When the feed is silent": "Look for bundled inpatient items, managed care gaps, other payers and coverage transitions. Compare approved, billed and fulfilled counts on linked cases by calendar year."
+    },
+    "links": [
+      [
+        "ResDAC DME claims",
+        "https://www.resdac.org/cms-data/files/dme-ffs"
+      ],
+      [
+        "CMS documentation and delivery",
+        "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=55426"
+      ],
+      [
+        "Medicaid data quality",
+        "https://www.medicaid.gov/dq-atlas/"
+      ]
+    ]
+  },
+  {
+    "group": "Payment & systems",
+    "title": "Inventory, biomedical engineering and maintenance",
+    "summary": "A stock item can be purchased, serviced or assigned to a room without ever reaching a particular patient.",
+    "fields": {
+      "Ask for": "Hospital item master, local SKU crosswalk, asset tags, serials, service tickets, sterilization and decommissioning logs, unit location changes and assignment history.",
+      "What it supports": "A purchase supports availability. A patient-linked use log can connect the asset to an episode. A firmware upgrade can change the effective exposure while the asset tag stays the same.",
+      "When the feed is silent": "Ask how rentals and loaners enter the inventory. Compare ward stock and patient assignments. Treat an unmatched asset as unresolved. Limit serial-level linkage to a controlled workspace."
+    },
+    "links": [
+      [
+        "UDI implementation research",
+        "https://pubmed.ncbi.nlm.nih.gov/24322986/"
+      ],
+      [
+        "FDA AccessGUDID guide",
+        "https://www.fda.gov/medical-devices/global-unique-device-identification-database-gudid/accessgudid-public"
+      ]
+    ]
+  },
+  {
+    "group": "Payment & systems",
+    "title": "Patient API, EHI export and research warehouse",
+    "summary": "Three extracts from the same hospital can carry different slices of its records.",
+    "fields": {
+      "Ask for": "Request the FHIR CapabilityStatement, app scopes, supported searches, pages and errors. Separately request the relevant electronic health information (EHI) export dictionary and the research extract specification with table-level date ranges.",
+      "What it supports": "Compare known synthetic test cases at the source, export, staging and analysis layers. Record counts for tables, resources, attachments, mapped concepts and linked events. A technically successful export can omit a whole workflow.",
+      "When the feed is silent": "Identify exactly where a record disappeared. Check scope restrictions, pagination, absent Binary files, source system boundaries, visit filtering, vocabulary mismatches and ETL exclusions. Mark unqueried separately from queried and empty."
+    },
+    "links": [
+      [
+        "ASTP/ONC EHI export",
+        "https://healthit.gov/wp-content/uploads/2023/02/b10_EHI_Export_Factsheet_FINAL.pdf#page=2"
+      ],
+      [
+        "Epic OR_IMP_IMPLANT",
+        "https://open.epic.com/EHITables/GetTable/OR_IMP_IMPLANT.htm"
+      ],
+      [
+        "Registry Forge device extraction code",
+        "https://github.com/BoyceLab/RegistryForge/blob/main/pipeline/device_extraction.py"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,636 @@
+[
+  {
+    "group": "US exchange",
+    "title": "Which device data can a US site exchange?",
+    "summary": "Check the USCDI release, the implementation guide and the actual export separately. A new data element can precede support at a hospital or payer.",
+    "fields": {
+      "USCDI versions": "The US Core Data for Interoperability (USCDI) lists an implantable-device UDI in v5. Version 6 uses the broader Unique Device Identifier element. Version 7 adds Device Type and Medical Device Order. Record which published edition the site implements and when its interface changed.",
+      "US Core on FHIR R4": "The US Core 8.0.1 Implantable Device profile requires type and patient. Its Must Support elements include the human-readable UDI, device identifier, manufacture and expiration dates, lot, serial and distinct identifier. A particular record may lack those values. The profile directs implementers to base Device or other applicable profiles for external equipment.",
+      "Audit by category": "Choose known cases from the implant log, outpatient seating service and speech clinic. For each, check whether the device, order, fulfillment, follow-up and product identifier appear in the source application, clinical document, API and research extract. Report capture separately by year, site and setting."
+    },
+    "links": [
+      [
+        "US Core 8.0.1 implantable device",
+        "https://hl7.org/fhir/us/core/STU8.0.1/StructureDefinition-us-core-implantable-device.html"
+      ],
+      [
+        "USCDI v5, Medical Devices",
+        "https://healthit.gov/wp-content/uploads/2025/03/USCDI-Version-5-July-2024-Final.pdf#page=22"
+      ],
+      [
+        "USCDI v6, Medical Devices",
+        "https://healthit.gov/wp-content/uploads/2026/07/USCDI-Version-6-July-2025.pdf#page=24"
+      ],
+      [
+        "ONC bulletin on USCDI v7",
+        "https://healthit.gov/standards-and-technology/onc-standards-bulletin/onc-standards-bulletin-2026-2"
+      ]
+    ]
+  },
+  {
+    "group": "US exchange",
+    "title": "FHIR retrieval and missing records",
+    "summary": "A search with zero results tells you what a particular endpoint returned to that caller. Test the entire route before estimating prevalence.",
+    "fields": {
+      "Read the server contract": "For an authorized test endpoint, request GET [base]/metadata. Check CapabilityStatement.fhirVersion, rest.resource.type, profile, supportedProfile, interaction and searchParam. Record the app’s granted scopes and patient context. A resource defined by HL7 may be unavailable to this app.",
+      "Try a known case": "In a US Core R4 test environment, substitute a synthetic ID in GET [base]/Device?patient=patient-demo. Follow each Bundle.link with relation next as supplied. Check search entries and OperationOutcome warnings, then resolve relevant references within authorized boundaries. Review the actual returned subjects and filters.",
+      "Trace a missing wheelchair": "Repeat with the supported searches for orders, procedures, documents and payer records. Ask the vendor which modules feed each API. An external supplier may hold the only proof of delivery. Compare a known positive in the EHR and its export.",
+      "Code missingness": "Distinguish an unsupported resource, permission failure, incomplete paging, broken reference, no matching record, and an explicit negative statement. Report the fraction of participants with each source available in the study window."
+    },
+    "links": [
+      [
+        "R4 CapabilityStatement",
+        "https://hl7.org/fhir/R4/capabilitystatement.html"
+      ],
+      [
+        "R4 REST interactions and paging",
+        "https://hl7.org/fhir/R4/http.html"
+      ],
+      [
+        "R4 search",
+        "https://hl7.org/fhir/R4/search.html"
+      ],
+      [
+        "US Core 8.0.1 implantable device",
+        "https://hl7.org/fhir/us/core/STU8.0.1/StructureDefinition-us-core-implantable-device.html"
+      ]
+    ]
+  },
+  {
+    "group": "FHIR",
+    "title": "Device identity, UDI and software versions",
+    "summary": "Separate a catalog entry, a physical unit, a package label and a person’s event. Each answers a different linkage question.",
+    "fields": {
+      "Product and instance": "DeviceDefinition describes a product kind. R4 Device describes an instance. Keep the source endpoint and resource id, business identifier.system and identifier.value, type, manufacturer, modelNumber, serialNumber and version.value where available. A FHIR id has meaning within its server and resource type.",
+      "Barcode fields": "In Device.udiCarrier, retain the issuer, jurisdiction, deviceIdentifier and available carrierHRF or carrierAIDC. Keep raw and parsed representations in controlled storage. The device identifier (DI) identifies the labeler and specific model or version. The production identifier (PI) can include a lot, serial number or dates. Multiple units may share a lot.",
+      "Version differences": "R4 Device.patient can identify the patient to whom a device is affixed. In R5 look for DeviceAssociation. R5 requires deviceIdentifier and issuer within each supplied udiCarrier. Never generate a missing issuer or serial number to complete a conversion.",
+      "Example": "Two children share a model of speech-generating tablet. A matching DI can group the model. Separate issue records, local asset keys and assignment periods distinguish each loan. Record app version changes separately from hardware replacement."
+    },
+    "links": [
+      [
+        "R4 Device",
+        "https://hl7.org/fhir/R4/device.html"
+      ],
+      [
+        "R5 Device",
+        "https://hl7.org/fhir/R5/device.html"
+      ],
+      [
+        "R5 DeviceAssociation",
+        "https://hl7.org/fhir/R5/deviceassociation.html"
+      ],
+      [
+        "FDA UDI basics",
+        "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics"
+      ]
+    ]
+  },
+  {
+    "group": "FHIR",
+    "title": "Evaluation, recommendation and device order",
+    "summary": "A referral for a seating assessment, a completed physical therapy visit and a power chair prescription represent three events.",
+    "fields": {
+      "Service": "In R4 ServiceRequest, inspect code, status, intent, doNotPerform, subject, authoredOn and occurrence[x]. A referral requests an evaluation. Look for the resulting Procedure with a performed time or the clinician’s assessment note to establish that the evaluation occurred.",
+      "R4 device request": "DeviceRequest.intent distinguishes a proposal, plan or order. Read status, subject, authoredOn, occurrence[x], parameter and the selected code[x] field, either codeCodeableConcept or codeReference. The desired start date can be weeks before a supplier receives authorization.",
+      "R5 changes": "Read DeviceRequest.code as a CodeableReference with concept or reference, and inspect doNotPerform. A true value can instruct someone to stop or avoid use. R5 replaces the R4 priorRequest field with replaces. Trace replacements before counting orders.",
+      "Decision rule": "A completed assessment and active order support an evaluated and ordered classification. Keep the receipt date unknown until a supplier or recipient documents the handoff. A revoked order should remain in an access-barrier study."
+    },
+    "links": [
+      [
+        "R4 ServiceRequest",
+        "https://hl7.org/fhir/R4/servicerequest.html"
+      ],
+      [
+        "R4 Procedure",
+        "https://hl7.org/fhir/R4/procedure.html"
+      ],
+      [
+        "R4 DeviceRequest",
+        "https://hl7.org/fhir/R4/devicerequest.html"
+      ],
+      [
+        "R5 DeviceRequest",
+        "https://hl7.org/fhir/R5/devicerequest.html"
+      ]
+    ]
+  },
+  {
+    "group": "FHIR",
+    "title": "Shipment, dispense and handoff",
+    "summary": "Establish the recipient, destination and event time before counting a device as received.",
+    "fields": {
+      "R4 supply route": "When implemented, inspect SupplyDelivery.status, patient, suppliedItem.item[x], quantity within suppliedItem, occurrence[x], destination, supplier and receiver. Its basedOn points to SupplyRequest. Confirm which local key connects a device prescription to the supplier’s fulfillment record.",
+      "R5 dispense route": "DeviceDispense can link to a DeviceRequest via basedOn. Read status, device, subject, receiver, destination, quantity, preparedDate and whenHandedOver. The subject can be a practitioner. A package prepared on Monday and handed over on Thursday has two distinct dates.",
+      "Follow the last step": "Delivery to an operating suite supports stock availability there. Delivery to a school can establish custody by that program. To study home access, seek confirmation the family received the item, then ask separately when it was first used at home.",
+      "Reconcile partial fills": "Pair each line with its order, model, accessory and recipient. Count a replacement mount separately from the original tablet. Flag returns, declined dispensations and conflicting vendor statuses for review."
+    },
+    "links": [
+      [
+        "R4 SupplyDelivery",
+        "https://hl7.org/fhir/R4/supplydelivery.html"
+      ],
+      [
+        "R5 DeviceDispense",
+        "https://hl7.org/fhir/R5/devicedispense.html"
+      ],
+      [
+        "R5 DeviceRequest",
+        "https://hl7.org/fhir/R5/devicerequest.html"
+      ]
+    ]
+  },
+  {
+    "group": "FHIR",
+    "title": "Reported use, assignment and operator",
+    "summary": "Preserve who reported use, who used the equipment, where it was available and when the statement applied.",
+    "fields": {
+      "R4 report": "DeviceUseStatement.subject identifies the user. Read device, source, status, timing[x], recordedOn, derivedFrom and note. The device is a Reference to Device. In base R4, basedOn points to ServiceRequest. Avoid linking a DeviceRequest through that field.",
+      "R5 report": "DeviceUsage uses patient, informationSource, dateAsserted and a CodeableReference for device. Examine timing[x], usageStatus, usageReason and adherence when present. The statement’s status and frequency of actual use answer separate questions.",
+      "R5 assignment": "DeviceAssociation carries device, subject, status and period. Where supplied, operation.operator and operation.period describe operation. An association interval can span many hours when the machine is idle.",
+      "School AAC example": "A caregiver reports the child uses eye gaze at school only. Retain the caregiver as source, child as user and school as setting. Code school use as reported. If home use is explicitly denied, retain a separate negative assertion for home. Daily minutes remain unknown."
+    },
+    "links": [
+      [
+        "R4 DeviceUseStatement",
+        "https://hl7.org/fhir/R4/deviceusestatement.html"
+      ],
+      [
+        "R5 DeviceUsage",
+        "https://hl7.org/fhir/R5/deviceusage.html"
+      ],
+      [
+        "R5 DeviceAssociation",
+        "https://hl7.org/fhir/R5/deviceassociation.html"
+      ]
+    ]
+  },
+  {
+    "group": "FHIR",
+    "title": "Implantation, revision and removal",
+    "summary": "The same procedure can involve an implanted component, an explanted component and temporary instruments.",
+    "fields": {
+      "R4 procedure": "Check Procedure.status, code, performed[x], bodySite and subject. Inspect each focalDevice.action and focalDevice.manipulated reference. Procedure.usedReference and usedCode can describe an instrument used during the operation. Confirm the role in the operative report or implant log.",
+      "R5 conversion": "Use occurrence[x] for procedure timing in R5. The used element takes a CodeableReference. Retain each focalDevice and its action. Where available, reconcile DeviceAssociation.status and period against the procedure history.",
+      "Revision example": "A surgeon replaces a neurostimulator generator and retains the lead. Close the old generator interval only with supporting removal evidence. Open a new interval for the replacement. Preserve the lead interval unless a separate removal is documented.",
+      "Contradictions": "Quarantine a completed case with a cancelled implant line or a scanned item marked wasted. A later note saying a device is present can establish presence by that date while leaving the original insertion date uncertain."
+    },
+    "links": [
+      [
+        "R4 Procedure",
+        "https://hl7.org/fhir/R4/procedure.html"
+      ],
+      [
+        "R5 Procedure",
+        "https://hl7.org/fhir/R5/procedure.html"
+      ],
+      [
+        "R5 DeviceAssociation",
+        "https://hl7.org/fhir/R5/deviceassociation.html"
+      ]
+    ]
+  },
+  {
+    "group": "FHIR",
+    "title": "Measurements, settings and telemetry",
+    "summary": "Find the measured value and the device that produced it. Distinguish observed physiology from a prescribed or programmed setting.",
+    "fields": {
+      "R4 observation": "Read Observation.code, value[x], component, unit and unit code for quantities, status, effective[x], issued, dataAbsentReason and device. The device reference can lead to Device or DeviceMetric. Verify whether the subject is a patient or the equipment itself.",
+      "R4 metric": "DeviceMetric.type describes the channel. category distinguishes measurement, setting, calculation or unspecified. Inspect source, parent, unit and calibration. A channel definition alone cannot establish that a sample was captured for the participant.",
+      "Ventilator example": "Keep set respiratory rate and measured respiratory rate in separate series even if both use breaths per minute. Link the streams to the correct device and patient during the measurement interval. Preserve mode changes, sampling interval and signal-quality flags.",
+      "Aggregation": "Identify whether the EHR stores raw samples, a nurse-validated value, an hourly summary or an imported report. Record how the summary was calculated. Use eligible observed time as the denominator and label gaps before estimating daily use."
+    },
+    "links": [
+      [
+        "R4 Observation",
+        "https://hl7.org/fhir/R4/observation.html"
+      ],
+      [
+        "R4 DeviceMetric",
+        "https://hl7.org/fhir/R4/devicemetric.html"
+      ],
+      [
+        "R4 Device",
+        "https://hl7.org/fhir/R4/device.html"
+      ]
+    ]
+  },
+  {
+    "group": "FHIR",
+    "title": "Diagnostic instruments and specimen tracking",
+    "summary": "An analyzer, collection tool, container and test result can all appear in one diagnostic workflow.",
+    "fields": {
+      "R4 route": "Follow DiagnosticReport.result to Observation. Use Observation.specimen for the sample and Observation.device for the measurement instrument if present. Read Specimen.subject, parent, collection.collected[x] and container.identifier. A sample may come from a device itself.",
+      "R5 distinction": "Specimen.collection.device can identify the collection instrument. Each supplied Specimen.container points to a Device through its device field. Treat analyzer, collection instrument and container as separate roles.",
+      "Worked example": "A blood gas report identifies a result and collection time. Ask the laboratory information system for the analyzer run identifier, reagent lot, calibration and any repeat-test flags. A specimen tube barcode alone cannot establish the cartridge brand or instrument version.",
+      "Quality check": "Separate participant results from quality-control runs. Track accession, aliquot, repeat and correction relationships. A software or assay change can shift distributions independently of patient physiology."
+    },
+    "links": [
+      [
+        "R4 DiagnosticReport",
+        "https://hl7.org/fhir/R4/diagnosticreport.html"
+      ],
+      [
+        "R4 Observation",
+        "https://hl7.org/fhir/R4/observation.html"
+      ],
+      [
+        "R4 Specimen",
+        "https://hl7.org/fhir/R4/specimen.html"
+      ],
+      [
+        "R5 Specimen",
+        "https://hl7.org/fhir/R5/specimen.html"
+      ]
+    ]
+  },
+  {
+    "group": "FHIR",
+    "title": "Claims, prior authorization and adjudication",
+    "summary": "Classify payer evidence at the line level. A processed request can still contain a denial.",
+    "fields": {
+      "Purpose": "In R4 Claim and ExplanationOfBenefit, inspect use for claim, preauthorization or predetermination. Preserve payer, patient, status and related claim references. Review ClaimResponse.request, outcome, errors and the adjudication for each item.",
+      "Line details": "In ExplanationOfBenefit.item review productOrService, modifier, serviced[x], quantity, adjudication and any udi references. Follow detail and subDetail levels where applicable. A procedure may also carry its own udi reference. Availability depends on the payer’s interface.",
+      "Rental example": "Six monthly claims for a respiratory device could represent one continuing rental. Match supplier, service interval, modifiers, adjustments, payment and returns. Retain billing months and unique devices as separate measures.",
+      "Study implication": "Authorization can anchor a time-to-delivery study. Paid service dates can support a reimbursed-equipment definition. Require an independent exposure source for hours used, including attention to gaps in remote monitoring."
+    },
+    "links": [
+      [
+        "R4 Claim",
+        "https://hl7.org/fhir/R4/claim.html"
+      ],
+      [
+        "R4 ClaimResponse",
+        "https://hl7.org/fhir/R4/claimresponse.html"
+      ],
+      [
+        "R4 ExplanationOfBenefit",
+        "https://hl7.org/fhir/R4/explanationofbenefit.html"
+      ]
+    ]
+  },
+  {
+    "group": "FHIR",
+    "title": "Notes, attachments and provenance",
+    "summary": "A device letter can be indexed in the EHR while the usable content remains in an attachment or external document system.",
+    "fields": {
+      "Read the index": "R4 DocumentReference includes status, docStatus, type, subject, author, date, context.period and content.attachment. Inspect contentType and whether authorized content is inline or referenced by URL. Indexing time, encounter time and the event described can differ.",
+      "Recover the observation": "For a seating evaluation, look for the signed note, letter of medical necessity, supplier estimate, delivery ticket and later follow-up. Preserve document type, page and section for each statement. A scanned signature may confirm only the assessment.",
+      "Trace edits": "Use relatesTo to identify replacements or addenda. Where Provenance is supplied, follow target, agent, entity, occurred[x] and recorded. Preserve the source version and the extraction version separately. Exclude superseded assertions from current-state counts.",
+      "Quality check": "Validate OCR on model strings, dates and negation. Compare scanned page counts with the source manifest. Flag missing attachments and access restrictions separately from records where an abstractor found no device mention."
+    },
+    "links": [
+      [
+        "R4 DocumentReference",
+        "https://hl7.org/fhir/R4/documentreference.html"
+      ],
+      [
+        "R4 Provenance",
+        "https://hl7.org/fhir/R4/provenance.html"
+      ]
+    ]
+  },
+  {
+    "group": "Documents & messages",
+    "title": "C-CDA medical equipment and product instances",
+    "summary": "Check both the human-readable narrative and structured entries in a Consolidated Clinical Document Architecture document.",
+    "fields": {
+      "Locate the section": "In the C-CDA 5.0 templates, the Medical Equipment Section uses LOINC 46264-8. Check section codes and template identifiers with their version extensions. Review the Procedures, Functional Status and care-plan sections when the equipment section is missing.",
+      "Identify the event": "Look for Non-Medicinal Supply Activity for equipment supplied to a patient. For devices applied or placed, inspect Procedure Activity Procedure with a Product Instance. Read moodCode, statusCode, effectiveTime, negation and the linked narrative in context. A planned activity can mention the same model as a completed supply.",
+      "Extract identifiers": "For a full UDI, Product Instance uses participantRole/id with root 2.16.840.1.113883.3.3719 and the UDI in extension. A DI on its own can carry the issuing agency’s OID. Check playingDevice/code and retain the identifier namespace.",
+      "Repeated summaries": "Track document version and source entry IDs. A wheelchair copied into ten continuity-of-care summaries may represent one supply event with an unknown last-use date. Preserve disagreements between text and entries for adjudication."
+    },
+    "links": [
+      [
+        "C-CDA 5.0 Medical Equipment",
+        "https://hl7.org/cda/us/ccda/5.0.0/StructureDefinition-MedicalEquipmentSection.html"
+      ],
+      [
+        "C-CDA 5.0 Non-Medicinal Supply",
+        "https://hl7.org/cda/us/ccda/5.0.0/StructureDefinition-NonMedicinalSupplyActivity.html"
+      ],
+      [
+        "C-CDA 5.0 Product Instance",
+        "https://hl7.org/cda/us/ccda/5.0.0/StructureDefinition-ProductInstance.html"
+      ]
+    ]
+  },
+  {
+    "group": "Documents & messages",
+    "title": "HL7 v2 orders, results and corrections",
+    "summary": "Start with the deployed message profile. A hospital can send results to an EHR while retaining the equipment details in its interface engine.",
+    "fields": {
+      "Read the envelope": "In v2.5.1, check MSH-9 for message type, MSH-10 for message control ID and MSH-12 for version. Preserve sender and facility. Use the site’s patient and encounter identifier namespaces when joining PID and PV1. A message control ID identifies a message.",
+      "Orders": "Where present, inspect ORC-1 for order control, ORC-2 and ORC-3 for placer and filler order numbers and ORC-5 for order status. For an observation request, inspect OBR-4 for the service. Confirm which event the local order or cancellation actually describes.",
+      "Observation result": "For an ORU result, preserve OBR grouping. Read OBX-3 for the measure, OBX-4 for the sub-ID, OBX-5 for the value, OBX-6 for units and OBX-11 for result status. Compare OBX-14 observation time with OBX-19 analysis time. OBX-18 can identify the equipment in this release.",
+      "Replay safely": "Track retried messages, corrected results and deletions. Apply corrections to the intended observation within the order and sender context. Two readings with an identical value can be distinct. Ask for any local Z-segment definitions and test them against a known case."
+    },
+    "links": [
+      [
+        "HL7 v2.5.1 control",
+        "https://hl7.eu/HL7v2x/v251/std251/ch02.html"
+      ],
+      [
+        "HL7 v2.5.1 orders",
+        "https://hl7.eu/HL7v2x/v251/std251/ch04.html"
+      ],
+      [
+        "HL7 v2.5.1 observations",
+        "https://hl7.eu/HL7v2x/v251/std251/ch07.html"
+      ]
+    ]
+  },
+  {
+    "group": "Documents & messages",
+    "title": "HL7 v2.9 participation and device identifiers",
+    "summary": "In newer messages the device can appear as a participant. Use its role and surrounding group to establish what it did.",
+    "fields": {
+      "Version check": "HL7 v2.9 describes OBX-18 as retained for backward compatibility from v2.7 and directs implementers to PRT. Parse the version and local profile before choosing fields. An older interface may still rely on OBX-18 and a separate asset directory.",
+      "Instance or type": "Inspect PRT-4 for role and PRT-11 and PRT-12 for start and end. For UDI transmission, v2.9 distinguishes a serial-bearing instance in PRT-10 from a type in PRT-22 when the UDI lacks a serial. Match related DEV segment identifiers or types only as defined for that message.",
+      "Component check": "PRT-16 carries the DI, PRT-17 and PRT-18 the manufacture and expiry dates, PRT-19 the lot, PRT-20 the serial and PRT-21 donation identification. These fields may be absent with a full UDI. Retain conflicting parses for review.",
+      "Lab example": "An analyzer in the result’s participant group can identify the system that generated a test. Preserve the analyzer role separately from devices supplied to or implanted in the participant."
+    },
+    "links": [
+      [
+        "HL7 v2.9 observations and participation",
+        "https://www.hl7.eu/HL7v2x/v29/std29/ch07.html"
+      ],
+      [
+        "HL7 v2.5.1 observations",
+        "https://hl7.eu/HL7v2x/v251/std251/ch07.html"
+      ],
+      [
+        "FDA UDI basics",
+        "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics"
+      ]
+    ]
+  },
+  {
+    "group": "Connected devices",
+    "title": "IHE profiles and patient-device association",
+    "summary": "An ICU monitor can move between patients. Bind observations to documented assignment intervals before calculating exposure.",
+    "fields": {
+      "Profiles to ask about": "Integrating the Healthcare Enterprise (IHE) publishes Device Enterprise Communication (DEC), Alert Communication Management (ACM), Point-of-Care Infusion Verification (PIV), Implantable Device Cardiac Observation (IDCO) and Rosetta Terminology Mapping (RTM). Request the implemented profile, version, actor and transaction list for each integration.",
+      "Identity feed": "IHE Point-of-Care Identity Management (PCIM) describes exchanging device and patient identity associations. Request the start, verification, correction and end of each assignment together with source identifiers, facility and event timestamps. Record how clock drift and delayed updates are handled.",
+      "NICU example": "A pump moves from one infant to another at 11:00. A record arrives at 11:07 for an event measured at 10:58. Use the measurement time with the verified assignment and clock offsets. Quarantine observations where two infants remain plausible.",
+      "Validation": "Look for overlapping assignments, readings after disconnection, bed changes, multiple channel modules, duplicate gateway messages and downtime. Report the proportion of device time with an unambiguous patient link."
+    },
+    "links": [
+      [
+        "IHE Devices profiles",
+        "https://profiles.ihe.net/DEV/index.html"
+      ],
+      [
+        "IHE PCIM",
+        "https://profiles.ihe.net/DEV/PCIM/index.html"
+      ],
+      [
+        "R5 DeviceAssociation",
+        "https://hl7.org/fhir/R5/deviceassociation.html"
+      ]
+    ]
+  },
+  {
+    "group": "Connected devices",
+    "title": "IEEE 11073 and home-device gateways",
+    "summary": "Preserve the signal’s original meaning through the device, phone or hub, vendor cloud and EHR.",
+    "fields": {
+      "Terminology": "ISO/IEEE 11073-10101 Medical Device Communications (MDC) nomenclature covers physiological measurements, alerts and technical states. HL7 identifies this code system with urn:iso:std:iso:11073:10101. Keep the original code, version, channel, units and whether it reflects a setting, measurement or calculation.",
+      "Personal health data": "HL7’s Personal Health Device guide describes sending measurements through a personal health gateway. Identify the originating sensor and the gateway separately. Keep device time, gateway time, upload time, time zone and any correction. The guide includes a coincident timestamp reference for relating clocks.",
+      "Case example": "A home monitor buffers readings for three days and sends them in one upload. Assign values to their reliable acquisition times. Mark unresolvable timestamps for a sensitivity analysis. Confirm whether the device has a shared household or guest mode.",
+      "Mapping check": "Before translating a channel to a clinical test code and standard unit, compare the physiological quantity, method, scale, body site, aggregation and calibration. A battery warning belongs in the technical-quality record. Missing uploads have several possible causes."
+    },
+    "links": [
+      [
+        "HL7 terminology for MDC",
+        "https://terminology.hl7.org/7.2.0/en/MDC.html"
+      ],
+      [
+        "Personal Health Device guide",
+        "https://hl7.org/fhir/uv/phd/en/index.html"
+      ],
+      [
+        "Coincident timestamp reference",
+        "https://hl7.org/fhir/uv/phd/en/StructureDefinition-CoincidentTimeStampReference.html"
+      ]
+    ]
+  },
+  {
+    "group": "Connected devices",
+    "title": "DICOM equipment and imaging provenance",
+    "summary": "Image metadata helps identify the scanner and software behind an image. A visible implant is a separate finding.",
+    "fields": {
+      "General Equipment Module": "In DICOM PS3.3 C.7.5 inspect Manufacturer (0008,0070), Manufacturer’s Model Name (0008,1090), Device Serial Number (0018,1000) and Software Versions (0018,1020). Which fields are populated depends on the object and export.",
+      "Identifier types": "Device UID (0018,1002) identifies equipment. UDI Sequence (0018,100A) in this module concerns the whole equipment, such as a CT scanner. Distinguish these attributes from study, series and image instance UIDs.",
+      "Worked example": "For a neonatal MRI study, compare scanner and reconstruction versions across hospitals and calendar periods. Determine whether the object is an original acquisition or derived image. If a shunt is visible, an abstractor can record presence on that scan. Confirm model, placement and removal through other records.",
+      "Release audit": "Compare a controlled source sample with its research export. Quantify missing, blank and remapped attributes. Use approved study keys for longitudinal scanner linkage and check private tags, overlays and pixels for sensitive content before release."
+    },
+    "links": [
+      [
+        "DICOM general equipment attributes",
+        "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.5.html"
+      ],
+      [
+        "DICOM equipment identity",
+        "https://dicom.nema.org/medical/dicom/current/output/chtml/part17/sect_uuuu.4.3.html"
+      ]
+    ]
+  },
+  {
+    "group": "OMOP 5.4",
+    "title": "Choose the domain for each clinical fact",
+    "summary": "A single FHIR resource or source line can yield several distinct facts. Map each according to meaning and the standard concept’s domain.",
+    "fields": {
+      "Separate the facts": "A seating evaluation is a service, a chair is an object and a measured functional score is a result. Inspect standard concepts in the Procedure, Device and Measurement domains respectively. History or functional observations may belong in Observation. Preserve unmapped details in source staging.",
+      "Vocabulary path": "Identify the source vocabulary and concept code, then inspect CONCEPT_RELATIONSHIP with relationship_id = 'Maps to'. Check target standard status, domain_id and validity against the selected vocabulary release. Inspect 'Maps to value' separately for paired observations. Review multiple targets to avoid duplicating one clinical event.",
+      "Target tables": "Route accepted facts to PROCEDURE_OCCURRENCE, DEVICE_EXPOSURE, MEASUREMENT or OBSERVATION according to the selected mappings. A FHIR Device catalog or administrative entry alone lacks a confirmed person-event relationship. Preserve orders, cancellations, delivery status and evidence stage in the extraction record.",
+      "Mapping evidence": "Record the CDM version, vocabulary snapshot, source module and ETL rule. Review the HL7 Vulcan implementation guide for transformation principles. The local team must document how a source action becomes an analytic event."
+    },
+    "links": [
+      [
+        "OMOP CDM 5.4 field conventions",
+        "https://ohdsi.github.io/CommonDataModel/cdm54.html"
+      ],
+      [
+        "OHDSI vocabulary mappings",
+        "https://ohdsi.github.io/BookOfOhdsi-2ndEdition/representation/vocabularies.html"
+      ],
+      [
+        "HL7 Vulcan FHIR to OMOP guide",
+        "https://hl7.org/fhir/uv/omop/en/index.html"
+      ]
+    ]
+  },
+  {
+    "group": "OMOP 5.4",
+    "title": "What a DEVICE_EXPOSURE row establishes",
+    "summary": "OMOP 5.4 allows a device prescription date as a start date. Require additional evidence to classify receipt, current use or sustained use.",
+    "fields": {
+      "Required keys": "Retain device_exposure_id, person_id, device_concept_id, device_exposure_start_date and device_type_concept_id. The type concept represents record provenance, such as a claim or EHR record. Use a separate linked study field for the event stage if the transformation loses that distinction.",
+      "Time": "The start date may represent prescription, implantation or administration. Specify the date rule for each source. Use device_exposure_start_datetime if supported. Leave device_exposure_end_date and device_exposure_end_datetime empty when the source gives no end. An open end leaves persistence uncertain.",
+      "Clinical context": "Use visit_occurrence_id and visit_detail_id when the device was explicitly initiated there. Specify the provider_id selection rule when the prescriber and implanting clinician differ. Do not infer a link from date proximity alone.",
+      "Example": "An order on April 4, a delivery ticket on May 9 and a report of first use on May 11 support distinct analyses. Computing time from April 4 measures access delay. An as-used analysis needs its own index rule, with uncertainty retained for missing follow-up."
+    },
+    "links": [
+      [
+        "OMOP CDM 5.4 field conventions",
+        "https://ohdsi.github.io/CommonDataModel/cdm54.html"
+      ],
+      [
+        "HL7 Vulcan FHIR to OMOP guide",
+        "https://hl7.org/fhir/uv/omop/en/index.html"
+      ]
+    ]
+  },
+  {
+    "group": "OMOP 5.4",
+    "title": "UDI, source codes, units and quantities",
+    "summary": "Retain the most specific reliable product information while keeping raw identifiers in a controlled location.",
+    "fields": {
+      "Field mapping": "The v5.4 user guide describes unique_device_id for the UDI-DI and production_id for the UDI-PI. Document the actual local convention by inspecting values and the ETL specification. Some source fields can contain a complete barcode or local asset key. Preserve leading zeros, issuer and the raw scan separately.",
+      "Source values": "Store the source code in device_source_value and its concept in device_source_concept_id when available. The standard Device concept belongs in device_concept_id. Use the OMOP unmapped value 0 for a required concept with no mapping. Track these rows and their source values explicitly.",
+      "Quantity and unit": "The v5.4 convention defaults an absent exposure quantity to 1. Retain a flag outside the core table when this was imputed. Keep unit_source_value and map unit_concept_id when units exist. Distinguish a missing unit from an unmapped one. Quantity can count packages or supplies.",
+      "Example": "One box of sensors, one reusable reader and a replacement sensor are different units of analysis. Count people, product categories, identifiable units and billing lines separately. A DI shared by many units cannot count individual devices."
+    },
+    "links": [
+      [
+        "OMOP CDM 5.4 field conventions",
+        "https://ohdsi.github.io/CommonDataModel/cdm54.html"
+      ],
+      [
+        "OHDSI unmapped concepts",
+        "https://ohdsi.github.io/TheBookOfOhdsi/CommonDataModel"
+      ],
+      [
+        "FDA UDI basics",
+        "https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics"
+      ]
+    ]
+  },
+  {
+    "group": "OMOP 5.4",
+    "title": "Retain note evidence and link related facts",
+    "summary": "Keep the extracted mention, the reviewed assertion and the analytic event independently traceable.",
+    "fields": {
+      "NOTE and NOTE_NLP": "Link each mention by note_id. Preserve note_nlp_id, lexical_variant, offset, section_concept_id and any allowed snippet. Record nlp_system with version, nlp_date for processing and the mapped note_nlp_concept_id where known. Document the character indexing convention and source text version.",
+      "Assertion details": "Use term_exists, term_temporal and term_modifiers according to the site’s CDM conventions. Document device-specific attributes such as experiencer, planned versus completed action, school versus home, returned item and confidence in an accompanying study table. A positive mention alone cannot establish possession.",
+      "Link the event": "Where supported, pair measurement_event_id with meas_event_field_concept_id, or observation_event_id with obs_event_field_concept_id. The companion concept identifies the referenced table and key field. For a supported FACT_RELATIONSHIP, record both directions with the appropriate domains, fact keys and relationship concepts.",
+      "Example": "A note says a loaner was returned and a permanent unit is pending. Keep two device mentions with separate statuses. Link the returned loaner to its issue record only when the identity is supported. Exclude the pending unit from a delivered-device cohort."
+    },
+    "links": [
+      [
+        "OMOP CDM 5.4 field conventions",
+        "https://ohdsi.github.io/CommonDataModel/cdm54.html"
+      ],
+      [
+        "OHDSI vocabulary mappings",
+        "https://ohdsi.github.io/BookOfOhdsi-2ndEdition/representation/vocabularies.html"
+      ]
+    ]
+  },
+  {
+    "group": "OMOP 5.4",
+    "title": "Validate the transformation across sites",
+    "summary": "Validate source capture, mapping quality and the clinical interpretation separately. A database can pass structural checks and still miss most home equipment.",
+    "fields": {
+      "Source reconciliation": "By site, month, device category and age group, count source events, extracted events, linked people, mapped facts and final eligible events. Sample records lost at each step. Keep source event IDs in an approved crosswalk so one-to-many mappings can be reconciled.",
+      "Quality checks": "Use OHDSI DataQualityDashboard for standard checks. Add tests for unmapped device concepts, prescriptions misclassified as use, return dates before issue, duplicate claims after adjustment, multiple active assignees and overlapping implant intervals. Review apparently impossible timelines for delayed documentation.",
+      "Worked sensitivity analysis": "Define one cohort with prescription evidence, another with receipt, and a third with dated use. Show overlap and disagreement, including use without an observed order. Compare time to first event, age distribution and follow-up across definitions. Avoid requiring every upstream step when vendors are missing.",
+      "Reproducibility": "Record CDM_SOURCE metadata, vocabulary_version, source window, extraction date, excluded modules, concept set versions and the rule for adjudicating conflict. Repeat the audit after EHR conversions, vocabulary refreshes and vendor changes."
+    },
+    "links": [
+      [
+        "OMOP CDM 5.4 field conventions",
+        "https://ohdsi.github.io/CommonDataModel/cdm54.html"
+      ],
+      [
+        "OHDSI DataQualityDashboard",
+        "https://ohdsi.github.io/DataQualityDashboard/"
+      ],
+      [
+        "HL7 Vulcan FHIR to OMOP guide",
+        "https://hl7.org/fhir/uv/omop/en/index.html"
+      ]
+    ]
+  },
+  {
+    "group": "Research exchange",
+    "title": "CDISC SDTMIG for Medical Devices",
+    "summary": "Separate product identity, device characteristics, settings, subject exposure and device events when structuring clinical study data.",
+    "fields": {
+      "Choose an implementation guide": "CDISC SDTMIG-MD v1.1 covers investigational and ancillary devices. Confirm the applicable standard, terminology version, sponsor conventions and submission requirements for the study. A trial convention and an OMOP network convention can represent the same source differently.",
+      "What to map": "Review Device Identifiers (DI) for linking study device records, Device Properties (DO) for stable attributes, Device-In-Use (DU) for selected settings and measurements, Device Exposure (DX) for participant exposure and Device Events (DE) for reportable occurrences. A sponsor device key and a regulatory UDI-DI have different purposes.",
+      "Example": "For a study pump, retain the study identifier, fixed model attribute, programmed setting, administration interval and malfunction as separate related facts. Keep the clinical outcome of a malfunction separate from the device event. Verify units, effective times and the subject link.",
+      "Quality check": "Reconcile subjects, units, assignments and exposure episodes at every transformation. Retain the link from each submitted value back to a dated source. An EHR order alone is inadequate for a study endpoint that requires observed administration."
+    },
+    "links": [
+      [
+        "CDISC SDTMIG-MD v1.1",
+        "https://www.cdisc.org/standards/foundational/medical-devices-sdtmig/sdtmig-medical-devices-v1-1"
+      ],
+      [
+        "CDISC domain overview",
+        "https://www.cdisc.org/sites/default/files/pdf/CDISC%20RWD%20Activities%20Slides_February%2021_vFinal.pdf#page=69"
+      ]
+    ]
+  },
+  {
+    "group": "Research exchange",
+    "title": "GA4GH Phenopackets and device-related procedures",
+    "summary": "A rare disease profile can include a coded intervention while an associated device log preserves the equipment history.",
+    "fields": {
+      "Represent the action": "Phenopacket v2 MedicalAction supports a choice of Procedure, Treatment, RadiationTherapy or TherapeuticRegimen. For a documented implantation, consider a Procedure with a suitable ontology term and a supported timing representation.",
+      "Preserve the distinction": "A mobility phenotype describes function. A chair order, supplier handoff and report of chair use describe different events. Never infer a phenotype or severity score from the existence of a device alone.",
+      "Project design": "Keep model, serial linkage, component changes, loans and distinct access settings in a linked, access-controlled event table. Define the join outside the core schema and validate the exported phenopacket independently."
+    },
+    "links": [
+      [
+        "Phenopacket v2 MedicalAction",
+        "https://phenopacket-schema.readthedocs.io/en/stable/medical-action.html"
+      ]
+    ]
+  },
+  {
+    "group": "US exchange",
+    "title": "Coverage documentation and CMS Blue Button",
+    "summary": "A payer may expose a claim that the provider API lacks. Coverage discovery, supporting documentation and claim adjudication each have distinct artifacts.",
+    "fields": {
+      "Before delivery": "The HL7 Da Vinci Documentation Templates and Rules example illustrates how payer requirements can prompt a questionnaire related to a device request. Ask which implementation guide version is in use and which tasks, responses and attachments are retained.",
+      "After billing": "For authorized Medicare Blue Button access, inspect ExplanationOfBenefit.type.coding and identify the CMS DME type in its code system. Inspect line codes, modifiers, dates and adjudication alongside Coverage. Check all codings before using a display string.",
+      "Reconciliation": "Keep a claim reference, observation period, access timestamp and payer-specific provenance. Establish linkage separately to an order or supplier delivery. A missing payer line leaves private purchase, loan and other sources open."
+    },
+    "links": [
+      [
+        "HL7 Da Vinci DTR example",
+        "https://www.hl7.org/fhir/us/davinci-dtr/STU1/use_case.html"
+      ],
+      [
+        "Blue Button data guide",
+        "https://bluebutton.cms.gov/data/understanding-the-data/"
+      ],
+      [
+        "CMS EOB type coding",
+        "https://bluebutton.cms.gov/resources/codesystem/eob-type/"
+      ]
+    ]
+  },
+  {
+    "group": "Connected devices",
+    "title": "What did the receiving system actually store?",
+    "summary": "When a device sends information to another system, trace meaning, direction and processing at every hop.",
+    "fields": {
+      "Interface contract": "Inventory the sensor, source software, gateway, message or API, downstream repository, clinical display and analytical extract. Document read-only versus control functions. Research extraction should be isolated from device operation.",
+      "Trace one result": "Use a permitted test record to compare its timestamp, device identity, units, quality flags, sample interval and clinically validated value across transformations. Determine whether a gateway rounds values, filters artifacts, merges samples or drops alarm acknowledgements.",
+      "Change control": "Capture clocks, software versions, configuration changes, outage windows and retransmissions. Re-run the comparison after updates. A visually similar chart can mask a change in signal processing or provenance."
+    },
+    "links": [
+      [
+        "FDA interoperability overview",
+        "https://www.fda.gov/medical-devices/digital-health-center-excellence/medical-device-interoperability"
+      ],
+      [
+        "FDA interoperability guidance",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/design-considerations-and-pre-market-submission-recommendations-interoperable-medical-devices?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text"
+      ]
+    ]
+  }
+]

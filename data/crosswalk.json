@@ -1,0 +1,18 @@
+[
+ ["Referral","Signed request for an assessment","Referral queue or ServiceRequest","authoredOn and requested date","Requested service","Completed visit","standards-4"],
+ ["Assessment","Device-specific evaluation documented as completed","PT, OT or SLP evaluation, Procedure","Performed date","Assessment addressing this device","Acquisition or ongoing use","sources-1"],
+ ["Trial","A named item tried in a specified setting","Therapy note, demonstration or loaner log","Session or trial interval","Trial in that setting","Regular home access","sources-2"],
+ ["Order","Signed device order with valid intent and status","DeviceRequest or local order history","Authored date, separate from intended start","Requested product or class","Approval or arrival","standards-4"],
+ ["Authorization","Payer’s final approval or denial for the item","Decision letter, payer workflow or ClaimResponse","Decision and effective dates","Coverage decision","Shipment or use","standards-10"],
+ ["Billing","Final paid claim line after reversals","DME supplier file or ExplanationOfBenefit","Line service range and adjudication date","Paid item or service","Receipt or first use date","codes-3"],
+ ["Dispatch","Carrier acceptance tied to the item","Shipping log and tracking number","Dispatch time","Shipment","Delivery to the person","sources-4"],
+ ["Receipt","Item-specific handoff with recipient","Signed delivery, R4 SupplyDelivery with context or R5 DeviceDispense","Confirmed receipt or whenHandedOver","Handoff to the named recipient","Routine use, ownership or clinical benefit","standards-5"],
+ ["Access","Available in the target setting","Loan record with location or direct confirmation","Availability interval","Access in that setting","Use in another setting","sources-9"],
+ ["Implantation","Final operative disposition linked to a component","Procedure, implant log and operative report","Placement time","Component placed","Activation or continued function","standards-7"],
+ ["Activation","Programming confirmation with effective state","Interrogation report or service log","Enabled time","Function enabled","Continuous use","methods-4"],
+ ["Use","Direct observation or explicit user or proxy report","R4 DeviceUseStatement, R5 DeviceUsage or dated note","When used, separate from report time","Observed or reported use for the interval","Continuous exposure outside it","standards-6"],
+ ["Telemetry","Valid session and verified person-to-unit assignment","Manufacturer export or linked Observation","Session or sample time","Measured activity defined by the signal","Clinical benefit or known use during signal gaps","methods-5"],
+ ["Interruption","Explicit nonuse, repair or return with a date","User report, ticket, pickup or loan log","Interrupted interval","Specific gap or return","No alternative device available","sources-10"],
+ ["Revision","Operative confirmation of changed components","Revision report and component inventory","Revision and component stop or start times","Change to identified components","All parts replaced","methods-4"],
+ ["Removal","Explicit explant or documented end of access","Procedure, explant log or supplier return","Confirmed end for that unit","Removal or end of possession","End of all support of that type","standards-7"]
+]

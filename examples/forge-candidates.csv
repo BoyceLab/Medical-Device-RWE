@@ -1,0 +1,58 @@
+patient_id,source_kind,source_id,document_date,pattern,category,value,context_hint,snippet,char_offset,description,review_status
+SYN-001,ccda_section,EX-001::Synthetic,2025-07-18,pt_eval_equipment,referral,PT eval for wheelchair seating,unspecified,PT eval for wheelchair seating at clinic.,0,PT consult / eval for equipment,needs_review
+SYN-001,ccda_section,EX-001::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,PT eval for wheelchair seating at clinic.,12,Wheelchair (general),needs_review
+SYN-002,ccda_section,EX-002::Synthetic,2025-07-18,aac_general,aac_device,AAC,unspecified,AAC evaluation scheduled at school.,0,Augmentative and Alternative Communication device or system,needs_review
+SYN-002,ccda_section,EX-002::Synthetic,2025-07-18,aac_eval,referral,AAC evaluation,unspecified,AAC evaluation scheduled at school.,0,AAC / SGD eval or trial,needs_review
+SYN-003,ccda_section,EX-003::Synthetic,2025-07-18,sgd_general,aac_device,speech-generating device,unspecified,Child trialed a speech-generating device at school.,16,Speech-generating device,needs_review
+SYN-004,ccda_section,EX-004::Synthetic,2025-07-18,wheelchair_power,wheelchair_power,Power wheelchair,unspecified,Power wheelchair ordered for the patient.,0,Power / motorized wheelchair,needs_review
+SYN-004,ccda_section,EX-004::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Power wheelchair ordered for the patient.,6,Wheelchair (general),needs_review
+SYN-005,ccda_section,EX-005::Synthetic,2025-07-18,wheelchair_manual,wheelchair_manual,Manual wheelchair,unspecified,Manual wheelchair delivered to the home yesterday.,0,Manual wheelchair,needs_review
+SYN-005,ccda_section,EX-005::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Manual wheelchair delivered to the home yesterday.,7,Wheelchair (general),needs_review
+SYN-006,ccda_section,EX-006::Synthetic,2025-07-18,cpap,respiratory,CPAP,family_history_possible,Mother uses CPAP nightly.,12,CPAP - continuous positive airway pressure,needs_review
+SYN-007,ccda_section,EX-007::Synthetic,2025-07-18,sgd_general,aac_device,speech-generating device,family_history_possible,Mother reports the child uses a speech-generating device at school.,32,Speech-generating device,needs_review
+SYN-008,ccda_section,EX-008::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Patient uses a wheelchair at home.,15,Wheelchair (general),needs_review
+SYN-009,ccda_section,EX-009::Synthetic,2025-07-18,bipap_niv,respiratory,BiPAP,negated_possible,Patient no longer uses BiPAP.,23,BiPAP / bi-level positive airway pressure,needs_review
+SYN-010,ccda_section,EX-010::Synthetic,2025-07-18,walker_rollator,mobility_aid,walker,negated_possible,Patient does not use the walker.,25,Walker or rollator,needs_review
+SYN-011,ccda_section,EX-011::Synthetic,2025-07-18,cpap,respiratory,CPAP,unspecified,Patient will use CPAP once trained.,17,CPAP - continuous positive airway pressure,needs_review
+SYN-012,ccda_section,EX-012::Synthetic,2025-07-18,walker_rollator,mobility_aid,walker,historical_possible,Patient previously used a walker.,26,Walker or rollator,needs_review
+SYN-013,ccda_section,EX-013::Synthetic,2025-07-18,feeding_pump,feeding,feeding pump,unspecified,Child received a feeding pump.,17,Enteral feeding pump,needs_review
+SYN-014,ccda_section,EX-014::Synthetic,2025-07-18,peg_g_tube,feeding,PEG,unspecified,Patient uses PEG 3350 for constipation.,13,PEG / gastrostomy / jejunostomy / NG feeding tube,needs_review
+SYN-015,ccda_section,EX-015::Synthetic,2025-07-18,aac_brand_prc,aac_device,PRC,unspecified,PRC meeting today.,0,PRC / Prentke-Romich AAC device brand,needs_review
+SYN-016,ccda_section,EX-016::Synthetic,2025-07-18,walker_rollator,mobility_aid,walker,unspecified,Patient uses a walker and CPAP.,15,Walker or rollator,needs_review
+SYN-016,ccda_section,EX-016::Synthetic,2025-07-18,cpap,respiratory,CPAP,unspecified,Patient uses a walker and CPAP.,26,CPAP - continuous positive airway pressure,needs_review
+SYN-017,ccda_section,EX-017::Synthetic,2025-07-18,walker_rollator,mobility_aid,walker,unspecified,Patient uses a walker. Wheelchair ordered.,15,Walker or rollator,needs_review
+SYN-017,ccda_section,EX-017::Synthetic,2025-07-18,wheelchair_general,wheelchair,Wheelchair,unspecified,Patient uses a walker. Wheelchair ordered.,23,Wheelchair (general),needs_review
+SYN-018,ccda_section,EX-018::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Patient uses wheelchair but wheelchair is broken.,13,Wheelchair (general),needs_review
+SYN-018,ccda_section,EX-018::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Patient uses wheelchair but wheelchair is broken.,28,Wheelchair (general),needs_review
+SYN-019,ccda_section,EX-019::Synthetic,2025-07-18,home_ventilator,respiratory,Home ventilator,unspecified,Home ventilator ordered.,0,Home / tracheostomy / portable ventilator,needs_review
+SYN-020,ccda_section,EX-020::Synthetic,2025-07-18,peg_g_tube,feeding,PEG tube,unspecified,PEG tube was placed yesterday.,0,PEG / gastrostomy / jejunostomy / NG feeding tube,needs_review
+SYN-021,ccda_section,EX-021::Synthetic,2025-07-18,pt_eval_equipment,referral,PT eval for gait,unspecified,PT eval for gait.,0,PT consult / eval for equipment,needs_review
+SYN-022,ccda_section,EX-022::Synthetic,2025-07-18,communication_board,aac_device,communication board,unspecified,"Patient uses a communication board at school, not at home.",15,Low-tech communication board,needs_review
+SYN-023,ccda_section,EX-023::Synthetic,2025-07-18,aac_general,aac_device,AAC device,unspecified,Patient might use an AAC device.,21,Augmentative and Alternative Communication device or system,needs_review
+SYN-024,ccda_section,EX-024::Synthetic,2025-07-18,cpap,respiratory,CPAP,unspecified,CPAP returned.,0,CPAP - continuous positive airway pressure,needs_review
+SYN-025,ccda_section,EX-025::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Use of wheelchair reviewed.,7,Wheelchair (general),needs_review
+SYN-026,ccda_section,EX-026::Synthetic,2025-07-18,wheelchair_power,wheelchair_power,power wheelchair,unspecified,Patient currently uses a power wheelchair in the community.,25,Power / motorized wheelchair,needs_review
+SYN-026,ccda_section,EX-026::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Patient currently uses a power wheelchair in the community.,31,Wheelchair (general),needs_review
+SYN-027,ccda_section,EX-027::Synthetic,2025-07-18,shower_chair,bath_safety,shower chair,unspecified,Patient used a shower chair on 2025-07-12.,15,Shower chair / bench / tub transfer bench,needs_review
+SYN-028,ccda_section,EX-028::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Patient uses wheelchair during trial.,13,Wheelchair (general),needs_review
+SYN-029,ccda_section,EX-029::Synthetic,2025-07-18,feeding_pump,feeding,feeding pump,negated_possible,Patient denies using the feeding pump.,25,Enteral feeding pump,needs_review
+SYN-030,ccda_section,EX-030::Synthetic,2025-07-18,sgd_general,aac_device,SGD,unspecified,Patient uses a loaner SGD at home.,22,Speech-generating device,needs_review
+SYN-031,ccda_section,EX-031::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Patient uses a wheelchair blade attachment.,15,Wheelchair (general),needs_review
+SYN-032,ccda_section,EX-032::Synthetic,2025-07-18,bipap_niv,respiratory,BiPAP,unspecified,Patient uses BiPAP at home and at school.,13,BiPAP / bi-level positive airway pressure,needs_review
+SYN-033,ccda_section,EX-033::Synthetic,2025-07-18,stander,stander,stander,negated_possible,Family reports no current use of the stander.,37,Standing frame / stander / sit-to-stand,needs_review
+SYN-034,ccda_section,EX-034::Synthetic,2025-07-18,cpap,respiratory,CPAP,unspecified,Patient tried CPAP. Patient uses BiPAP nightly.,14,CPAP - continuous positive airway pressure,needs_review
+SYN-034,ccda_section,EX-034::Synthetic,2025-07-18,bipap_niv,respiratory,BiPAP,unspecified,Patient tried CPAP. Patient uses BiPAP nightly.,33,BiPAP / bi-level positive airway pressure,needs_review
+SYN-035,ccda_section,EX-035::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Patient uses a wheelchair. Patient does not use a wheelchair at school.,15,Wheelchair (general),needs_review
+SYN-035,ccda_section,EX-035::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,negated_possible,Patient uses a wheelchair. Patient does not use a wheelchair at school.,50,Wheelchair (general),needs_review
+SYN-036,ccda_section,EX-036::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Patient uses a wheelchair for long distances. Wheelchair use is documented historical...,15,Wheelchair (general),needs_review
+SYN-036,ccda_section,EX-036::Synthetic,2025-07-18,wheelchair_general,wheelchair,Wheelchair,unspecified,Patient uses a wheelchair for long distances. Wheelchair use is documented historically as well.,46,Wheelchair (general),needs_review
+SYN-037,ccda_section,EX-037::Synthetic,2025-07-18,peg_g_tube,feeding,G-tube,unspecified,Patient uses a G-tube at home.,15,PEG / gastrostomy / jejunostomy / NG feeding tube,needs_review
+SYN-038,ccda_section,EX-038::Synthetic,2025-07-18,communication_board,aac_device,communication board,unspecified,Patient uses a communication board at home.,15,Low-tech communication board,needs_review
+SYN-039,ccda_section,EX-039::Synthetic,2025-07-18,cpap,respiratory,CPAP,unspecified,CPAP denied by insurance.,0,CPAP - continuous positive airway pressure,needs_review
+SYN-040,ccda_section,EX-040::Synthetic,2025-07-18,walker_rollator,mobility_aid,walker,unspecified,Patient is awaiting delivery of a walker.,34,Walker or rollator,needs_review
+SYN-041,ccda_section,EX-041::Synthetic,2025-07-18,aac_general,aac_device,AAC device,unspecified,Patient uses an AAC device at school.,16,Augmentative and Alternative Communication device or system,needs_review
+SYN-042,ccda_section,EX-042::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Patient uses a wheelchair at home. Patient uses a walker in the community.,15,Wheelchair (general),needs_review
+SYN-042,ccda_section,EX-042::Synthetic,2025-07-18,walker_rollator,mobility_aid,walker,unspecified,Patient uses a wheelchair at home. Patient uses a walker in the community.,50,Walker or rollator,needs_review
+SYN-043,ccda_section,EX-043::Synthetic,2025-07-18,home_ventilator,respiratory,home ventilator,unspecified,Patient uses a home ventilator at night.,15,Home / tracheostomy / portable ventilator,needs_review
+SYN-044,ccda_section,EX-044::Synthetic,2025-07-18,wheelchair_general,wheelchair,wheelchair,unspecified,Patient uses a wheelchair cushion.,15,Wheelchair (general),needs_review
+SYN-045,ccda_section,EX-045::Synthetic,2025-07-18,walker_rollator,mobility_aid,walker,unspecified,Patient uses the walker every morning according to an older record copied forward.,17,Walker or rollator,needs_review
